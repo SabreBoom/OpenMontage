@@ -59,6 +59,7 @@ beats = [{"type": "title", "at": 0.05, "words": [{"text": w, "at": round(0.05 + 
           "to": round(min(lines[0]["end"] + 0.1, 2.6), 2), "y": 140, "size": 76, "anim": "pop", "color": "#ffffff",
           "glow": ACCENT, "tracking": "-1px"}]
 IP = f"{S}/scripts/insert_prep.py"
+SAT_BOOST = {"nova_ceiling_phone.mp4": 1.5}
 HF = "public/source/hf"
 
 
@@ -80,11 +81,18 @@ def prep_insert(i, b):
     cmd += ["--in", str(b.get("in", 0)), "--dur", str(dur), "--ref", f"{P}/assets/talk.mp4", "--no-vision", "--kind", "own",
             "--fit"]
     subprocess.run(cmd, check=True, capture_output=True)
+    boost = SAT_BOOST.get("nova_ceiling_phone.mp4" if name == "reveal_nova.mp4" else name)
+    if boost and name != "reveal_nova.mp4":  # a flat night sky: richer colour (QA saturation >= x0.5 of the plate)
+        tmp = out.replace(".mp4", ".sat.mp4")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-vf", f"eq=saturation={boost}", "-c:v", "libx264", "-crf",
+                        "16", "-g", "30", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", tmp],
+                       check=True)
+        os.replace(tmp, out)
     if name == "reveal_nova.mp4":
         g = out.replace(".mp4", ".graded.mp4")
         ramp = "0.3+0.7*min(T/0.9\\,1)"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", g, "-vf",
-                        f"format=gbrp,geq=r='r(X\\,Y)*({ramp})':g='g(X\\,Y)*({ramp})':b='b(X\\,Y)*({ramp})',format=yuv420p",
+                        f"eq=saturation={boost or 1},format=gbrp,geq=r='r(X\\,Y)*({ramp})':g='g(X\\,Y)*({ramp})':b='b(X\\,Y)*({ramp})',format=yuv420p",
                         "-c:v", "libx264", "-crf", "16", "-g", "30", "-colorspace", "bt709", "-color_primaries", "bt709",
                         "-color_trc", "bt709", out], check=True)
         os.remove(g)
