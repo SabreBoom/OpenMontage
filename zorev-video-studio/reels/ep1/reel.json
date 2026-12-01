@@ -113,7 +113,7 @@
   },
   {
    "type": "broll",
-   "src": "broll/reveal_nova.mp4",
+   "src": "broll/b1_reveal_nova.mp4",
    "in": 0,
    "zoom": [
     1.0,
@@ -124,8 +124,8 @@
   },
   {
    "type": "broll",
-   "src": "broll/nova_ceiling_nightstand.mp4",
-   "in": 0.8,
+   "src": "broll/b2_nova_ceiling_nightstand.mp4",
+   "in": 0,
    "zoom": [
     1.0,
     1.06
@@ -135,8 +135,8 @@
   },
   {
    "type": "broll",
-   "src": "broll/nova_hand_tilt.mp4",
-   "in": 1.5,
+   "src": "broll/b3_nova_hand_tilt.mp4",
+   "in": 0,
    "zoom": [
     1.04,
     1.1
@@ -146,8 +146,8 @@
   },
   {
    "type": "broll",
-   "src": "broll/nova_ceiling_phone.mp4",
-   "in": 6.0,
+   "src": "broll/b4_nova_ceiling_phone.mp4",
+   "in": 0,
    "zoom": [
     1.0,
     1.05
