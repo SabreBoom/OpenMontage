@@ -29,3 +29,6 @@ reels/*/build/
 reels/*/finals/
 reels/*/index.html
 reels/*/*.log
+public/santa/render.log
+reels/*/.hyperframes/
+reels/*/index.nomusic.html
