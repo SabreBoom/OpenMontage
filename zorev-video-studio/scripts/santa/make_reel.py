@@ -58,10 +58,41 @@ oy = round(100 * mids[len(mids) // 2] / face["h"]) if mids else 36
 beats = [{"type": "title", "at": 0.05, "words": [{"text": w, "at": round(0.05 + 0.14 * i, 2)} for i, w in enumerate(E["texts"]["hook"].split())],
           "to": round(min(lines[0]["end"] + 0.1, 2.6), 2), "y": 140, "size": 76, "anim": "pop", "color": "#ffffff",
           "glow": ACCENT, "tracking": "-1px"}]
-for b in E["broll"]:
-    src = os.path.basename(b["src"])
-    shutil.copy(f"public/santa/broll/{src}", f"{P}/broll/{src}")
-    beat = {"type": "broll", "src": f"broll/{src}", "in": b.get("in", 0), "zoom": b.get("zoom", [1.0, 1.06])}
+IP = f"{S}/scripts/insert_prep.py"
+HF = "public/source/hf"
+
+
+def prep_insert(i, b):
+    """every product shot goes through Ghost Editor's insert_prep: cut to the beat, 24 -> 30 fps by retiming (every
+    source frame once, no judder), graded onto the plate as shot; the split insert is cropped to the hand; the Nova
+    reveal glows up from a dim sky (lights off) instead of a black hold"""
+    name = os.path.basename(b["src"])
+    dur = round(b["end"] - b["start"], 3)
+    stem = os.path.splitext(name)[0]
+    out = f"{P}/broll/b{i + 1}_{stem}.mp4"
+    cmd = ["python3", IP]
+    if name == "hand_mist_split.mp4":
+        cmd += [f"{HF}/hearth_hand_mist.mp4", out, "--crop", "720:640:0:560", "--size", "1080x960"]
+    elif name == "reveal_nova.mp4":
+        cmd += [f"{HF}/nova_ceiling_phone.mp4", out.replace(".mp4", ".graded.mp4")]
+    else:
+        cmd += [f"{HF}/{name}", out]
+    cmd += ["--in", str(b.get("in", 0)), "--dur", str(dur), "--ref", f"{P}/assets/talk.mp4", "--no-vision", "--kind", "own",
+            "--fit"]
+    subprocess.run(cmd, check=True, capture_output=True)
+    if name == "reveal_nova.mp4":
+        g = out.replace(".mp4", ".graded.mp4")
+        ramp = "0.3+0.7*min(T/0.9\\,1)"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", g, "-vf",
+                        f"format=gbrp,geq=r='r(X\\,Y)*({ramp})':g='g(X\\,Y)*({ramp})':b='b(X\\,Y)*({ramp})',format=yuv420p",
+                        "-c:v", "libx264", "-crf", "16", "-g", "30", "-colorspace", "bt709", "-color_primaries", "bt709",
+                        "-color_trc", "bt709", out], check=True)
+        os.remove(g)
+    return f"broll/{os.path.basename(out)}"
+
+
+for i, b in enumerate(E["broll"]):
+    beat = {"type": "broll", "src": prep_insert(i, b), "in": 0, "zoom": b.get("zoom", [1.0, 1.06])}
     beat["at"] = round(b["start"], 3) if b["start"] < END - 0.01 else "outro+0"
     beat["to"] = round(b["end"], 3) if b["end"] < END - 0.01 else "end"
     if b.get("mode") == "split":
