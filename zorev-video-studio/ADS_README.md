@@ -41,3 +41,27 @@ One-time setup: `bash scripts/voice/setup.sh`, `bash scripts/motion/setup.sh`,
    `bash scripts/presenter-queue.sh "animate medusa" "lipsync medusa"` runs
    steps 3-4 one at a time (running them side by side is ~4x slower).
 5. Set `presenterFromStill: true` in products.ts (handheld camera sway) and render.
+
+## Secret Santa series (4 x ~15 s skits, Ghost Editor + OpenMontage)
+A gift chain at one holiday party: Maya gives Jordan Nova, Jordan gives Priya Hearth,
+Priya gives Leo Nimbus, Leo gives Maya Medusa (the loop closes). Spec:
+`public/santa/series.json` (cast, voices, lines) and `public/santa/<ep>/plan.json`
+(pauses, takes, acting, edit, B-roll, SFX; times are events such as `L2.e+0.25`).
+
+1. Voices: `.tools/voice/venv/bin/python scripts/santa/voice_takes.py public/santa/series.json`
+   (Chatterbox, 3 takes per line; each character keeps one Kokoro timbre), then
+   `.tools/voice/venv/bin/python scripts/santa/pick_takes.py public/santa/series.json`.
+2. Timeline: `.tools/voice/venv/bin/python scripts/santa/prepare_episode.py public/santa/series.json ep1`
+   -> dialogue.wav, episode.json, takes/<who@look>/ (voice, captions, acting overlay).
+3. Takes: `python3 scripts/santa/render_takes.py ep1` (LivePortrait acting with
+   `--overlay`/`--visible`, MuseTalk on the character's own lines via
+   scripts/santa/lipsync_windows.py, product light via scripts/santa/relight.py).
+4. Plate + Ghost Editor (`S=~/.claude/skills/ghost-editor`, `P=reels/ep1`):
+   `python3 scripts/santa/assemble_plate.py ep1 $P`,
+   `python3 scripts/santa/words_json.py ep1 $P/build/raw.json && python3 $S/scripts/transcribe.py $P/assets/talk.mp4 --out $P/build/words.whisper.json --raw $P/build/raw.json`,
+   `python3 $S/scripts/face_track.py $P/assets/talk.mp4 --out $P/build/face.json`,
+   `python3 scripts/santa/make_reel.py ep1 $P`, `node $S/scripts/build.mjs $P`,
+   `python3 $S/scripts/approval_sheet.py $P`, then `finals.py preview|render|qa`.
+5. Records: `/home/user/openmontage-upstream/.venv/bin/python scripts/santa/openmontage_records.py ep1 --stage final`
+   (one OpenMontage avatar-spokesperson project per episode, series "ZOREV Secret Santa").
+Music: `scripts/santa/make_holiday_bed.py` (original theme). Stills: public/santa/cast/SOURCES.md.

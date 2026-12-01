@@ -13,3 +13,19 @@ out/stills/
 public/voice-test/
 # temp file while scripts/lipsync/restore_detail.py rewrites a take
 *.restored.mp4
+
+# Secret Santa series: big or regenerable media (stills are on Cloudinary, see public/santa/cast/SOURCES.md)
+public/santa/cast/*.png
+public/santa/voices/refs/
+public/santa/voices/takes/
+public/santa/voices/takes.log
+public/santa/broll/
+public/santa/audio/
+public/santa/ep*/takes/
+public/santa/ep*/dialogue.wav
+reels/*/assets/
+reels/*/broll/
+reels/*/build/
+reels/*/finals/
+reels/*/index.html
+reels/*/*.log

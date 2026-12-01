@@ -1,0 +1,86 @@
+{
+ "ep1-1": {
+  "take": "public/santa/voices/takes/ep1-1_s3.wav",
+  "tempo": 1.0
+ },
+ "ep1-2": {
+  "take": "public/santa/voices/takes/ep1-2_s1.wav",
+  "tempo": 1.0
+ },
+ "ep1-3": {
+  "take": "public/santa/voices/takes/ep1-3_s2p.wav",
+  "tempo": 0.95
+ },
+ "ep1-4": {
+  "take": "public/santa/voices/takes/ep1-4_s2.wav",
+  "tempo": 1.0
+ },
+ "ep1-5": {
+  "take": "public/santa/voices/takes/ep1-5_s2.wav",
+  "tempo": 1.0
+ },
+ "ep2-1": {
+  "take": "public/santa/voices/takes/ep2-1_s1.wav",
+  "tempo": 1.0
+ },
+ "ep2-2": {
+  "take": "public/santa/voices/takes/ep2-2_s1.wav",
+  "tempo": 0.9
+ },
+ "ep2-3": {
+  "take": "public/santa/voices/takes/ep2-3_s1.wav",
+  "tempo": 1.05
+ },
+ "ep2-4": {
+  "take": "public/santa/voices/takes/ep2-4_s3.wav",
+  "tempo": 1.0
+ },
+ "ep2-5": {
+  "take": "public/santa/voices/takes/ep2-5_s3.wav",
+  "tempo": 1.0
+ },
+ "ep2-6": {
+  "take": "public/santa/voices/takes/ep2-6_s1.wav",
+  "tempo": 1.0
+ },
+ "ep3-1": {
+  "take": "public/santa/voices/takes/ep3-1_s3.wav",
+  "tempo": 1.0
+ },
+ "ep3-2": {
+  "take": "public/santa/voices/takes/ep3-2_s2.wav",
+  "tempo": 1.0
+ },
+ "ep3-3": {
+  "take": "public/santa/voices/takes/ep3-3_s1.wav",
+  "tempo": 1.0
+ },
+ "ep3-4": {
+  "take": "public/santa/voices/takes/ep3-4_s1.wav",
+  "tempo": 1.0
+ },
+ "ep3-5": {
+  "take": "public/santa/voices/takes/ep3-5_s1.wav",
+  "tempo": 1.0
+ },
+ "ep4-1": {
+  "take": "public/santa/voices/takes/ep4-1_s3.wav",
+  "tempo": 1.0
+ },
+ "ep4-2": {
+  "take": "public/santa/voices/takes/ep4-2_s1.wav",
+  "tempo": 1.0
+ },
+ "ep4-3": {
+  "take": "public/santa/voices/takes/ep4-3_s1p.wav",
+  "tempo": 1.0
+ },
+ "ep4-4": {
+  "take": "public/santa/voices/takes/ep4-4_s1.wav",
+  "tempo": 1.12
+ },
+ "ep4-5": {
+  "take": "public/santa/voices/takes/ep4-5_s3.wav",
+  "tempo": 1.0
+ }
+}

@@ -1,0 +1,397 @@
+{
+ "id": "ep2",
+ "product": "Hearth",
+ "n": 2,
+ "end": 13.16,
+ "total": 15.76,
+ "outro": 2.6,
+ "lines": [
+  {
+   "id": "ep2-1",
+   "who": "priya",
+   "look": "base",
+   "text": "Jordan, why is my gift on fire?",
+   "start": 0.3,
+   "end": 2.127,
+   "words": [
+    {
+     "text": "Jordan,",
+     "start": 0.3,
+     "end": 1.04
+    },
+    {
+     "text": "why",
+     "start": 1.04,
+     "end": 1.12
+    },
+    {
+     "text": "is",
+     "start": 1.12,
+     "end": 1.28
+    },
+    {
+     "text": "my",
+     "start": 1.28,
+     "end": 1.46
+    },
+    {
+     "text": "gift",
+     "start": 1.46,
+     "end": 1.72
+    },
+    {
+     "text": "on",
+     "start": 1.72,
+     "end": 1.87
+    },
+    {
+     "text": "fire?",
+     "start": 1.87,
+     "end": 2.42
+    }
+   ],
+   "loose": []
+  },
+  {
+   "id": "ep2-2",
+   "who": "jordan",
+   "look": "base",
+   "text": "Put your hand in it.",
+   "start": 2.348,
+   "end": 3.247,
+   "words": [
+    {
+     "text": "Put",
+     "start": 2.348,
+     "end": 2.647
+    },
+    {
+     "text": "your",
+     "start": 2.647,
+     "end": 2.948
+    },
+    {
+     "text": "hand",
+     "start": 2.948,
+     "end": 3.248
+    },
+    {
+     "text": "in",
+     "start": 3.248,
+     "end": 3.548
+    },
+    {
+     "text": "it.",
+     "start": 3.548,
+     "end": 3.848
+    }
+   ],
+   "loose": [
+    "Put",
+    "your",
+    "hand",
+    "in",
+    "it."
+   ]
+  },
+  {
+   "id": "ep2-3",
+   "who": "priya",
+   "look": "base",
+   "text": "Absolutely not.",
+   "start": 3.427,
+   "end": 4.8,
+   "words": [
+    {
+     "text": "Absolutely",
+     "start": 3.427,
+     "end": 4.467
+    },
+    {
+     "text": "not.",
+     "start": 4.467,
+     "end": 4.827
+    }
+   ],
+   "loose": []
+  },
+  {
+   "id": "ep2-4",
+   "who": "priya",
+   "look": "lit",
+   "text": "Wait... it's mist?",
+   "start": 6.65,
+   "end": 8.039,
+   "words": [
+    {
+     "text": "Wait...",
+     "start": 6.65,
+     "end": 7.34
+    },
+    {
+     "text": "it's",
+     "start": 7.34,
+     "end": 7.52
+    },
+    {
+     "text": "mist?",
+     "start": 7.52,
+     "end": 7.785
+    }
+   ],
+   "loose": []
+  },
+  {
+   "id": "ep2-5",
+   "who": "jordan",
+   "look": "vo",
+   "text": "Cool mist. Warm light. No real flame.",
+   "start": 8.339,
+   "end": 10.673,
+   "words": [
+    {
+     "text": "Cool",
+     "start": 8.339,
+     "end": 8.699
+    },
+    {
+     "text": "mist.",
+     "start": 8.699,
+     "end": 9.339
+    },
+    {
+     "text": "Warm",
+     "start": 9.339,
+     "end": 9.669
+    },
+    {
+     "text": "light.",
+     "start": 9.669,
+     "end": 10.339
+    },
+    {
+     "text": "No",
+     "start": 10.339,
+     "end": 10.639
+    },
+    {
+     "text": "real",
+     "start": 10.639,
+     "end": 10.939
+    },
+    {
+     "text": "flame.",
+     "start": 10.939,
+     "end": 11.239
+    }
+   ],
+   "loose": [
+    "No",
+    "real",
+    "flame."
+   ]
+  },
+  {
+   "id": "ep2-6",
+   "who": "priya",
+   "look": "lit",
+   "text": "Okay. You're forgiven for the socks.",
+   "start": 10.973,
+   "end": 12.71,
+   "words": [
+    {
+     "text": "Okay.",
+     "start": 10.973,
+     "end": 11.283
+    },
+    {
+     "text": "You're",
+     "start": 11.283,
+     "end": 11.511
+    },
+    {
+     "text": "forgiven",
+     "start": 11.663,
+     "end": 11.963
+    },
+    {
+     "text": "for",
+     "start": 12.143,
+     "end": 12.283
+    },
+    {
+     "text": "the",
+     "start": 12.283,
+     "end": 12.443
+    },
+    {
+     "text": "socks.",
+     "start": 12.443,
+     "end": 12.753
+    }
+   ],
+   "loose": []
+  }
+ ],
+ "edit": [
+  {
+   "take": "priya@main",
+   "start": 0.0,
+   "end": 2.227
+  },
+  {
+   "take": "jordan@base2",
+   "start": 2.227,
+   "end": 3.367
+  },
+  {
+   "take": "priya@main",
+   "start": 3.367,
+   "end": 13.16
+  }
+ ],
+ "broll": [
+  {
+   "src": "hearth_orange_pushin.mp4",
+   "in": 0.6,
+   "from": "L1.m+0.15",
+   "to": "L1.e+0.1",
+   "zoom": [
+    1.06,
+    1.12
+   ],
+   "start": 1.363,
+   "end": 2.227
+  },
+  {
+   "src": "hand_mist_split.mp4",
+   "in": 4.6,
+   "from": "L3.e+0.15",
+   "to": "L4.e+0.1",
+   "mode": "split",
+   "h": 960,
+   "shift": 560,
+   "start": 4.95,
+   "end": 8.139
+  },
+  {
+   "src": "hearth_orange_pushin.mp4",
+   "in": 4.5,
+   "from": "L4.e+0.15",
+   "to": "L5.m+0.1",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "start": 8.189,
+   "end": 9.606
+  },
+  {
+   "src": "hearth_blue_pushin.mp4",
+   "in": 2.0,
+   "from": "L5.m+0.1",
+   "to": "L5.e+0.15",
+   "zoom": [
+    1.02,
+    1.08
+   ],
+   "start": 9.606,
+   "end": 10.823
+  },
+  {
+   "src": "hearth_orange_pushin.mp4",
+   "in": 6.8,
+   "from": "end",
+   "to": "total",
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "start": 13.16,
+   "end": 15.76
+  }
+ ],
+ "sfx": [
+  {
+   "at": "L3.e+0.15",
+   "kit": "whoosh-2",
+   "db": -6,
+   "why": "hand into the flame",
+   "start": 4.95
+  }
+ ],
+ "takes": {
+  "priya@main": {
+   "still": "public/santa/cast/priya-base.png",
+   "start": 0.0,
+   "end": 15.76,
+   "seconds": 15.76,
+   "visible": [
+    [
+     0.0,
+     1.363
+    ],
+    [
+     3.367,
+     8.189
+    ],
+    [
+     10.823,
+     13.16
+    ]
+   ],
+   "lipsync": [
+    [
+     0.18,
+     1.463
+    ],
+    [
+     3.307,
+     4.98
+    ],
+    [
+     6.53,
+     8.219
+    ],
+    [
+     10.853,
+     12.89
+    ]
+   ],
+   "relight": {
+    "mode": "hearth",
+    "from": "0",
+    "ramp": 0.0,
+    "start": 0.0
+   }
+  },
+  "jordan@base2": {
+   "still": "public/santa/cast/jordan-base.png",
+   "start": 1.627,
+   "end": 3.597,
+   "seconds": 1.97,
+   "visible": [
+    [
+     0.6,
+     1.74
+    ]
+   ],
+   "lipsync": [
+    [
+     0.601,
+     1.8
+    ]
+   ],
+   "relight": null
+  }
+ },
+ "texts": {
+  "hook": "SECRET SANTA 2/4",
+  "endcard": {
+   "title": "Shop Zorev. Link in bio.",
+   "line": "ZOREV Hearth \u00b7 Secret Santa 2/4",
+   "url": "@zorevhousing"
+  }
+ },
+ "music": {}
+}

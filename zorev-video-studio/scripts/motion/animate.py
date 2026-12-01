@@ -253,6 +253,48 @@ class Animator:
         return paste_back(out, self.M, self.img, self.mask)
 
 
+def eased_curve(keys, t):
+    """[[seconds, value], ...] -> per-frame values, smoothstep-eased between keys, held outside"""
+    kt, kv = np.array([k[0] for k in keys], float), np.array([k[1] for k in keys], float)
+    seg = np.clip(np.searchsorted(kt, t, side="right") - 1, 0, len(kt) - 1)
+    nxt = np.clip(seg + 1, 0, len(kt) - 1)
+    span = np.maximum(kt[nxt] - kt[seg], 1e-6)
+    u = np.clip((t - kt[seg]) / span, 0, 1)
+    u = u * u * (3 - 2 * u)
+    return np.where(t < kt[0], kv[0], kv[seg] + (kv[nxt] - kv[seg]) * u)
+
+
+def apply_overlay(perf, spec, n):
+    """Acting on top of a voice-driven take (skits): each curve in spec["curves"] is
+    added to the take's own curve, or replaces it when given as {"mode": "set", "keys": [...]};
+    eye_close keeps the take's blinks and only widens (< 0) or closes between them;
+    spec["blinks"] adds blinks, spec["mute_blinks"] = [[a, b], ...] drops the take's own
+    blinks inside those windows (e.g. eyes wide open during a reveal)."""
+    t = np.arange(n) / FPS
+    closure = [0.5, 0.95, 1.0, 0.7, 0.35, 0.1]
+    for a, b in spec.get("mute_blinks", []):
+        win = (t >= a) & (t < b)
+        perf["eye_close"] = np.where(win & (perf["eye_close"] > 0), 0.0, perf["eye_close"])
+        perf["blinks"] = [x for x in perf["blinks"] if not (a <= x < b)]
+    for name, c in spec.get("curves", {}).items():
+        mode, keys = (c.get("mode", "add"), c["keys"]) if isinstance(c, dict) else ("add", c)
+        v = eased_curve(keys, t)
+        base = perf.get(name, np.full(n, 1.0 if name == "breath" else 0.0))
+        if name == "eye_close":
+            perf[name] = np.where(base > 0.01, base, base + v)
+        elif name == "breath":
+            perf[name] = base * v if mode == "add" else v
+        else:
+            perf[name] = base + v if mode == "add" else v
+    for b in spec.get("blinks", []):
+        i0 = int(round(b * FPS))
+        for k, c in enumerate(closure):
+            if 0 <= i0 + k < n:
+                perf["eye_close"][i0 + k] = max(perf["eye_close"][i0 + k], c)
+        perf["blinks"] = sorted(list(perf["blinks"]) + [b])
+    return perf
+
+
 def keyed_performance(spec, n):
     """A silent performance from keyframes: each curve is [[seconds, value], ...],
     eased between keys; a little idle sway and breathing are added so the face
@@ -300,6 +342,8 @@ def main():
     ap.add_argument("--double-take", action="store_true", help="skit reaction: glance, snap back, wide eyes")
     ap.add_argument("--keys", help="keyframed performance json (no narration): "
                     '{"seconds": S, "curves": {"yaw": [[t, v], ...], ...}, "blinks": [t, ...]}')
+    ap.add_argument("--overlay", help="acting keyed on top of the voice-driven take (see apply_overlay)")
+    ap.add_argument("--visible", help="seconds the take is on screen, e.g. 0-2.4,6.1-9.0; other frames hold still")
     a = ap.parse_args()
 
     img = cv2.cvtColor(cv2.imread(a.image), cv2.COLOR_BGR2RGB)
@@ -332,7 +376,14 @@ def main():
         voice = a.voice or os.path.join(ROOT, "public/ads", a.key, "voice.wav")
         n = int(round(a.seconds * FPS))
         perf = performance(ad, voice, n, double_take=a.double_take)
-    if a.full or a.keys:
+        if a.overlay:
+            perf = apply_overlay(perf, json.load(open(a.overlay)), n)
+    if a.visible:
+        vis = np.zeros(n, bool)
+        for w in a.visible.split(","):
+            x, y = (float(v) for v in w.split("-"))
+            vis[max(0, int((x - 0.12) * FPS)):int((y + 0.12) * FPS) + 1] = True
+    elif a.full or a.keys:
         vis = np.ones(n, bool)
     else:
         # on screen in the edit: hook (until hookEnd) and closing (from ctaStart); small margins
