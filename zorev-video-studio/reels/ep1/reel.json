@@ -1,0 +1,200 @@
+{
+ "title": "ZOREV Secret Santa 1/4: Nova",
+ "source": "assets/talk.mp4",
+ "words": "build/words.whisper.json",
+ "face": "build/face.json",
+ "fps": 30,
+ "platform": "instagram",
+ "sfxProfile": "restrained",
+ "outro": 2.6,
+ "takes": [
+  {
+   "a": 0.0,
+   "b": 11.42,
+   "note": "the assembled skit plate (one take)"
+  }
+ ],
+ "zoom": {
+  "origin": "50% 43%",
+  "snaps": [],
+  "pushes": [
+   {
+    "at": 5.312,
+    "z": 1.07,
+    "up": 0.6,
+    "until": 7.051,
+    "down": 0.25
+   },
+   {
+    "at": 9.931,
+    "z": 1.1,
+    "up": 0.5,
+    "until": 11.37,
+    "down": 0.2
+   }
+  ],
+  "snapSfx": false
+ },
+ "captions": {
+  "style": "karaoke-fill",
+  "accent": "#9FD8FF",
+  "group": 3,
+  "fixes": {
+   "pria": "Priya",
+   "prya": "Priya",
+   "maia": "Maya",
+   "kevan": "Kevin"
+  }
+ },
+ "brand": {
+  "accent": "#9FD8FF",
+  "accentDark": "#9FD8FF",
+  "ink": "#141414",
+  "onAccent": "#141414"
+ },
+ "music": {
+  "src": "assets/music.wav",
+  "db": -13,
+  "fadeIn": 0.2,
+  "fadeOut": 1.4,
+  "duck": [
+   {
+    "from": 0.35,
+    "to": 2.294,
+    "db": -6
+   },
+   {
+    "from": 2.514,
+    "to": 3.612,
+    "db": -6
+   },
+   {
+    "from": 5.662,
+    "to": 6.951,
+    "db": -6
+   },
+   {
+    "from": 7.251,
+    "to": 9.731,
+    "db": -6
+   },
+   {
+    "from": 10.031,
+    "to": 10.97,
+    "db": -6
+   }
+  ]
+ },
+ "beats": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "words": [
+    {
+     "text": "SECRET",
+     "at": 0.05
+    },
+    {
+     "text": "SANTA",
+     "at": 0.19
+    },
+    {
+     "text": "1/4",
+     "at": 0.33
+    }
+   ],
+   "to": 2.39,
+   "y": 140,
+   "size": 76,
+   "anim": "pop",
+   "color": "#ffffff",
+   "glow": "#9FD8FF",
+   "tracking": "-1px"
+  },
+  {
+   "type": "broll",
+   "src": "broll/reveal_nova.mp4",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "at": 3.812,
+   "to": 5.112
+  },
+  {
+   "type": "broll",
+   "src": "broll/nova_ceiling_nightstand.mp4",
+   "in": 0.8,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "at": 7.151,
+   "to": 8.591
+  },
+  {
+   "type": "broll",
+   "src": "broll/nova_hand_tilt.mp4",
+   "in": 1.5,
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "at": 8.591,
+   "to": 9.881
+  },
+  {
+   "type": "broll",
+   "src": "broll/nova_ceiling_phone.mp4",
+   "in": 6.0,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "at": "outro+0",
+   "to": "end"
+  },
+  {
+   "type": "endcard",
+   "at": "outro+0.2",
+   "title": "Shop Zorev. Link in bio.",
+   "line": "ZOREV Nova \u00b7 Secret Santa 1/4",
+   "url": "@zorevhousing"
+  },
+  {
+   "type": "title",
+   "at": "outro+0.05",
+   "to": "end",
+   "y": 330,
+   "size": 132,
+   "anim": "blur",
+   "color": "#ffffff",
+   "glow": "#9FD8FF",
+   "tracking": "-3px",
+   "sfx": "none",
+   "words": [
+    {
+     "text": "ZOREV",
+     "at": "outro+0.05"
+    },
+    {
+     "text": "NOVA",
+     "at": "outro+0.3"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "at": 3.812,
+   "id": "light-switch",
+   "db": -4
+  },
+  {
+   "at": 4.162,
+   "id": "whoosh-1",
+   "db": -4
+  }
+ ]
+}
