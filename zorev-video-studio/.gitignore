@@ -32,3 +32,4 @@ reels/*/*.log
 public/santa/render.log
 reels/*/.hyperframes/
 reels/*/index.nomusic.html
+reels-*.log
