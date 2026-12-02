@@ -143,24 +143,24 @@
   },
   {
    "type": "broll",
-   "src": "broll/b3_hearth_orange_pushin.mp4",
-   "in": 0,
-   "zoom": [
-    1.0,
-    1.06
-   ],
-   "at": 8.189,
-   "to": 9.606
-  },
-  {
-   "type": "broll",
-   "src": "broll/b4_hearth_blue_pushin.mp4",
+   "src": "broll/b3_hearth_blue_pushin.mp4",
    "in": 0,
    "zoom": [
     1.02,
     1.08
    ],
-   "at": 9.606,
+   "at": 8.189,
+   "to": 9.256
+  },
+  {
+   "type": "broll",
+   "src": "broll/b4_hearth_orange_pushin.mp4",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "at": 9.256,
    "to": 10.823
   },
   {
