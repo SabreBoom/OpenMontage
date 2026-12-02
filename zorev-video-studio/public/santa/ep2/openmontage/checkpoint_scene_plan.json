@@ -1,0 +1,82 @@
+{
+  "version": "1.0",
+  "project_id": "zorev-secret-santa-2-hearth",
+  "pipeline_type": "avatar-spokesperson",
+  "stage": "scene_plan",
+  "status": "completed",
+  "timestamp": "2026-12-02T05:37:35.501084+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "scenes": [
+        {
+          "id": "shot1",
+          "type": "talking_head",
+          "description": "priya@main",
+          "start_seconds": 0.0,
+          "end_seconds": 2.227,
+          "framing": "medium close-up, eyes to lens (POV of the other friend)"
+        },
+        {
+          "id": "broll1",
+          "type": "broll",
+          "description": "hearth_orange_pushin.mp4",
+          "start_seconds": 1.363,
+          "end_seconds": 2.227,
+          "framing": "full screen"
+        },
+        {
+          "id": "shot2",
+          "type": "talking_head",
+          "description": "jordan@base2",
+          "start_seconds": 2.227,
+          "end_seconds": 3.367,
+          "framing": "medium close-up, eyes to lens (POV of the other friend)"
+        },
+        {
+          "id": "shot3",
+          "type": "talking_head",
+          "description": "priya@main",
+          "start_seconds": 3.367,
+          "end_seconds": 13.16,
+          "framing": "medium close-up, eyes to lens (POV of the other friend)"
+        },
+        {
+          "id": "broll2",
+          "type": "broll",
+          "description": "hand_mist_split.mp4",
+          "start_seconds": 4.95,
+          "end_seconds": 8.139,
+          "framing": "split screen"
+        },
+        {
+          "id": "broll3",
+          "type": "broll",
+          "description": "hearth_blue_pushin.mp4",
+          "start_seconds": 8.189,
+          "end_seconds": 9.256,
+          "framing": "full screen"
+        },
+        {
+          "id": "broll4",
+          "type": "broll",
+          "description": "hearth_orange_pushin.mp4",
+          "start_seconds": 9.256,
+          "end_seconds": 10.823,
+          "framing": "full screen"
+        },
+        {
+          "id": "broll5",
+          "type": "broll",
+          "description": "hearth_orange_pushin.mp4",
+          "start_seconds": 13.16,
+          "end_seconds": 15.76,
+          "framing": "full screen"
+        }
+      ]
+    }
+  }
+}

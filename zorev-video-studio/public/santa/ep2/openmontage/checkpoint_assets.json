@@ -1,0 +1,102 @@
+{
+  "version": "1.0",
+  "project_id": "zorev-secret-santa-2-hearth",
+  "pipeline_type": "avatar-spokesperson",
+  "stage": "assets",
+  "status": "completed",
+  "timestamp": "2026-12-02T05:37:35.608845+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "asset_manifest": {
+      "version": "1.0",
+      "assets": [
+        {
+          "id": "priya@main",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/public/santa/ep2/takes/priya@main/take.mp4",
+          "source_tool": "LivePortrait + MuseTalk (scripts/santa/render_takes.py)",
+          "scene_id": "priya@main",
+          "provider": "local",
+          "cost_usd": 0,
+          "duration_seconds": 15.76
+        },
+        {
+          "id": "jordan@base2",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/public/santa/ep2/takes/jordan@base2/take.mp4",
+          "source_tool": "LivePortrait + MuseTalk (scripts/santa/render_takes.py)",
+          "scene_id": "jordan@base2",
+          "provider": "local",
+          "cost_usd": 0,
+          "duration_seconds": 1.97
+        },
+        {
+          "id": "dialogue",
+          "type": "narration",
+          "path": "/home/user/OpenMontage/zorev-video-studio/public/santa/ep2/dialogue.wav",
+          "source_tool": "Chatterbox TTS (scripts/santa/voice_takes.py)",
+          "scene_id": "all",
+          "provider": "local",
+          "cost_usd": 0
+        },
+        {
+          "id": "theme",
+          "type": "music",
+          "path": "/home/user/OpenMontage/zorev-video-studio/reels/ep2/assets/music.wav",
+          "source_tool": "scripts/santa/make_holiday_bed.py",
+          "scene_id": "all",
+          "provider": "local",
+          "cost_usd": 0
+        },
+        {
+          "id": "broll1",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/reels/ep2/broll/hearth_orange_pushin.mp4",
+          "source_tool": "ZOREV product footage (Higgsfield clips), upscaled",
+          "scene_id": "broll1",
+          "provider": "user library",
+          "cost_usd": 0
+        },
+        {
+          "id": "broll2",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/reels/ep2/broll/hand_mist_split.mp4",
+          "source_tool": "ZOREV product footage (Higgsfield clips), upscaled",
+          "scene_id": "broll2",
+          "provider": "user library",
+          "cost_usd": 0
+        },
+        {
+          "id": "broll3",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/reels/ep2/broll/hearth_blue_pushin.mp4",
+          "source_tool": "ZOREV product footage (Higgsfield clips), upscaled",
+          "scene_id": "broll3",
+          "provider": "user library",
+          "cost_usd": 0
+        },
+        {
+          "id": "broll4",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/reels/ep2/broll/hearth_orange_pushin.mp4",
+          "source_tool": "ZOREV product footage (Higgsfield clips), upscaled",
+          "scene_id": "broll4",
+          "provider": "user library",
+          "cost_usd": 0
+        },
+        {
+          "id": "broll5",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/reels/ep2/broll/hearth_orange_pushin.mp4",
+          "source_tool": "ZOREV product footage (Higgsfield clips), upscaled",
+          "scene_id": "broll5",
+          "provider": "user library",
+          "cost_usd": 0
+        }
+      ],
+      "total_cost_usd": 0
+    }
+  }
+}

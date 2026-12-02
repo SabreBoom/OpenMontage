@@ -1,0 +1,84 @@
+{
+  "version": "1.0",
+  "project_id": "zorev-secret-santa-3-nimbus",
+  "pipeline_type": "avatar-spokesperson",
+  "stage": "assets",
+  "status": "completed",
+  "timestamp": "2026-12-02T05:37:36.384862+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "asset_manifest": {
+      "version": "1.0",
+      "assets": [
+        {
+          "id": "leo@main",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/public/santa/ep3/takes/leo@main/take.mp4",
+          "source_tool": "LivePortrait + MuseTalk (scripts/santa/render_takes.py)",
+          "scene_id": "leo@main",
+          "provider": "local",
+          "cost_usd": 0,
+          "duration_seconds": 15.483
+        },
+        {
+          "id": "priya@base3",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/public/santa/ep3/takes/priya@base3/take.mp4",
+          "source_tool": "LivePortrait + MuseTalk (scripts/santa/render_takes.py)",
+          "scene_id": "priya@base3",
+          "provider": "local",
+          "cost_usd": 0,
+          "duration_seconds": 2.537
+        },
+        {
+          "id": "dialogue",
+          "type": "narration",
+          "path": "/home/user/OpenMontage/zorev-video-studio/public/santa/ep3/dialogue.wav",
+          "source_tool": "Chatterbox TTS (scripts/santa/voice_takes.py)",
+          "scene_id": "all",
+          "provider": "local",
+          "cost_usd": 0
+        },
+        {
+          "id": "theme",
+          "type": "music",
+          "path": "/home/user/OpenMontage/zorev-video-studio/reels/ep3/assets/music.wav",
+          "source_tool": "scripts/santa/make_holiday_bed.py",
+          "scene_id": "all",
+          "provider": "local",
+          "cost_usd": 0
+        },
+        {
+          "id": "broll1",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/reels/ep3/broll/nimbus_blue_pushin.mp4",
+          "source_tool": "ZOREV product footage (Higgsfield clips), upscaled",
+          "scene_id": "broll1",
+          "provider": "user library",
+          "cost_usd": 0
+        },
+        {
+          "id": "broll2",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/reels/ep3/broll/nimbus_color_pushin.mp4",
+          "source_tool": "ZOREV product footage (Higgsfield clips), upscaled",
+          "scene_id": "broll2",
+          "provider": "user library",
+          "cost_usd": 0
+        },
+        {
+          "id": "broll3",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/reels/ep3/broll/nimbus_blue_pushin.mp4",
+          "source_tool": "ZOREV product footage (Higgsfield clips), upscaled",
+          "scene_id": "broll3",
+          "provider": "user library",
+          "cost_usd": 0
+        }
+      ],
+      "total_cost_usd": 0
+    }
+  }
+}

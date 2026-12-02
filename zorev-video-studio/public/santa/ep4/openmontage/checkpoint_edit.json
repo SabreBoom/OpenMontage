@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "project_id": "zorev-secret-santa-4-medusa",
+  "pipeline_type": "avatar-spokesperson",
+  "stage": "edit",
+  "status": "completed",
+  "timestamp": "2026-12-02T05:37:37.135499+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "edit_decisions": {
+      "version": "1.0",
+      "cuts": [
+        {
+          "id": "shot1",
+          "source": "maya@main",
+          "in_seconds": 0.0,
+          "out_seconds": 2.347,
+          "layer": "primary"
+        },
+        {
+          "id": "shot2",
+          "source": "leo@base4",
+          "in_seconds": 2.347,
+          "out_seconds": 3.987,
+          "layer": "primary"
+        },
+        {
+          "id": "shot3",
+          "source": "maya@main",
+          "in_seconds": 3.987,
+          "out_seconds": 12.574,
+          "layer": "primary"
+        },
+        {
+          "id": "broll1",
+          "source": "medusa_macro_desk.mp4",
+          "in_seconds": 3.987,
+          "out_seconds": 5.137,
+          "layer": "overlay"
+        },
+        {
+          "id": "broll2",
+          "source": "medusa_macro_desk.mp4",
+          "in_seconds": 7.047,
+          "out_seconds": 8.992,
+          "layer": "overlay"
+        },
+        {
+          "id": "broll3",
+          "source": "medusa_macro_desk.mp4",
+          "in_seconds": 8.992,
+          "out_seconds": 10.987,
+          "layer": "overlay"
+        },
+        {
+          "id": "broll4",
+          "source": "medusa_macro_desk.mp4",
+          "in_seconds": 12.574,
+          "out_seconds": 15.174,
+          "layer": "overlay"
+        }
+      ],
+      "render_runtime": "hyperframes",
+      "composition_mode": "atelier",
+      "renderer_family": "presenter",
+      "subtitles": {
+        "enabled": true,
+        "style": "karaoke-fill (Ghost Editor caption template)"
+      },
+      "metadata": {
+        "editor": "Ghost Editor (kurbaitaev/ghost-editor), reel.json",
+        "reel_json": "/home/user/OpenMontage/zorev-video-studio/reels/ep4/reel.json"
+      }
+    }
+  }
+}

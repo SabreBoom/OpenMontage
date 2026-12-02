@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "project_id": "zorev-secret-santa-2-hearth",
+  "pipeline_type": "avatar-spokesperson",
+  "stage": "script",
+  "status": "completed",
+  "timestamp": "2026-12-02T05:37:35.432889+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "script": {
+      "version": "1.0",
+      "title": "ZOREV Secret Santa 2/4: Hearth",
+      "total_duration_seconds": 15.76,
+      "sections": [
+        {
+          "id": "ep2-1",
+          "label": "Priya (base)",
+          "text": "Jordan, why is my gift on fire?",
+          "start_seconds": 0.3,
+          "end_seconds": 2.127
+        },
+        {
+          "id": "ep2-2",
+          "label": "Jordan (base)",
+          "text": "Put your hand in it.",
+          "start_seconds": 2.348,
+          "end_seconds": 3.247
+        },
+        {
+          "id": "ep2-3",
+          "label": "Priya (base)",
+          "text": "Absolutely not.",
+          "start_seconds": 3.427,
+          "end_seconds": 4.8
+        },
+        {
+          "id": "ep2-4",
+          "label": "Priya (lit)",
+          "text": "Wait... it's mist?",
+          "start_seconds": 6.65,
+          "end_seconds": 8.039
+        },
+        {
+          "id": "ep2-5",
+          "label": "Jordan (vo)",
+          "text": "Cool mist. Warm light. No real flame.",
+          "start_seconds": 8.339,
+          "end_seconds": 10.673
+        },
+        {
+          "id": "ep2-6",
+          "label": "Priya (lit)",
+          "text": "Okay. You're forgiven for the socks.",
+          "start_seconds": 10.973,
+          "end_seconds": 12.71
+        }
+      ],
+      "metadata": {
+        "facts_source": "live Shopify listings, checked 2026-12-01",
+        "cta_language": "on-screen end card"
+      }
+    }
+  }
+}
