@@ -1,0 +1,41 @@
+{
+ "file": "/home/user/OpenMontage/zorev-ad-studio/final-ads/04-medusa-jellyfish-ad.mp4",
+ "size_mb": 21.24,
+ "duration_s": 23.0,
+ "video": {
+  "codec": "h264",
+  "profile": "High",
+  "level": 42,
+  "w": 1080,
+  "h": 1920,
+  "fps": "30/1",
+  "pix_fmt": "yuv420p",
+  "color": [
+   "bt709",
+   "bt709",
+   "bt709"
+  ],
+  "frames": 690,
+  "bitrate_kbps": 7114
+ },
+ "audio": {
+  "codec": "aac",
+  "profile": "LC",
+  "sr": 48000,
+  "ch": 2,
+  "bitrate_kbps": 265
+ },
+ "loudness_lufs": -14.7,
+ "true_peak_dbfs": -1.3,
+ "repaired_black_frames": [],
+ "faststart": true,
+ "checks": {
+  "1080x1920": true,
+  "30fps": true,
+  "h264_high": true,
+  "aac_48k_stereo": true,
+  "duration_20_30s": true,
+  "loudness_-14": true,
+  "true_peak_<=-1": true
+ }
+}

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: medusa-shipping-claim
+expected_outcome: |
+  Three primary texts and a headline for Medusa that use the live $34.99 price, and mention free shipping only as
+  "free US shipping on orders over $50" (e.g. paired with a second item / the bundle discount), explaining briefly
+  why Medusa alone can't be sold as free-shipping. No invented urgency, reviews or discounts.

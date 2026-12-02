@@ -1,0 +1,480 @@
+{
+ "id": "nimbus",
+ "duration": 28.8,
+ "accent": "#A9D3F5",
+ "accent2": "#E9DFD0",
+ "glow": "#8FC3EE",
+ "shots": [
+  {
+   "from": 0.0,
+   "to": 4.0,
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "grade": {
+    "sat": 1.05
+   },
+   "kind": "video",
+   "src": "footage/nimbus_blue_pushin.rs.mp4",
+   "start": 5.6
+  },
+  {
+   "from": 4.0,
+   "to": 6.3,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "grade": {
+    "sat": 0.6,
+    "bright": 0.8,
+    "contrast": 1.12,
+    "tint": "#2d4a7a",
+    "tintOpacity": 0.4,
+    "tintBlend": "soft-light"
+   },
+   "kind": "video",
+   "src": "footage/m22729.rs.mp4",
+   "start": 0.5
+  },
+  {
+   "from": 6.3,
+   "to": 8.9,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "grade": {
+    "bright": 0.8,
+    "sat": 0.9,
+    "tint": "#ffb070",
+    "tintOpacity": 0.32,
+    "tintBlend": "soft-light"
+   },
+   "kind": "video",
+   "src": "footage/m1724.rs.mp4",
+   "start": 2.0
+  },
+  {
+   "from": 8.9,
+   "to": 11.6,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kind": "video",
+   "src": "footage/nimbus_blue_pushin.rs.mp4",
+   "start": 0.0
+  },
+  {
+   "from": 11.6,
+   "to": 14.4,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "kind": "video",
+   "src": "footage/nimbus_oil_button.rs.mp4",
+   "start": 5.6
+  },
+  {
+   "from": 14.4,
+   "to": 16.2,
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "focus": [
+    0.5,
+    0.58
+   ],
+   "kind": "video",
+   "src": "footage/nimbus_blue_pushin.rs.mp4",
+   "start": 7.4
+  },
+  {
+   "from": 16.2,
+   "to": 17.5,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "grade": {
+    "sat": 0.7,
+    "bright": 0.72,
+    "tint": "#4a6a9a",
+    "tintOpacity": 0.35,
+    "tintBlend": "soft-light"
+   },
+   "kind": "video",
+   "src": "footage/m1751.rs.mp4",
+   "start": 3.0
+  },
+  {
+   "from": 17.5,
+   "to": 20.4,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kind": "video",
+   "src": "footage/nimbus_color_pushin.rs.mp4",
+   "start": 4.0
+  },
+  {
+   "from": 20.4,
+   "to": 22.4,
+   "zoom": [
+    1.02,
+    1.07
+   ],
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "kind": "video",
+   "src": "footage/nimbus_oil_button.rs.mp4",
+   "start": 8.6
+  },
+  {
+   "from": 22.4,
+   "to": 24.6,
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kind": "video",
+   "src": "footage/nimbus_color_pushin.rs.mp4",
+   "start": 7.6
+  }
+ ],
+ "captions": [
+  {
+   "a": 4.7,
+   "b": 5.74,
+   "y": 1150,
+   "words": [
+    {
+     "w": "There's",
+     "a": 4.74,
+     "b": 4.98
+    },
+    {
+     "w": "just",
+     "a": 5.1,
+     "b": 5.22
+    },
+    {
+     "w": "something",
+     "a": 5.3,
+     "b": 5.7
+    }
+   ]
+  },
+  {
+   "a": 5.74,
+   "b": 6.54,
+   "y": 1150,
+   "words": [
+    {
+     "w": "about",
+     "a": 5.78,
+     "b": 6.02
+    },
+    {
+     "w": "the",
+     "a": 6.06,
+     "b": 6.1
+    },
+    {
+     "w": "sound",
+     "a": 6.26,
+     "b": 6.5
+    }
+   ]
+  },
+  {
+   "a": 6.54,
+   "b": 7.1,
+   "y": 1150,
+   "words": [
+    {
+     "w": "of",
+     "a": 6.58,
+     "b": 6.66
+    },
+    {
+     "w": "rain",
+     "a": 6.74,
+     "b": 6.98
+    },
+    {
+     "w": "at",
+     "a": 7.02,
+     "b": 7.06
+    }
+   ]
+  },
+  {
+   "a": 7.1,
+   "b": 8.07,
+   "y": 1150,
+   "words": [
+    {
+     "w": "night.",
+     "a": 7.14,
+     "b": 7.62
+    }
+   ]
+  },
+  {
+   "a": 9.78,
+   "b": 10.54,
+   "y": 1150,
+   "words": [
+    {
+     "w": "This",
+     "a": 9.82,
+     "b": 9.86
+    },
+    {
+     "w": "little",
+     "a": 9.94,
+     "b": 10.18
+    },
+    {
+     "w": "rain",
+     "a": 10.26,
+     "b": 10.5
+    }
+   ]
+  },
+  {
+   "a": 10.54,
+   "b": 11.46,
+   "y": 1150,
+   "words": [
+    {
+     "w": "cloud",
+     "a": 10.58,
+     "b": 10.82
+    },
+    {
+     "w": "brings",
+     "a": 10.9,
+     "b": 11.14
+    },
+    {
+     "w": "that",
+     "a": 11.22,
+     "b": 11.38
+    }
+   ]
+  },
+  {
+   "a": 11.46,
+   "b": 12.7,
+   "y": 1150,
+   "words": [
+    {
+     "w": "atmosphere",
+     "a": 11.5,
+     "b": 12.1
+    },
+    {
+     "w": "right",
+     "a": 12.26,
+     "b": 12.5
+    },
+    {
+     "w": "to",
+     "a": 12.58,
+     "b": 12.66
+    }
+   ]
+  },
+  {
+   "a": 12.7,
+   "b": 13.75,
+   "y": 1150,
+   "words": [
+    {
+     "w": "your",
+     "a": 12.74,
+     "b": 12.82
+    },
+    {
+     "w": "room.",
+     "a": 12.9,
+     "b": 13.3
+    }
+   ]
+  },
+  {
+   "a": 20.69,
+   "b": 21.89,
+   "y": 1150,
+   "words": [
+    {
+     "w": "Make",
+     "a": 20.73,
+     "b": 20.97
+    },
+    {
+     "w": "every",
+     "a": 21.05,
+     "b": 21.29
+    },
+    {
+     "w": "evening",
+     "a": 21.45,
+     "b": 21.85
+    }
+   ]
+  },
+  {
+   "a": 21.89,
+   "b": 23.09,
+   "y": 1150,
+   "words": [
+    {
+     "w": "a",
+     "a": 21.93,
+     "b": 22.01
+    },
+    {
+     "w": "little",
+     "a": 22.17,
+     "b": 22.33
+    },
+    {
+     "w": "cozier",
+     "a": 22.41,
+     "b": 22.89
+    }
+   ]
+  },
+  {
+   "a": 23.09,
+   "b": 24.6,
+   "y": 1236,
+   "words": [
+    {
+     "w": "with",
+     "a": 23.13,
+     "b": 23.29
+    },
+    {
+     "w": "Nimbus.",
+     "a": 23.37,
+     "b": 24.17
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "type": "hook",
+   "text": "RAINY NIGHT\nVIBES \ud83c\udf27\ufe0f",
+   "from": 0.0,
+   "to": 3.95,
+   "y": 1150
+  },
+  {
+   "type": "list",
+   "text": "Rain. Mist. Cozy nights.",
+   "from": 14.45,
+   "to": 20.35,
+   "y": 470,
+   "size": 128,
+   "items": [
+    {
+     "text": "Rain.",
+     "at": 14.6
+    },
+    {
+     "text": "Mist.",
+     "at": 16.3
+    },
+    {
+     "text": "Cozy nights.",
+     "at": 17.9
+    }
+   ]
+  }
+ ],
+ "fx": [
+  {
+   "type": "leak",
+   "at": 8.9,
+   "dur": 2.6,
+   "color": "#ffcf9e",
+   "strength": 0.35
+  },
+  {
+   "type": "leak",
+   "at": 17.5,
+   "dur": 2.9,
+   "color": "#8fc3ee",
+   "strength": 0.3
+  },
+  {
+   "type": "leak",
+   "at": 22.4,
+   "dur": 2.2,
+   "color": "#ffd8b0",
+   "strength": 0.35
+  }
+ ],
+ "endcard": {
+  "from": 24.6,
+  "name": "Nimbus",
+  "tagline": "Rain cloud diffuser",
+  "price": "$54.99",
+  "shipping": "Free US Shipping",
+  "offer": "Bundle any 2 & save 10% \u00b7 applied in cart",
+  "url": "ZOREV.org",
+  "image": "stills/nimbus/01_zorev-nimbus-charcoal-studio.jpg",
+  "imageFocus": [
+   0.5,
+   0.45
+  ]
+ },
+ "audio": "audio/nimbus_mix.wav",
+ "disclosure": "Includes AI-generated footage",
+ "grain": 0.06,
+ "vignette": 0.32
+}

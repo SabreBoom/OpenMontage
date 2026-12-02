@@ -1,0 +1,369 @@
+{
+  "id": "nimbus",
+  "name": "Nimbus",
+  "out": "03-nimbus-rain-cloud-ad.mp4",
+  "duration": 28.8,
+  "accent": "#A9D3F5",
+  "accent2": "#E9DFD0",
+  "glow": "#8FC3EE",
+  "palette": "soft blue, warm neutral, muted white",
+  "vo": {
+    "take": "voiceovers/raw/nimbus_take2.mp3",
+    "alignment": "voiceovers/alignment/nimbus.json",
+    "segments": [
+      {
+        "from": 0.06,
+        "to": 3.2,
+        "at": 0.35,
+        "scene": "S1 hook"
+      },
+      {
+        "from": 3.7,
+        "to": 6.9,
+        "at": 4.6,
+        "scene": "S2 rain at night"
+      },
+      {
+        "from": 7.0,
+        "to": 10.95,
+        "at": 9.5,
+        "scene": "S3 reveal"
+      },
+      {
+        "from": 11.15,
+        "to": 14.85,
+        "at": 20.6,
+        "scene": "S5 hero"
+      }
+    ]
+  },
+  "captions": {
+    "skip": [
+      [
+        0,
+        4.0
+      ]
+    ],
+    "y": 1150
+  },
+  "shots": [
+    {
+      "clip": "nimbus_blue_pushin",
+      "rate": "rs",
+      "in": 5.6,
+      "from": 0.0,
+      "to": 4.0,
+      "zoom": [
+        1.04,
+        1.14
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "grade": {
+        "sat": 1.05
+      }
+    },
+    {
+      "stock": "m22729",
+      "in": 0.5,
+      "from": 4.0,
+      "to": 6.3,
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "grade": {
+        "sat": 0.6,
+        "bright": 0.8,
+        "contrast": 1.12,
+        "tint": "#2d4a7a",
+        "tintOpacity": 0.4,
+        "tintBlend": "soft-light"
+      }
+    },
+    {
+      "stock": "m1724",
+      "in": 2.0,
+      "from": 6.3,
+      "to": 8.9,
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "grade": {
+        "bright": 0.8,
+        "sat": 0.9,
+        "tint": "#ffb070",
+        "tintOpacity": 0.32,
+        "tintBlend": "soft-light"
+      }
+    },
+    {
+      "clip": "nimbus_blue_pushin",
+      "rate": "rs",
+      "in": 0.0,
+      "from": 8.9,
+      "to": 11.6,
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "clip": "nimbus_oil_button",
+      "rate": "rs",
+      "in": 5.6,
+      "from": 11.6,
+      "to": 14.4,
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "clip": "nimbus_blue_pushin",
+      "rate": "rs",
+      "in": 7.4,
+      "from": 14.4,
+      "to": 16.2,
+      "zoom": [
+        1.1,
+        1.2
+      ],
+      "focus": [
+        0.5,
+        0.58
+      ]
+    },
+    {
+      "stock": "m1751",
+      "in": 3.0,
+      "from": 16.2,
+      "to": 17.5,
+      "zoom": [
+        1.0,
+        1.04
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "grade": {
+        "sat": 0.7,
+        "bright": 0.72,
+        "tint": "#4a6a9a",
+        "tintOpacity": 0.35,
+        "tintBlend": "soft-light"
+      }
+    },
+    {
+      "clip": "nimbus_color_pushin",
+      "rate": "rs",
+      "in": 4.0,
+      "from": 17.5,
+      "to": 20.4,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "clip": "nimbus_oil_button",
+      "rate": "rs",
+      "in": 8.6,
+      "from": 20.4,
+      "to": 22.4,
+      "zoom": [
+        1.02,
+        1.07
+      ],
+      "focus": [
+        0.45,
+        0.4
+      ]
+    },
+    {
+      "clip": "nimbus_color_pushin",
+      "rate": "rs",
+      "in": 7.6,
+      "from": 22.4,
+      "to": 24.6,
+      "zoom": [
+        1.04,
+        1.1
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "capY": 1236
+    }
+  ],
+  "texts": [
+    {
+      "type": "hook",
+      "text": "RAINY NIGHT\nVIBES 🌧️",
+      "from": 0.0,
+      "to": 3.95,
+      "y": 1150
+    },
+    {
+      "type": "list",
+      "text": "Rain. Mist. Cozy nights.",
+      "from": 14.45,
+      "to": 20.35,
+      "y": 470,
+      "size": 128,
+      "items": [
+        {
+          "text": "Rain.",
+          "at": 14.6
+        },
+        {
+          "text": "Mist.",
+          "at": 16.3
+        },
+        {
+          "text": "Cozy nights.",
+          "at": 17.9
+        }
+      ]
+    }
+  ],
+  "fx": [
+    {
+      "type": "leak",
+      "at": 8.9,
+      "dur": 2.6,
+      "color": "#ffcf9e",
+      "strength": 0.35
+    },
+    {
+      "type": "leak",
+      "at": 17.5,
+      "dur": 2.9,
+      "color": "#8fc3ee",
+      "strength": 0.3
+    },
+    {
+      "type": "leak",
+      "at": 22.4,
+      "dur": 2.2,
+      "color": "#ffd8b0",
+      "strength": 0.35
+    }
+  ],
+  "music": {
+    "src": "forest-mist-whispers.mp3",
+    "offset": 0.0,
+    "db": -17,
+    "duck_db": 7,
+    "fade_in": 0.15,
+    "fade_out": 1.6,
+    "dips": [
+      [
+        14.4,
+        20.4,
+        -9
+      ]
+    ]
+  },
+  "ambience": [
+    {
+      "id": "rain-light-atmosphere",
+      "offset": 4.0,
+      "from": 0.0,
+      "to": 28.8,
+      "db": -21,
+      "fade_in": 0.3,
+      "fade_out": 2.0,
+      "boost": [
+        [
+          14.4,
+          20.4,
+          7
+        ]
+      ],
+      "duck_db": 3
+    }
+  ],
+  "sfx": [
+    {
+      "id": "water-drip-sink",
+      "at": 0.3,
+      "db": -20
+    },
+    {
+      "id": "water-drop-cave",
+      "at": 2.4,
+      "db": -17
+    },
+    {
+      "id": "switch-tap",
+      "at": 12.15,
+      "db": -10
+    },
+    {
+      "id": "water-drop-cave",
+      "at": 14.45,
+      "db": -12
+    },
+    {
+      "id": "water-drip-sink",
+      "at": 15.0,
+      "db": -15
+    },
+    {
+      "id": "water-bubble",
+      "at": 17.55,
+      "db": -16
+    },
+    {
+      "id": "sparkle-glow",
+      "at": 24.55,
+      "db": -15
+    }
+  ],
+  "endcard": {
+    "from": 24.6,
+    "name": "Nimbus",
+    "tagline": "Rain cloud diffuser",
+    "price": "$54.99",
+    "shipping": "Free US Shipping",
+    "offer": "Bundle any 2 & save 10% · applied in cart",
+    "url": "ZOREV.org",
+    "image": "stills/nimbus/01_zorev-nimbus-charcoal-studio.jpg",
+    "imageFocus": [
+      0.5,
+      0.45
+    ]
+  },
+  "claims_check": [
+    "$54.99 live price",
+    "drips like rain into its base, glows in seven colours (product description)",
+    "humidifier + aroma diffuser; no medical claims made",
+    "Free standard US shipping on orders of $50+"
+  ]
+}

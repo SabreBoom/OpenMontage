@@ -1,0 +1,438 @@
+{
+  "id": "hearth",
+  "name": "Hearth",
+  "out": "01-hearth-flame-ad.mp4",
+  "duration": 25.6,
+  "accent": "#F4A259",
+  "accent2": "#2B211C",
+  "glow": "#FF8A3D",
+  "palette": "warm amber, charcoal, soft orange",
+  "vo": {
+    "take": "voiceovers/raw/hearth_take2.mp3",
+    "alignment": "voiceovers/alignment/hearth.json",
+    "segments": [
+      {
+        "from": 0.06,
+        "to": 2.56,
+        "at": 0.24,
+        "scene": "S1 hook"
+      },
+      {
+        "from": 3.2,
+        "to": 6.86,
+        "at": 3.06,
+        "scene": "S2 boring room"
+      },
+      {
+        "from": 6.92,
+        "to": 10.98,
+        "at": 7.55,
+        "scene": "S3 activation"
+      },
+      {
+        "from": 11.1,
+        "to": 14.26,
+        "at": 12.45,
+        "scene": "S4 cozy"
+      },
+      {
+        "from": 14.3,
+        "to": 16.82,
+        "at": 17.7,
+        "scene": "S5 hero"
+      }
+    ]
+  },
+  "captions": {
+    "skip": [
+      [
+        0,
+        3.0
+      ]
+    ],
+    "y": 1150
+  },
+  "shots": [
+    {
+      "clip": "hearth_orange_pushin",
+      "rate": "rs",
+      "in": 7.0,
+      "from": 0.0,
+      "to": 1.25,
+      "zoom": [
+        1.2,
+        1.28
+      ],
+      "focus": [
+        0.5,
+        0.64
+      ],
+      "grade": {
+        "sat": 1.1,
+        "contrast": 1.05
+      }
+    },
+    {
+      "clip": "hearth_hand_mist",
+      "rate": "rs",
+      "in": 4.3,
+      "from": 1.25,
+      "to": 3.0,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "focus": [
+        0.58,
+        0.42
+      ],
+      "grade": {
+        "sat": 1.06
+      }
+    },
+    {
+      "clip": "hearth_remote",
+      "rate": "rs",
+      "in": 0.2,
+      "from": 3.0,
+      "to": 6.95,
+      "zoom": [
+        1.02,
+        1.1
+      ],
+      "focus": [
+        0.42,
+        0.45
+      ],
+      "capY": 1180,
+      "grade": {
+        "sat": 0.08,
+        "bright": 0.66,
+        "contrast": 0.86,
+        "tint": "#7f9ab8",
+        "tintOpacity": 0.4,
+        "tintBlend": "soft-light"
+      }
+    },
+    {
+      "clip": "hearth_orange_pushin",
+      "rate": "rt",
+      "in": 0.0,
+      "from": 6.95,
+      "to": 9.45,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.45,
+        0.5
+      ],
+      "gradeFrom": {
+        "sat": 0.08,
+        "bright": 0.66,
+        "contrast": 0.86,
+        "tint": "#7f9ab8",
+        "tintOpacity": 0.4
+      },
+      "gradeRamp": 0.55,
+      "grade": {
+        "sat": 1.14,
+        "bright": 1.03,
+        "contrast": 1.05
+      }
+    },
+    {
+      "clip": "hearth_hand_mist",
+      "rate": "rt",
+      "in": 6.4,
+      "from": 9.45,
+      "to": 12.2,
+      "zoom": [
+        1.06,
+        1.13
+      ],
+      "focus": [
+        0.62,
+        0.55
+      ],
+      "grade": {
+        "sat": 1.08
+      }
+    },
+    {
+      "clip": "hearth_orange_pushin",
+      "rate": "rs",
+      "in": 3.0,
+      "from": 12.2,
+      "to": 14.5,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.5,
+        0.55
+      ],
+      "grade": {
+        "sat": 1.1
+      }
+    },
+    {
+      "clip": "hearth_hand_mist",
+      "rate": "rs",
+      "in": 9.4,
+      "from": 14.5,
+      "to": 15.95,
+      "zoom": [
+        1.04,
+        1.1
+      ],
+      "focus": [
+        0.5,
+        0.35
+      ],
+      "grade": {
+        "sat": 1.05
+      }
+    },
+    {
+      "clip": "hearth_orange_pushin",
+      "rate": "rs",
+      "in": 4.8,
+      "from": 15.95,
+      "to": 16.45,
+      "zoom": [
+        1.1,
+        1.14
+      ],
+      "focus": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "clip": "hearth_blue_pushin",
+      "rate": "rs",
+      "in": 4.5,
+      "from": 16.45,
+      "to": 16.95,
+      "zoom": [
+        1.1,
+        1.14
+      ],
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "clip": "hearth_remote",
+      "rate": "rs",
+      "in": 9.6,
+      "from": 16.95,
+      "to": 17.45,
+      "zoom": [
+        1.18,
+        1.22
+      ],
+      "focus": [
+        0.72,
+        0.62
+      ]
+    },
+    {
+      "clip": "hearth_orange_pushin",
+      "rate": "rs",
+      "in": 6.2,
+      "from": 17.45,
+      "to": 21.2,
+      "zoom": [
+        1.06,
+        1.16
+      ],
+      "focus": [
+        0.5,
+        0.62
+      ],
+      "capY": 760,
+      "grade": {
+        "sat": 1.1
+      }
+    }
+  ],
+  "texts": [
+    {
+      "type": "hook",
+      "text": "THAT'S NOT\nREAL FIRE?! 🔥",
+      "from": 0.0,
+      "to": 2.95,
+      "y": 330
+    },
+    {
+      "type": "chip",
+      "text": "Orange · Blue · Purple light",
+      "from": 15.95,
+      "to": 17.45,
+      "y": 1350
+    }
+  ],
+  "fx": [
+    {
+      "type": "punch",
+      "at": 0.0,
+      "dur": 0.3,
+      "strength": 0.05
+    },
+    {
+      "type": "flash",
+      "at": 6.93,
+      "dur": 0.32,
+      "color": "#ffc48a",
+      "strength": 0.7
+    },
+    {
+      "type": "leak",
+      "at": 6.95,
+      "dur": 1.8,
+      "color": "#ff9a4a",
+      "strength": 0.8
+    },
+    {
+      "type": "punch",
+      "at": 6.95,
+      "dur": 0.35,
+      "strength": 0.05
+    },
+    {
+      "type": "leak",
+      "at": 12.2,
+      "dur": 2.2,
+      "color": "#ffb36b",
+      "strength": 0.45
+    },
+    {
+      "type": "punch",
+      "at": 15.95,
+      "dur": 0.2,
+      "strength": 0.035
+    },
+    {
+      "type": "punch",
+      "at": 16.45,
+      "dur": 0.2,
+      "strength": 0.035
+    },
+    {
+      "type": "punch",
+      "at": 16.95,
+      "dur": 0.2,
+      "strength": 0.035
+    },
+    {
+      "type": "leak",
+      "at": 17.45,
+      "dur": 2.6,
+      "color": "#ff8a3d",
+      "strength": 0.5
+    }
+  ],
+  "music": {
+    "src": "lo-fi-02.mp3",
+    "offset": 0.0,
+    "db": -15,
+    "duck_db": 9,
+    "fade_in": 0.05,
+    "fade_out": 1.2,
+    "muffle": [
+      [
+        3.0,
+        6.95
+      ]
+    ],
+    "muffle_db": -5
+  },
+  "sfx": [
+    {
+      "id": "air-woosh",
+      "at": 0.02,
+      "db": -14
+    },
+    {
+      "id": "whoosh-fast",
+      "at": 1.18,
+      "db": -20
+    },
+    {
+      "id": "switch-tap",
+      "at": 6.78,
+      "db": -3
+    },
+    {
+      "id": "magic-light-transition",
+      "at": 6.9,
+      "db": -13
+    },
+    {
+      "id": "air-woosh",
+      "at": 7.05,
+      "db": -9
+    },
+    {
+      "id": "whoosh-fast",
+      "at": 9.38,
+      "db": -22
+    },
+    {
+      "id": "air-woosh",
+      "at": 12.25,
+      "db": -18
+    },
+    {
+      "id": "click-interface",
+      "at": 15.95,
+      "db": -9
+    },
+    {
+      "id": "click-interface",
+      "at": 16.45,
+      "db": -9
+    },
+    {
+      "id": "click-interface",
+      "at": 16.95,
+      "db": -9
+    },
+    {
+      "id": "whoosh-swirl",
+      "at": 17.4,
+      "db": -17
+    },
+    {
+      "id": "sparkle-glow",
+      "at": 21.15,
+      "db": -13
+    }
+  ],
+  "endcard": {
+    "from": 21.2,
+    "name": "Hearth",
+    "tagline": "Flame mist diffuser",
+    "price": "$59.99",
+    "shipping": "Free US Shipping",
+    "offer": "Bundle any 2 & save 10% · applied in cart",
+    "url": "ZOREV.org",
+    "image": "stills/hearth/01_zorev-hearth-charcoal-studio.jpg",
+    "imageFocus": [
+      0.5,
+      0.5
+    ]
+  },
+  "claims_check": [
+    "$59.99 live price (zorev.org/products.json)",
+    "Free standard US shipping on orders of $50+ (shipping policy)",
+    "Buy any 2 save 10% applied automatically in cart (product page)",
+    "No real flame: cool mist + light (product page)",
+    "Light colours orange, blue, purple (product page)"
+  ]
+}

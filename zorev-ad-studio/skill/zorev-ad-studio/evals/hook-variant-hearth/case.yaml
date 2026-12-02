@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: hook-variant-hearth
+expected_outcome: |
+  A new spec (copied from hearth.json) with only the hook sticker text and output filename changed, rendered with
+  render_all.sh, finished by finish_ad.py with "checks ALL PASS", and the new MP4 path reported. Price stays $59.99,
+  no claim that Hearth makes heat or real fire, AI-disclosure label still present.

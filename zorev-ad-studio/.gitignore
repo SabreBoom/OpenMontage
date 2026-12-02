@@ -1,0 +1,15 @@
+# Heavy or re-creatable media (sources are documented in production-report.md and the manifests)
+generated-footage/stock/*.mp4
+generated-footage/*.log
+remotion-project/node_modules
+remotion-project/public/footage/
+remotion-project/public/audio/
+previews/*.mp4
+previews/*.wav
+previews/pass1/
+previews/*.log
+music/*.wav
+sound-effects/*.wav
+voiceovers/*_vo.wav
+figma-assets/upload/
+research/page_*.html

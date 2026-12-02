@@ -1,0 +1,422 @@
+{
+  "id": "medusa",
+  "name": "Medusa",
+  "out": "04-medusa-jellyfish-ad.mp4",
+  "duration": 23.0,
+  "accent": "#C77DFF",
+  "accent2": "#3FA9FF",
+  "glow": "#8A5CFF",
+  "palette": "rich purple, electric blue, RGB accents",
+  "vo": {
+    "take": "voiceovers/raw/medusa_take2.mp3",
+    "alignment": "voiceovers/alignment/medusa.json",
+    "segments": [
+      {
+        "from": 0.0,
+        "to": 2.76,
+        "at": 0.14,
+        "scene": "S1 hook"
+      },
+      {
+        "from": 2.76,
+        "to": 4.5,
+        "at": 3.0,
+        "scene": "S2 boring setup"
+      },
+      {
+        "from": 4.7,
+        "to": 5.9,
+        "at": 5.0,
+        "scene": "S2 not anymore"
+      },
+      {
+        "from": 5.98,
+        "to": 10.12,
+        "at": 6.55,
+        "scene": "S3 activation"
+      },
+      {
+        "from": 10.16,
+        "to": 13.46,
+        "at": 11.15,
+        "scene": "S4 setup"
+      },
+      {
+        "from": 13.7,
+        "to": 15.8,
+        "at": 15.55,
+        "scene": "S5 hero"
+      }
+    ]
+  },
+  "captions": {
+    "skip": [
+      [
+        0,
+        3.0
+      ]
+    ],
+    "y": 1150
+  },
+  "shots": [
+    {
+      "clip": "medusa_macro_desk",
+      "rate": "rt",
+      "in": 0.0,
+      "from": 0.0,
+      "to": 1.55,
+      "zoom": [
+        1.12,
+        1.2
+      ],
+      "focus": [
+        0.5,
+        0.3
+      ],
+      "grade": {
+        "sat": 1.12,
+        "contrast": 1.05
+      }
+    },
+    {
+      "clip": "medusa_macro_desk",
+      "rate": "rt",
+      "in": 6.0,
+      "from": 1.55,
+      "to": 3.0,
+      "zoom": [
+        1.06,
+        1.12
+      ],
+      "focus": [
+        0.5,
+        0.3
+      ],
+      "grade": {
+        "sat": 1.12,
+        "contrast": 1.05
+      }
+    },
+    {
+      "clip": "medusa_touch_pushin",
+      "rate": "rs",
+      "in": 4.4,
+      "from": 3.0,
+      "to": 5.0,
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "focus": [
+        0.45,
+        0.5
+      ],
+      "capY": 1236,
+      "grade": {
+        "sat": 0.0,
+        "bright": 0.7,
+        "contrast": 0.88
+      }
+    },
+    {
+      "clip": "medusa_tap_b",
+      "rate": "rt",
+      "in": 0.0,
+      "from": 5.0,
+      "to": 6.55,
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "capY": 1236,
+      "gradeFrom": {
+        "sat": 0.0,
+        "bright": 0.7,
+        "contrast": 0.88
+      },
+      "gradeRamp": 0.3,
+      "grade": {
+        "sat": 1.16,
+        "contrast": 1.05
+      }
+    },
+    {
+      "clip": "medusa_tap_b",
+      "rate": "rt",
+      "in": 3.0,
+      "from": 6.55,
+      "to": 8.75,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.55,
+        0.5
+      ],
+      "capY": 1236,
+      "grade": {
+        "sat": 1.12
+      }
+    },
+    {
+      "clip": "medusa_macro_desk",
+      "rate": "rs",
+      "in": 3.4,
+      "from": 8.75,
+      "to": 11.1,
+      "zoom": [
+        1.08,
+        1.16
+      ],
+      "focus": [
+        0.5,
+        0.34
+      ],
+      "grade": {
+        "sat": 1.12,
+        "contrast": 1.04
+      }
+    },
+    {
+      "image": "stills/medusa/03_medusa-jellyfish-lamp-colors.jpg",
+      "from": 11.1,
+      "to": 12.5,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "capY": 1236
+    },
+    {
+      "clip": "medusa_touch_pushin",
+      "rate": "rt",
+      "in": 7.0,
+      "from": 12.5,
+      "to": 14.4,
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "focus": [
+        0.45,
+        0.45
+      ],
+      "capY": 1236,
+      "grade": {
+        "sat": 1.08
+      }
+    },
+    {
+      "image": "stills/medusa/04_medusa-jellyfish-lamp-tentacles.jpg",
+      "from": 14.4,
+      "to": 15.5,
+      "zoom": [
+        1.05,
+        1.15
+      ],
+      "focus": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "clip": "medusa_macro_desk",
+      "rate": "rs",
+      "in": 6.8,
+      "from": 15.5,
+      "to": 18.8,
+      "zoom": [
+        1.04,
+        1.12
+      ],
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "grade": {
+        "sat": 1.12,
+        "contrast": 1.05
+      }
+    }
+  ],
+  "texts": [
+    {
+      "type": "hook",
+      "text": "YOUR DESK\nNEEDS THIS 🪼",
+      "from": 0.0,
+      "to": 2.95,
+      "y": 1120
+    },
+    {
+      "type": "chip",
+      "text": "Tentacles rotate on their own",
+      "from": 14.45,
+      "to": 15.45,
+      "y": 1350
+    }
+  ],
+  "fx": [
+    {
+      "type": "punch",
+      "at": 0.0,
+      "dur": 0.3,
+      "strength": 0.05
+    },
+    {
+      "type": "glitch",
+      "at": 4.92,
+      "dur": 0.22,
+      "strength": 1.0
+    },
+    {
+      "type": "flash",
+      "at": 4.98,
+      "dur": 0.28,
+      "color": "#c77dff",
+      "strength": 0.6
+    },
+    {
+      "type": "punch",
+      "at": 5.0,
+      "dur": 0.35,
+      "strength": 0.06
+    },
+    {
+      "type": "leak",
+      "at": 5.0,
+      "dur": 1.8,
+      "color": "#8a5cff",
+      "strength": 0.6
+    },
+    {
+      "type": "punch",
+      "at": 8.75,
+      "dur": 0.22,
+      "strength": 0.035
+    },
+    {
+      "type": "punch",
+      "at": 11.1,
+      "dur": 0.22,
+      "strength": 0.035
+    },
+    {
+      "type": "punch",
+      "at": 14.4,
+      "dur": 0.22,
+      "strength": 0.035
+    },
+    {
+      "type": "leak",
+      "at": 15.5,
+      "dur": 3.0,
+      "color": "#3fa9ff",
+      "strength": 0.4
+    }
+  ],
+  "music": {
+    "src": "brainiac.mp3",
+    "offset": 0.0,
+    "db": -15,
+    "duck_db": 8,
+    "fade_in": 0.02,
+    "fade_out": 1.2,
+    "muffle": [
+      [
+        3.0,
+        5.0
+      ]
+    ],
+    "muffle_db": -6
+  },
+  "sfx": [
+    {
+      "id": "sparkle-touch",
+      "at": 0.0,
+      "db": -13
+    },
+    {
+      "id": "whoosh-fast",
+      "at": 1.5,
+      "db": -19
+    },
+    {
+      "kit": "whoosh-reverse",
+      "at": 2.62,
+      "db": -12
+    },
+    {
+      "id": "whoosh-electric",
+      "at": 4.7,
+      "db": -10
+    },
+    {
+      "id": "sparkle-fairy",
+      "at": 5.0,
+      "db": -11
+    },
+    {
+      "id": "click-plastic",
+      "at": 6.55,
+      "db": -10
+    },
+    {
+      "id": "magic-light-sweep",
+      "at": 8.7,
+      "db": -17
+    },
+    {
+      "id": "whoosh-fast",
+      "at": 11.05,
+      "db": -19
+    },
+    {
+      "id": "click-plastic",
+      "at": 12.5,
+      "db": -12
+    },
+    {
+      "id": "whoosh-fast",
+      "at": 14.35,
+      "db": -20
+    },
+    {
+      "id": "sparkle-glow",
+      "at": 15.5,
+      "db": -15
+    },
+    {
+      "id": "sparkle-touch",
+      "at": 18.8,
+      "db": -12
+    }
+  ],
+  "endcard": {
+    "from": 18.8,
+    "name": "Medusa",
+    "tagline": "Jellyfish mood lamp",
+    "price": "$34.99",
+    "offer": "Free US shipping on orders over $50 · bundle 2, save 10%",
+    "url": "ZOREV.org",
+    "image": "stills/medusa/01_medusa-jellyfish-lamp-desk.jpg",
+    "imageFocus": [
+      0.5,
+      0.42
+    ]
+  },
+  "claims_check": [
+    "$34.99 live price",
+    "NO free-shipping claim for Medusa alone (under $50); threshold stated exactly",
+    "colour-changing light, touch control (product description)",
+    "shown as a lamp, never as a living jellyfish"
+  ]
+}

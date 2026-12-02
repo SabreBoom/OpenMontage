@@ -1,0 +1,428 @@
+{
+  "id": "nova",
+  "name": "Nova",
+  "out": "02-nova-planetarium-ad.mp4",
+  "duration": 25.8,
+  "accent": "#A893FF",
+  "accent2": "#0E1430",
+  "glow": "#6C7BFF",
+  "palette": "deep navy, violet, cosmic blue",
+  "vo": {
+    "take": "voiceovers/raw/nova_take1.mp3",
+    "alignment": "voiceovers/alignment/nova.json",
+    "segments": [
+      {
+        "from": 0.0,
+        "to": 4.26,
+        "at": 0.15,
+        "scene": "S1 hook"
+      },
+      {
+        "from": 4.26,
+        "to": 7.02,
+        "at": 4.5,
+        "scene": "S2 ordinary bedroom"
+      },
+      {
+        "from": 7.1,
+        "to": 10.78,
+        "at": 8.2,
+        "scene": "S3 reveal"
+      },
+      {
+        "from": 10.8,
+        "to": 15.1,
+        "at": 12.65,
+        "scene": "S4 designs"
+      },
+      {
+        "from": 15.26,
+        "to": 17.94,
+        "at": 18.25,
+        "scene": "S5 hero"
+      }
+    ]
+  },
+  "captions": {
+    "skip": [
+      [
+        0,
+        4.4
+      ]
+    ],
+    "y": 1150
+  },
+  "shots": [
+    {
+      "clip": "nova_ceiling_phone",
+      "rate": "rs",
+      "in": 0.4,
+      "from": 0.0,
+      "to": 2.3,
+      "zoom": [
+        1.04,
+        1.12
+      ],
+      "focus": [
+        0.5,
+        0.42
+      ],
+      "grade": {
+        "sat": 1.12,
+        "contrast": 1.05
+      }
+    },
+    {
+      "clip": "nova_focus_hand",
+      "rate": "rs",
+      "in": 6.6,
+      "from": 2.3,
+      "to": 4.4,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "grade": {
+        "sat": 1.08
+      }
+    },
+    {
+      "stock": "m3112",
+      "in": 1.0,
+      "from": 4.4,
+      "to": 6.4,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "capY": 1150,
+      "grade": {
+        "sat": 0.72,
+        "contrast": 0.9,
+        "bright": 0.97
+      }
+    },
+    {
+      "image": "stills/nova/01_zorev-nova-black-charcoal-studio.jpg",
+      "from": 6.4,
+      "to": 7.3,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "capY": 1250
+    },
+    {
+      "black": true,
+      "from": 7.3,
+      "to": 7.7
+    },
+    {
+      "clip": "nova_ceiling_nightstand",
+      "rate": "rt",
+      "in": 0.0,
+      "from": 7.7,
+      "to": 10.4,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "gradeFrom": {
+        "bright": 0.0
+      },
+      "gradeRamp": 0.7,
+      "grade": {
+        "sat": 1.12,
+        "contrast": 1.05
+      }
+    },
+    {
+      "clip": "nova_hand_tilt",
+      "rate": "rt",
+      "in": 3.6,
+      "from": 10.4,
+      "to": 12.65,
+      "zoom": [
+        1.0,
+        1.04
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "grade": {
+        "sat": 1.08
+      }
+    },
+    {
+      "clip": "nova_hand_tilt",
+      "rate": "rt",
+      "in": 0.0,
+      "from": 12.65,
+      "to": 14.45,
+      "zoom": [
+        1.04,
+        1.08
+      ],
+      "focus": [
+        0.4,
+        0.6
+      ],
+      "grade": {
+        "sat": 1.08
+      }
+    },
+    {
+      "clip": "nova_focus_hand",
+      "rate": "rt",
+      "in": 0.0,
+      "from": 14.45,
+      "to": 16.3,
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "grade": {
+        "sat": 1.08
+      }
+    },
+    {
+      "stack": [
+        {
+          "clip": "nova_ceiling_phone",
+          "rate": "rs",
+          "in": 2.0,
+          "focusY": 0.36
+        },
+        {
+          "clip": "nova_ceiling_nightstand",
+          "rate": "rs",
+          "in": 3.0,
+          "focusY": 0.18
+        },
+        {
+          "clip": "nova_focus_hand",
+          "rate": "rs",
+          "in": 4.0,
+          "focusY": 0.16
+        }
+      ],
+      "from": 16.3,
+      "to": 18.15,
+      "capY": 1150
+    },
+    {
+      "clip": "nova_focus_hand",
+      "rate": "rs",
+      "in": 7.6,
+      "from": 18.15,
+      "to": 21.6,
+      "zoom": [
+        1.04,
+        1.12
+      ],
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "capY": 760,
+      "grade": {
+        "sat": 1.1
+      }
+    }
+  ],
+  "texts": [
+    {
+      "type": "hook",
+      "text": "YOUR BEDROOM COULD\nLOOK LIKE THIS 🌌",
+      "from": 0.0,
+      "to": 4.35,
+      "y": 330,
+      "size": 74
+    },
+    {
+      "type": "chip",
+      "text": "13 interchangeable discs ✨",
+      "from": 16.35,
+      "to": 18.1,
+      "y": 600
+    }
+  ],
+  "fx": [
+    {
+      "type": "punch",
+      "at": 0.0,
+      "dur": 0.3,
+      "strength": 0.05
+    },
+    {
+      "type": "dark",
+      "at": 7.22,
+      "dur": 0.6,
+      "strength": 1.0
+    },
+    {
+      "type": "leak",
+      "at": 7.7,
+      "dur": 2.0,
+      "color": "#7d6bff",
+      "strength": 0.75
+    },
+    {
+      "type": "flash",
+      "at": 7.68,
+      "dur": 0.3,
+      "color": "#b9b2ff",
+      "strength": 0.55
+    },
+    {
+      "type": "punch",
+      "at": 7.7,
+      "dur": 0.4,
+      "strength": 0.06
+    },
+    {
+      "type": "punch",
+      "at": 12.65,
+      "dur": 0.22,
+      "strength": 0.035
+    },
+    {
+      "type": "punch",
+      "at": 14.45,
+      "dur": 0.22,
+      "strength": 0.035
+    },
+    {
+      "type": "leak",
+      "at": 18.15,
+      "dur": 3.0,
+      "color": "#5fd4ff",
+      "strength": 0.35
+    }
+  ],
+  "music": {
+    "sections": [
+      {
+        "src": "vastness.mp3",
+        "offset": 0.0,
+        "from": 0.0,
+        "to": 7.72,
+        "db": -17,
+        "fade_out": 0.25
+      },
+      {
+        "src": "digital-clouds.mp3",
+        "offset": 28.0,
+        "from": 7.7,
+        "to": 25.8,
+        "db": -14,
+        "fade_in": 0.02
+      }
+    ],
+    "duck_db": 9,
+    "fade_out": 1.4
+  },
+  "sfx": [
+    {
+      "id": "astral-sweep",
+      "at": 0.0,
+      "db": -15
+    },
+    {
+      "id": "whoosh-fast",
+      "at": 2.24,
+      "db": -21
+    },
+    {
+      "id": "whoosh-fast",
+      "at": 6.34,
+      "db": -20
+    },
+    {
+      "id": "switch-tap",
+      "at": 7.26,
+      "db": -2
+    },
+    {
+      "id": "whoosh-trailer-impact",
+      "at": 7.5,
+      "db": -8
+    },
+    {
+      "kit": "cinematic-deep-boom",
+      "at": 7.68,
+      "db": -7
+    },
+    {
+      "id": "astral-sweep",
+      "at": 7.72,
+      "db": -13
+    },
+    {
+      "id": "click-interface",
+      "at": 12.65,
+      "db": -11
+    },
+    {
+      "id": "click-interface",
+      "at": 14.45,
+      "db": -11
+    },
+    {
+      "id": "magic-light-sweep",
+      "at": 16.25,
+      "db": -14
+    },
+    {
+      "id": "sparkle-glow",
+      "at": 18.15,
+      "db": -18
+    },
+    {
+      "id": "sparkle-fairy",
+      "at": 21.6,
+      "db": -12
+    }
+  ],
+  "endcard": {
+    "from": 21.6,
+    "name": "Nova",
+    "tagline": "Home planetarium projector",
+    "price": "$59.99",
+    "shipping": "Free US Shipping",
+    "offer": "Bundle any 2 & save 10% · applied in cart",
+    "url": "ZOREV.org",
+    "image": "stills/nova/01_zorev-nova-black-charcoal-studio.jpg",
+    "imageFocus": [
+      0.5,
+      0.5
+    ]
+  },
+  "claims_check": [
+    "$59.99 live price",
+    "13 interchangeable discs (product description; SKU 'Slides13')",
+    "Free standard US shipping on orders of $50+",
+    "Bundle any 2 save 10% applied in cart"
+  ]
+}

@@ -1,0 +1,593 @@
+{
+ "id": "hearth",
+ "duration": 25.6,
+ "accent": "#F4A259",
+ "accent2": "#2B211C",
+ "glow": "#FF8A3D",
+ "shots": [
+  {
+   "from": 0.0,
+   "to": 1.25,
+   "zoom": [
+    1.2,
+    1.28
+   ],
+   "focus": [
+    0.5,
+    0.64
+   ],
+   "grade": {
+    "sat": 1.1,
+    "contrast": 1.05
+   },
+   "kind": "video",
+   "src": "footage/hearth_orange_pushin.rs.mp4",
+   "start": 7.0
+  },
+  {
+   "from": 1.25,
+   "to": 3.0,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.58,
+    0.42
+   ],
+   "grade": {
+    "sat": 1.06
+   },
+   "kind": "video",
+   "src": "footage/hearth_hand_mist.rs.mp4",
+   "start": 4.3
+  },
+  {
+   "from": 3.0,
+   "to": 6.95,
+   "zoom": [
+    1.02,
+    1.1
+   ],
+   "focus": [
+    0.42,
+    0.45
+   ],
+   "grade": {
+    "sat": 0.08,
+    "bright": 0.66,
+    "contrast": 0.86,
+    "tint": "#7f9ab8",
+    "tintOpacity": 0.4,
+    "tintBlend": "soft-light"
+   },
+   "kind": "video",
+   "src": "footage/hearth_remote.rs.mp4",
+   "start": 0.2
+  },
+  {
+   "from": 6.95,
+   "to": 9.45,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "grade": {
+    "sat": 1.14,
+    "bright": 1.03,
+    "contrast": 1.05
+   },
+   "gradeFrom": {
+    "sat": 0.08,
+    "bright": 0.66,
+    "contrast": 0.86,
+    "tint": "#7f9ab8",
+    "tintOpacity": 0.4
+   },
+   "gradeRamp": 0.55,
+   "kind": "video",
+   "src": "footage/hearth_orange_pushin.rt.mp4",
+   "start": 0.0
+  },
+  {
+   "from": 9.45,
+   "to": 12.2,
+   "zoom": [
+    1.06,
+    1.13
+   ],
+   "focus": [
+    0.62,
+    0.55
+   ],
+   "grade": {
+    "sat": 1.08
+   },
+   "kind": "video",
+   "src": "footage/hearth_hand_mist.rt.mp4",
+   "start": 5.12
+  },
+  {
+   "from": 12.2,
+   "to": 14.5,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "grade": {
+    "sat": 1.1
+   },
+   "kind": "video",
+   "src": "footage/hearth_orange_pushin.rs.mp4",
+   "start": 3.0
+  },
+  {
+   "from": 14.5,
+   "to": 15.95,
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "grade": {
+    "sat": 1.05
+   },
+   "kind": "video",
+   "src": "footage/hearth_hand_mist.rs.mp4",
+   "start": 9.4
+  },
+  {
+   "from": 15.95,
+   "to": 16.45,
+   "zoom": [
+    1.1,
+    1.14
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "kind": "video",
+   "src": "footage/hearth_orange_pushin.rs.mp4",
+   "start": 4.8
+  },
+  {
+   "from": 16.45,
+   "to": 16.95,
+   "zoom": [
+    1.1,
+    1.14
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "kind": "video",
+   "src": "footage/hearth_blue_pushin.rs.mp4",
+   "start": 4.5
+  },
+  {
+   "from": 16.95,
+   "to": 17.45,
+   "zoom": [
+    1.18,
+    1.22
+   ],
+   "focus": [
+    0.72,
+    0.62
+   ],
+   "kind": "video",
+   "src": "footage/hearth_remote.rs.mp4",
+   "start": 9.6
+  },
+  {
+   "from": 17.45,
+   "to": 21.2,
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "grade": {
+    "sat": 1.1
+   },
+   "kind": "video",
+   "src": "footage/hearth_orange_pushin.rs.mp4",
+   "start": 6.2
+  }
+ ],
+ "captions": [
+  {
+   "a": 3.1,
+   "b": 3.7,
+   "y": 1180,
+   "words": [
+    {
+     "w": "If",
+     "a": 3.14,
+     "b": 3.22
+    },
+    {
+     "w": "your",
+     "a": 3.3,
+     "b": 3.38
+    },
+    {
+     "w": "room",
+     "a": 3.46,
+     "b": 3.7
+    }
+   ]
+  },
+  {
+   "a": 3.7,
+   "b": 4.38,
+   "y": 1180,
+   "words": [
+    {
+     "w": "feels",
+     "a": 3.74,
+     "b": 3.94
+    },
+    {
+     "w": "like",
+     "a": 4.02,
+     "b": 4.1
+    },
+    {
+     "w": "it's",
+     "a": 4.14,
+     "b": 4.34
+    }
+   ]
+  },
+  {
+   "a": 4.38,
+   "b": 5.82,
+   "y": 1180,
+   "words": [
+    {
+     "w": "missing",
+     "a": 4.42,
+     "b": 4.74
+    },
+    {
+     "w": "something\u2026",
+     "a": 4.98,
+     "b": 5.7
+    }
+   ]
+  },
+  {
+   "a": 5.82,
+   "b": 6.95,
+   "y": 1180,
+   "words": [
+    {
+     "w": "watch",
+     "a": 5.86,
+     "b": 6.02
+    },
+    {
+     "w": "this.",
+     "a": 6.22,
+     "b": 6.62
+    }
+   ]
+  },
+  {
+   "a": 7.683,
+   "b": 8.59,
+   "y": 1150,
+   "words": [
+    {
+     "w": "This",
+     "a": 7.723,
+     "b": 7.75
+    },
+    {
+     "w": "little",
+     "a": 7.83,
+     "b": 7.99
+    },
+    {
+     "w": "diffuser",
+     "a": 8.11,
+     "b": 8.55
+    }
+   ]
+  },
+  {
+   "a": 8.59,
+   "b": 9.63,
+   "y": 1150,
+   "words": [
+    {
+     "w": "creates",
+     "a": 8.63,
+     "b": 8.87
+    },
+    {
+     "w": "a",
+     "a": 8.95,
+     "b": 9.11
+    },
+    {
+     "w": "fireplace",
+     "a": 9.27,
+     "b": 9.59
+    }
+   ]
+  },
+  {
+   "a": 9.63,
+   "b": 10.83,
+   "y": 1150,
+   "words": [
+    {
+     "w": "effect",
+     "a": 9.67,
+     "b": 10.07
+    },
+    {
+     "w": "using",
+     "a": 10.15,
+     "b": 10.39
+    },
+    {
+     "w": "mist",
+     "a": 10.47,
+     "b": 10.79
+    }
+   ]
+  },
+  {
+   "a": 10.83,
+   "b": 11.96,
+   "y": 1150,
+   "words": [
+    {
+     "w": "and",
+     "a": 10.87,
+     "b": 10.95
+    },
+    {
+     "w": "light.",
+     "a": 11.03,
+     "b": 11.51
+    }
+   ]
+  },
+  {
+   "a": 12.483,
+   "b": 13.15,
+   "y": 1150,
+   "words": [
+    {
+     "w": "It",
+     "a": 12.523,
+     "b": 12.55
+    },
+    {
+     "w": "makes",
+     "a": 12.67,
+     "b": 12.79
+    },
+    {
+     "w": "the",
+     "a": 12.91,
+     "b": 13.03
+    }
+   ]
+  },
+  {
+   "a": 13.15,
+   "b": 14.15,
+   "y": 1150,
+   "words": [
+    {
+     "w": "whole",
+     "a": 13.19,
+     "b": 13.35
+    },
+    {
+     "w": "room",
+     "a": 13.51,
+     "b": 13.67
+    },
+    {
+     "w": "feel",
+     "a": 13.87,
+     "b": 14.07
+    }
+   ]
+  },
+  {
+   "a": 14.15,
+   "b": 15.95,
+   "y": 1150,
+   "words": [
+    {
+     "w": "so",
+     "a": 14.19,
+     "b": 14.31
+    },
+    {
+     "w": "much",
+     "a": 14.39,
+     "b": 14.55
+    },
+    {
+     "w": "cozier.",
+     "a": 14.63,
+     "b": 15.51
+    }
+   ]
+  },
+  {
+   "a": 17.72,
+   "b": 18.48,
+   "y": 760,
+   "words": [
+    {
+     "w": "Upgrade",
+     "a": 17.76,
+     "b": 17.96
+    },
+    {
+     "w": "your",
+     "a": 18.04,
+     "b": 18.2
+    },
+    {
+     "w": "room",
+     "a": 18.32,
+     "b": 18.44
+    }
+   ]
+  },
+  {
+   "a": 18.48,
+   "b": 19.36,
+   "y": 760,
+   "words": [
+    {
+     "w": "with",
+     "a": 18.52,
+     "b": 18.68
+    },
+    {
+     "w": "Hearth",
+     "a": 18.72,
+     "b": 19.08
+    },
+    {
+     "w": "from",
+     "a": 19.16,
+     "b": 19.32
+    }
+   ]
+  },
+  {
+   "a": 19.36,
+   "b": 20.57,
+   "y": 760,
+   "words": [
+    {
+     "w": "ZOREV.",
+     "a": 19.4,
+     "b": 20.12
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "type": "hook",
+   "text": "THAT'S NOT\nREAL FIRE?! \ud83d\udd25",
+   "from": 0.0,
+   "to": 2.95,
+   "y": 330
+  },
+  {
+   "type": "chip",
+   "text": "Orange \u00b7 Blue \u00b7 Purple light",
+   "from": 15.95,
+   "to": 17.45,
+   "y": 1350
+  }
+ ],
+ "fx": [
+  {
+   "type": "punch",
+   "at": 0.0,
+   "dur": 0.3,
+   "strength": 0.05
+  },
+  {
+   "type": "flash",
+   "at": 6.93,
+   "dur": 0.32,
+   "color": "#ffc48a",
+   "strength": 0.7
+  },
+  {
+   "type": "leak",
+   "at": 6.95,
+   "dur": 1.8,
+   "color": "#ff9a4a",
+   "strength": 0.8
+  },
+  {
+   "type": "punch",
+   "at": 6.95,
+   "dur": 0.35,
+   "strength": 0.05
+  },
+  {
+   "type": "leak",
+   "at": 12.2,
+   "dur": 2.2,
+   "color": "#ffb36b",
+   "strength": 0.45
+  },
+  {
+   "type": "punch",
+   "at": 15.95,
+   "dur": 0.2,
+   "strength": 0.035
+  },
+  {
+   "type": "punch",
+   "at": 16.45,
+   "dur": 0.2,
+   "strength": 0.035
+  },
+  {
+   "type": "punch",
+   "at": 16.95,
+   "dur": 0.2,
+   "strength": 0.035
+  },
+  {
+   "type": "leak",
+   "at": 17.45,
+   "dur": 2.6,
+   "color": "#ff8a3d",
+   "strength": 0.5
+  }
+ ],
+ "endcard": {
+  "from": 21.2,
+  "name": "Hearth",
+  "tagline": "Flame mist diffuser",
+  "price": "$59.99",
+  "shipping": "Free US Shipping",
+  "offer": "Bundle any 2 & save 10% \u00b7 applied in cart",
+  "url": "ZOREV.org",
+  "image": "stills/hearth/01_zorev-hearth-charcoal-studio.jpg",
+  "imageFocus": [
+   0.5,
+   0.5
+  ]
+ },
+ "audio": "audio/hearth_mix.wav",
+ "disclosure": "Includes AI-generated footage",
+ "grain": 0.06,
+ "vignette": 0.32
+}

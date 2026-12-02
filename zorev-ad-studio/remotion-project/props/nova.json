@@ -1,0 +1,535 @@
+{
+ "id": "nova",
+ "duration": 25.8,
+ "accent": "#A893FF",
+ "accent2": "#0E1430",
+ "glow": "#6C7BFF",
+ "shots": [
+  {
+   "from": 0.0,
+   "to": 2.3,
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "grade": {
+    "sat": 1.12,
+    "contrast": 1.05
+   },
+   "kind": "video",
+   "src": "footage/nova_ceiling_phone.rs.mp4",
+   "start": 0.4
+  },
+  {
+   "from": 2.3,
+   "to": 4.4,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "grade": {
+    "sat": 1.08
+   },
+   "kind": "video",
+   "src": "footage/nova_focus_hand.rs.mp4",
+   "start": 6.6
+  },
+  {
+   "from": 4.4,
+   "to": 6.4,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "grade": {
+    "sat": 0.72,
+    "contrast": 0.9,
+    "bright": 0.97
+   },
+   "kind": "video",
+   "src": "footage/m3112.rs.mp4",
+   "start": 1.0
+  },
+  {
+   "from": 6.4,
+   "to": 7.3,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kind": "image",
+   "src": "stills/nova/01_zorev-nova-black-charcoal-studio.jpg"
+  },
+  {
+   "from": 7.3,
+   "to": 7.7,
+   "kind": "black"
+  },
+  {
+   "from": 7.7,
+   "to": 10.4,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "grade": {
+    "sat": 1.12,
+    "contrast": 1.05
+   },
+   "gradeFrom": {
+    "bright": 0.0
+   },
+   "gradeRamp": 0.7,
+   "kind": "video",
+   "src": "footage/nova_ceiling_nightstand.rt.mp4",
+   "start": 0.0
+  },
+  {
+   "from": 10.4,
+   "to": 12.65,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "grade": {
+    "sat": 1.08
+   },
+   "kind": "video",
+   "src": "footage/nova_hand_tilt.rt.mp4",
+   "start": 2.88
+  },
+  {
+   "from": 12.65,
+   "to": 14.45,
+   "zoom": [
+    1.04,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "grade": {
+    "sat": 1.08
+   },
+   "kind": "video",
+   "src": "footage/nova_hand_tilt.rt.mp4",
+   "start": 0.0
+  },
+  {
+   "from": 14.45,
+   "to": 16.3,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "grade": {
+    "sat": 1.08
+   },
+   "kind": "video",
+   "src": "footage/nova_focus_hand.rt.mp4",
+   "start": 0.0
+  },
+  {
+   "from": 16.3,
+   "to": 18.15,
+   "kind": "stack",
+   "layers": [
+    {
+     "src": "footage/nova_ceiling_phone.rs.mp4",
+     "start": 2.0,
+     "focusY": 0.36,
+     "grade": {
+      "sat": 1.1
+     }
+    },
+    {
+     "src": "footage/nova_ceiling_nightstand.rs.mp4",
+     "start": 3.0,
+     "focusY": 0.18,
+     "grade": {
+      "sat": 1.1
+     }
+    },
+    {
+     "src": "footage/nova_focus_hand.rs.mp4",
+     "start": 4.0,
+     "focusY": 0.16,
+     "grade": {
+      "sat": 1.1
+     }
+    }
+   ]
+  },
+  {
+   "from": 18.15,
+   "to": 21.6,
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.32
+   ],
+   "grade": {
+    "sat": 1.1
+   },
+   "kind": "video",
+   "src": "footage/nova_focus_hand.rs.mp4",
+   "start": 7.6
+  }
+ ],
+ "captions": [
+  {
+   "a": 5.347,
+   "b": 6.52,
+   "y": 1150,
+   "words": [
+    {
+     "w": "Forget",
+     "a": 5.387,
+     "b": 5.52
+    },
+    {
+     "w": "basic",
+     "a": 5.68,
+     "b": 6.08
+    },
+    {
+     "w": "LED",
+     "a": 6.16,
+     "b": 6.48
+    }
+   ]
+  },
+  {
+   "a": 6.52,
+   "b": 7.3,
+   "y": 1250,
+   "words": [
+    {
+     "w": "strips.",
+     "a": 6.56,
+     "b": 7.16
+    }
+   ]
+  },
+  {
+   "a": 8.26,
+   "b": 8.98,
+   "y": 1150,
+   "words": [
+    {
+     "w": "This",
+     "a": 8.3,
+     "b": 8.46
+    },
+    {
+     "w": "turns",
+     "a": 8.54,
+     "b": 8.74
+    },
+    {
+     "w": "your",
+     "a": 8.78,
+     "b": 8.94
+    }
+   ]
+  },
+  {
+   "a": 8.98,
+   "b": 9.94,
+   "y": 1150,
+   "words": [
+    {
+     "w": "ceiling",
+     "a": 9.02,
+     "b": 9.34
+    },
+    {
+     "w": "into",
+     "a": 9.42,
+     "b": 9.66
+    },
+    {
+     "w": "your",
+     "a": 9.78,
+     "b": 9.9
+    }
+   ]
+  },
+  {
+   "a": 9.94,
+   "b": 12.23,
+   "y": 1150,
+   "words": [
+    {
+     "w": "own",
+     "a": 9.98,
+     "b": 10.22
+    },
+    {
+     "w": "personal",
+     "a": 10.3,
+     "b": 10.7
+    },
+    {
+     "w": "planetarium.",
+     "a": 10.78,
+     "b": 11.78
+    }
+   ]
+  },
+  {
+   "a": 12.69,
+   "b": 13.65,
+   "y": 1150,
+   "words": [
+    {
+     "w": "Switch",
+     "a": 12.73,
+     "b": 12.97
+    },
+    {
+     "w": "between",
+     "a": 13.13,
+     "b": 13.29
+    },
+    {
+     "w": "different",
+     "a": 13.37,
+     "b": 13.61
+    }
+   ]
+  },
+  {
+   "a": 13.65,
+   "b": 14.89,
+   "y": 1150,
+   "words": [
+    {
+     "w": "galaxy",
+     "a": 13.69,
+     "b": 14.09
+    },
+    {
+     "w": "designs",
+     "a": 14.29,
+     "b": 14.65
+    },
+    {
+     "w": "and",
+     "a": 14.73,
+     "b": 14.81
+    }
+   ]
+  },
+  {
+   "a": 14.89,
+   "b": 16.05,
+   "y": 1150,
+   "words": [
+    {
+     "w": "completely",
+     "a": 14.93,
+     "b": 15.61
+    },
+    {
+     "w": "change",
+     "a": 15.73,
+     "b": 15.85
+    },
+    {
+     "w": "the",
+     "a": 15.93,
+     "b": 16.01
+    }
+   ]
+  },
+  {
+   "a": 16.05,
+   "b": 17.3,
+   "y": 1150,
+   "words": [
+    {
+     "w": "atmosphere.",
+     "a": 16.09,
+     "b": 16.85
+    }
+   ]
+  },
+  {
+   "a": 18.31,
+   "b": 19.51,
+   "y": 760,
+   "words": [
+    {
+     "w": "Your",
+     "a": 18.35,
+     "b": 18.51
+    },
+    {
+     "w": "ceiling",
+     "a": 18.59,
+     "b": 19.15
+    },
+    {
+     "w": "doesn't",
+     "a": 19.23,
+     "b": 19.47
+    }
+   ]
+  },
+  {
+   "a": 19.51,
+   "b": 19.95,
+   "y": 760,
+   "words": [
+    {
+     "w": "have",
+     "a": 19.55,
+     "b": 19.71
+    },
+    {
+     "w": "to",
+     "a": 19.75,
+     "b": 19.79
+    },
+    {
+     "w": "be",
+     "a": 19.87,
+     "b": 19.95
+    }
+   ]
+  },
+  {
+   "a": 19.95,
+   "b": 21.28,
+   "y": 760,
+   "words": [
+    {
+     "w": "boring.",
+     "a": 19.99,
+     "b": 20.83
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "type": "hook",
+   "text": "YOUR BEDROOM COULD\nLOOK LIKE THIS \ud83c\udf0c",
+   "from": 0.0,
+   "to": 4.35,
+   "y": 330,
+   "size": 74
+  },
+  {
+   "type": "chip",
+   "text": "13 interchangeable discs \u2728",
+   "from": 16.35,
+   "to": 18.1,
+   "y": 600
+  }
+ ],
+ "fx": [
+  {
+   "type": "punch",
+   "at": 0.0,
+   "dur": 0.3,
+   "strength": 0.05
+  },
+  {
+   "type": "dark",
+   "at": 7.22,
+   "dur": 0.6,
+   "strength": 1.0
+  },
+  {
+   "type": "leak",
+   "at": 7.7,
+   "dur": 2.0,
+   "color": "#7d6bff",
+   "strength": 0.75
+  },
+  {
+   "type": "flash",
+   "at": 7.68,
+   "dur": 0.3,
+   "color": "#b9b2ff",
+   "strength": 0.55
+  },
+  {
+   "type": "punch",
+   "at": 7.7,
+   "dur": 0.4,
+   "strength": 0.06
+  },
+  {
+   "type": "punch",
+   "at": 12.65,
+   "dur": 0.22,
+   "strength": 0.035
+  },
+  {
+   "type": "punch",
+   "at": 14.45,
+   "dur": 0.22,
+   "strength": 0.035
+  },
+  {
+   "type": "leak",
+   "at": 18.15,
+   "dur": 3.0,
+   "color": "#5fd4ff",
+   "strength": 0.35
+  }
+ ],
+ "endcard": {
+  "from": 21.6,
+  "name": "Nova",
+  "tagline": "Home planetarium projector",
+  "price": "$59.99",
+  "shipping": "Free US Shipping",
+  "offer": "Bundle any 2 & save 10% \u00b7 applied in cart",
+  "url": "ZOREV.org",
+  "image": "stills/nova/01_zorev-nova-black-charcoal-studio.jpg",
+  "imageFocus": [
+   0.5,
+   0.5
+  ]
+ },
+ "audio": "audio/nova_mix.wav",
+ "disclosure": "Includes AI-generated footage",
+ "grain": 0.06,
+ "vignette": 0.32
+}

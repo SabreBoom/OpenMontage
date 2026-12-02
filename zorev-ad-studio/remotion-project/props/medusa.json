@@ -1,0 +1,515 @@
+{
+ "id": "medusa",
+ "duration": 23.0,
+ "accent": "#C77DFF",
+ "accent2": "#3FA9FF",
+ "glow": "#8A5CFF",
+ "shots": [
+  {
+   "from": 0.0,
+   "to": 1.55,
+   "zoom": [
+    1.12,
+    1.2
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "grade": {
+    "sat": 1.12,
+    "contrast": 1.05
+   },
+   "kind": "video",
+   "src": "footage/medusa_macro_desk.rt.mp4",
+   "start": 0.0
+  },
+  {
+   "from": 1.55,
+   "to": 3.0,
+   "zoom": [
+    1.06,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "grade": {
+    "sat": 1.12,
+    "contrast": 1.05
+   },
+   "kind": "video",
+   "src": "footage/medusa_macro_desk.rt.mp4",
+   "start": 4.8
+  },
+  {
+   "from": 3.0,
+   "to": 5.0,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "grade": {
+    "sat": 0.0,
+    "bright": 0.7,
+    "contrast": 0.88
+   },
+   "kind": "video",
+   "src": "footage/medusa_touch_pushin.rs.mp4",
+   "start": 4.4
+  },
+  {
+   "from": 5.0,
+   "to": 6.55,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "grade": {
+    "sat": 1.16,
+    "contrast": 1.05
+   },
+   "gradeFrom": {
+    "sat": 0.0,
+    "bright": 0.7,
+    "contrast": 0.88
+   },
+   "gradeRamp": 0.3,
+   "kind": "video",
+   "src": "footage/medusa_tap_b.rt.mp4",
+   "start": 0.0
+  },
+  {
+   "from": 6.55,
+   "to": 8.75,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "grade": {
+    "sat": 1.12
+   },
+   "kind": "video",
+   "src": "footage/medusa_tap_b.rt.mp4",
+   "start": 2.4
+  },
+  {
+   "from": 8.75,
+   "to": 11.1,
+   "zoom": [
+    1.08,
+    1.16
+   ],
+   "focus": [
+    0.5,
+    0.34
+   ],
+   "grade": {
+    "sat": 1.12,
+    "contrast": 1.04
+   },
+   "kind": "video",
+   "src": "footage/medusa_macro_desk.rs.mp4",
+   "start": 3.4
+  },
+  {
+   "from": 11.1,
+   "to": 12.5,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kind": "image",
+   "src": "stills/medusa/03_medusa-jellyfish-lamp-colors.jpg"
+  },
+  {
+   "from": 12.5,
+   "to": 14.4,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "grade": {
+    "sat": 1.08
+   },
+   "kind": "video",
+   "src": "footage/medusa_touch_pushin.rt.mp4",
+   "start": 5.6
+  },
+  {
+   "from": 14.4,
+   "to": 15.5,
+   "zoom": [
+    1.05,
+    1.15
+   ],
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "kind": "image",
+   "src": "stills/medusa/04_medusa-jellyfish-lamp-tentacles.jpg"
+  },
+  {
+   "from": 15.5,
+   "to": 18.8,
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.32
+   ],
+   "grade": {
+    "sat": 1.12,
+    "contrast": 1.05
+   },
+   "kind": "video",
+   "src": "footage/medusa_macro_desk.rs.mp4",
+   "start": 6.8
+  }
+ ],
+ "captions": [
+  {
+   "a": 3.68,
+   "b": 5.0,
+   "y": 1236,
+   "words": [
+    {
+     "w": "A",
+     "a": 3.72,
+     "b": 3.76
+    },
+    {
+     "w": "boring",
+     "a": 3.84,
+     "b": 4.16
+    },
+    {
+     "w": "setup?",
+     "a": 4.24,
+     "b": 4.64
+    }
+   ]
+  },
+  {
+   "a": 5.06,
+   "b": 6.55,
+   "y": 1236,
+   "words": [
+    {
+     "w": "Not",
+     "a": 5.1,
+     "b": 5.26
+    },
+    {
+     "w": "anymore.",
+     "a": 5.34,
+     "b": 6.1
+    }
+   ]
+  },
+  {
+   "a": 6.61,
+   "b": 8.17,
+   "y": 1236,
+   "words": [
+    {
+     "w": "This",
+     "a": 6.65,
+     "b": 6.81
+    },
+    {
+     "w": "color-changing",
+     "a": 6.89,
+     "b": 7.53
+    },
+    {
+     "w": "jellyfish",
+     "a": 7.61,
+     "b": 8.09
+    }
+   ]
+  },
+  {
+   "a": 8.17,
+   "b": 9.33,
+   "y": 1236,
+   "words": [
+    {
+     "w": "lamp",
+     "a": 8.21,
+     "b": 8.33
+    },
+    {
+     "w": "is",
+     "a": 8.41,
+     "b": 8.65
+    },
+    {
+     "w": "seriously",
+     "a": 8.73,
+     "b": 9.29
+    }
+   ]
+  },
+  {
+   "a": 9.33,
+   "b": 11.06,
+   "y": 1150,
+   "words": [
+    {
+     "w": "satisfying",
+     "a": 9.37,
+     "b": 9.85
+    },
+    {
+     "w": "to",
+     "a": 9.93,
+     "b": 10.01
+    },
+    {
+     "w": "watch.",
+     "a": 10.21,
+     "b": 10.61
+    }
+   ]
+  },
+  {
+   "a": 11.19,
+   "b": 11.99,
+   "y": 1236,
+   "words": [
+    {
+     "w": "It's",
+     "a": 11.23,
+     "b": 11.39
+    },
+    {
+     "w": "the",
+     "a": 11.47,
+     "b": 11.55
+    },
+    {
+     "w": "perfect",
+     "a": 11.63,
+     "b": 11.95
+    }
+   ]
+  },
+  {
+   "a": 11.99,
+   "b": 12.79,
+   "y": 1236,
+   "words": [
+    {
+     "w": "little",
+     "a": 12.03,
+     "b": 12.11
+    },
+    {
+     "w": "upgrade",
+     "a": 12.19,
+     "b": 12.59
+    },
+    {
+     "w": "for",
+     "a": 12.67,
+     "b": 12.75
+    }
+   ]
+  },
+  {
+   "a": 12.79,
+   "b": 13.59,
+   "y": 1236,
+   "words": [
+    {
+     "w": "your",
+     "a": 12.83,
+     "b": 12.91
+    },
+    {
+     "w": "room",
+     "a": 12.99,
+     "b": 13.23
+    },
+    {
+     "w": "or",
+     "a": 13.39,
+     "b": 13.55
+    }
+   ]
+  },
+  {
+   "a": 13.59,
+   "b": 14.4,
+   "y": 1236,
+   "words": [
+    {
+     "w": "gaming",
+     "a": 13.63,
+     "b": 13.87
+    },
+    {
+     "w": "setup.",
+     "a": 13.95,
+     "b": 14.35
+    }
+   ]
+  },
+  {
+   "a": 15.65,
+   "b": 16.37,
+   "y": 1150,
+   "words": [
+    {
+     "w": "Give",
+     "a": 15.69,
+     "b": 15.85
+    },
+    {
+     "w": "your",
+     "a": 15.93,
+     "b": 16.01
+    },
+    {
+     "w": "setup",
+     "a": 16.09,
+     "b": 16.33
+    }
+   ]
+  },
+  {
+   "a": 16.37,
+   "b": 17.98,
+   "y": 1150,
+   "words": [
+    {
+     "w": "something",
+     "a": 16.41,
+     "b": 16.73
+    },
+    {
+     "w": "different.",
+     "a": 16.81,
+     "b": 17.53
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "type": "hook",
+   "text": "YOUR DESK\nNEEDS THIS \ud83e\udebc",
+   "from": 0.0,
+   "to": 2.95,
+   "y": 1120
+  },
+  {
+   "type": "chip",
+   "text": "Tentacles rotate on their own",
+   "from": 14.45,
+   "to": 15.45,
+   "y": 1350
+  }
+ ],
+ "fx": [
+  {
+   "type": "punch",
+   "at": 0.0,
+   "dur": 0.3,
+   "strength": 0.05
+  },
+  {
+   "type": "glitch",
+   "at": 4.92,
+   "dur": 0.22,
+   "strength": 1.0
+  },
+  {
+   "type": "flash",
+   "at": 4.98,
+   "dur": 0.28,
+   "color": "#c77dff",
+   "strength": 0.6
+  },
+  {
+   "type": "punch",
+   "at": 5.0,
+   "dur": 0.35,
+   "strength": 0.06
+  },
+  {
+   "type": "leak",
+   "at": 5.0,
+   "dur": 1.8,
+   "color": "#8a5cff",
+   "strength": 0.6
+  },
+  {
+   "type": "punch",
+   "at": 8.75,
+   "dur": 0.22,
+   "strength": 0.035
+  },
+  {
+   "type": "punch",
+   "at": 11.1,
+   "dur": 0.22,
+   "strength": 0.035
+  },
+  {
+   "type": "punch",
+   "at": 14.4,
+   "dur": 0.22,
+   "strength": 0.035
+  },
+  {
+   "type": "leak",
+   "at": 15.5,
+   "dur": 3.0,
+   "color": "#3fa9ff",
+   "strength": 0.4
+  }
+ ],
+ "endcard": {
+  "from": 18.8,
+  "name": "Medusa",
+  "tagline": "Jellyfish mood lamp",
+  "price": "$34.99",
+  "offer": "Free US shipping on orders over $50 \u00b7 bundle 2, save 10%",
+  "url": "ZOREV.org",
+  "image": "stills/medusa/01_medusa-jellyfish-lamp-desk.jpg",
+  "imageFocus": [
+   0.5,
+   0.42
+  ]
+ },
+ "audio": "audio/medusa_mix.wav",
+ "disclosure": "Includes AI-generated footage",
+ "grain": 0.06,
+ "vignette": 0.32
+}
