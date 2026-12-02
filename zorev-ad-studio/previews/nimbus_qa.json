@@ -1,6 +1,6 @@
 {
  "file": "/home/user/OpenMontage/zorev-ad-studio/final-ads/03-nimbus-rain-cloud-ad.mp4",
- "size_mb": 28.17,
+ "size_mb": 28.7,
  "duration_s": 28.8,
  "video": {
   "codec": "h264",
@@ -16,7 +16,7 @@
    "bt709"
   ],
   "frames": 864,
-  "bitrate_kbps": 7550
+  "bitrate_kbps": 7695
  },
  "audio": {
   "codec": "aac",
@@ -26,7 +26,7 @@
   "bitrate_kbps": 267
  },
  "loudness_lufs": -14.8,
- "true_peak_dbfs": -1.3,
+ "true_peak_dbfs": -1.2,
  "repaired_black_frames": [],
  "faststart": true,
  "checks": {

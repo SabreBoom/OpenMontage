@@ -3,7 +3,7 @@
 | # | Time | Source | In | Move | Grade / note |
 |---|---|---|---|---|---|
 | 1 | 00.00–04.00 | nimbus_blue_pushin (real speed) | 5.6 | zoom 1.04→1.14 | sat 1.05 |
-| 2 | 04.00–06.30 | Mixkit 22729 (4K, free licence) | 0.5 | zoom 1.0→1.05 | sat 0.55, bright 0.6, contrast 1.06 |
+| 2 | 04.00–06.30 | Mixkit 22729 (4K, free licence) | 0.5 | zoom 1.0→1.05 | sat 0.6, bright 0.8, contrast 1.12 |
 | 3 | 06.30–08.90 | Mixkit 1724 (4K, free licence) | 2.0 | zoom 1.0→1.05 | bright 0.8, sat 0.9 |
 | 4 | 08.90–11.60 | nimbus_blue_pushin (real speed) | 0.0 | zoom 1.0→1.05 | as shot |
 | 5 | 11.60–14.40 | nimbus_oil_button (real speed) | 5.6 | zoom 1.0→1.05 | as shot |

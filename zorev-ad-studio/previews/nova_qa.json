@@ -1,6 +1,6 @@
 {
  "file": "/home/user/OpenMontage/zorev-ad-studio/final-ads/02-nova-planetarium-ad.mp4",
- "size_mb": 28.95,
+ "size_mb": 28.86,
  "duration_s": 25.8,
  "video": {
   "codec": "h264",
@@ -16,7 +16,7 @@
    "bt709"
   ],
   "frames": 774,
-  "bitrate_kbps": 8696
+  "bitrate_kbps": 8670
  },
  "audio": {
   "codec": "aac",

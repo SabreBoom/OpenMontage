@@ -36,7 +36,7 @@ Voice: **Gabby (soft, young, Australian)** (`7AT99iuMA9sXzwoSxG9H`), take `nimbu
 
 | Time | Scene | Voiceover |
 |---|---|---|
-| 00.60–03.74 | S1 hook | For everyone who wishes it rained every night... |
+| 00.35–03.49 | S1 hook | For everyone who wishes it rained every night... |
 | 04.60–07.80 | S2 rain at night | There's just something about the sound of rain at night. |
 | 09.50–13.45 | S3 reveal | This little rain cloud brings that atmosphere right to your room. |
 | 20.60–24.30 | S5 hero | Make every evening a little cozier with Nimbus. |

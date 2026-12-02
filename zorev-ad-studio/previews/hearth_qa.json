@@ -1,6 +1,6 @@
 {
  "file": "/home/user/OpenMontage/zorev-ad-studio/final-ads/01-hearth-flame-ad.mp4",
- "size_mb": 25.74,
+ "size_mb": 25.72,
  "duration_s": 25.6,
  "video": {
   "codec": "h264",
@@ -16,7 +16,7 @@
    "bt709"
   ],
   "frames": 768,
-  "bitrate_kbps": 7779
+  "bitrate_kbps": 7774
  },
  "audio": {
   "codec": "aac",

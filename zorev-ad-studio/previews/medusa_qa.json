@@ -1,6 +1,6 @@
 {
  "file": "/home/user/OpenMontage/zorev-ad-studio/final-ads/04-medusa-jellyfish-ad.mp4",
- "size_mb": 21.24,
+ "size_mb": 21.23,
  "duration_s": 23.0,
  "video": {
   "codec": "h264",
@@ -16,7 +16,7 @@
    "bt709"
   ],
   "frames": 690,
-  "bitrate_kbps": 7114
+  "bitrate_kbps": 7109
  },
  "audio": {
   "codec": "aac",
