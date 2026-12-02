@@ -68,7 +68,10 @@ if a.mode == "hearth":
 else:
     if a.mode == "nimbus":
         amb_to, k0, step = 0.62, 0.40, 1.7
-        pal = [(255, 150, 90), (230, 220, 80), (120, 225, 90), (80, 220, 240), (70, 150, 255), (90, 90, 250), (230, 110, 190)]
+        # BGR: cool blue-white while the drops start (the cloud reads white-blue), aqua, then the warm peach the
+        # color shot ends on, so the light on the face matches the product shot around it
+        pal = [(255, 185, 120), (250, 200, 110), (235, 215, 120), (170, 195, 235), (150, 180, 245), (190, 150, 230),
+               (255, 150, 170)]
     else:  # medusa
         amb_to, k0, step = 0.58, 0.42, 2.0
         pal = [(200, 120, 255), (255, 110, 175), (255, 160, 90), (220, 230, 80), (160, 170, 255)]
