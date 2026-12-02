@@ -1,0 +1,105 @@
+{
+  "version": "1.0",
+  "project_id": "zorev-secret-santa-3-nimbus",
+  "pipeline_type": "avatar-spokesperson",
+  "stage": "compose",
+  "status": "completed",
+  "timestamp": "2026-12-02T05:37:36.758467+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "render_report": {
+      "version": "1.0",
+      "outputs": [
+        {
+          "path": "/home/user/OpenMontage/zorev-video-studio/out/final/Zorev_SecretSanta_3_Nimbus.mp4",
+          "format": "mp4",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "resolution": "1080x1920",
+          "fps": 30,
+          "duration_seconds": 15.509,
+          "file_size_bytes": 16704077,
+          "platform_target": "instagram_reels"
+        }
+      ],
+      "render_grammar": "presenter",
+      "verification_notes": [
+        "Ghost Editor finals.py render (HyperFrames 0.8.159) + qa.py / render_report.py",
+        "AI disclosure label burned in; captions in the Instagram safe area"
+      ]
+    },
+    "final_review": {
+      "version": "1.0",
+      "output_path": "/home/user/OpenMontage/zorev-video-studio/out/final/Zorev_SecretSanta_3_Nimbus.mp4",
+      "status": "pass",
+      "checks": {
+        "technical_probe": {
+          "valid_container": true,
+          "duration_seconds": 15.509,
+          "resolution": "1080x1920",
+          "fps": 30,
+          "has_audio": true,
+          "codec": "h264",
+          "file_size_bytes": 16704077,
+          "issues": []
+        },
+        "visual_spotcheck": {
+          "frames_sampled": 26,
+          "black_frames_detected": false,
+          "broken_overlays": false,
+          "missing_assets": false,
+          "unreadable_text": false,
+          "issues": [
+            "renderer black frames at the start/end repaired in the delivery step"
+          ]
+        },
+        "audio_spotcheck": {
+          "narration_present": true,
+          "music_present": true,
+          "unexpected_silence": false,
+          "clipping_detected": false,
+          "mix_intelligible": true,
+          "issues": []
+        },
+        "promise_preservation": {
+          "delivery_promise_honored": true,
+          "renderer_family_used": "presenter",
+          "render_runtime_used": "hyperframes",
+          "runtime_swap_detected": false,
+          "silent_downgrade_detected": false,
+          "issues": []
+        },
+        "subtitle_check": {
+          "subtitles_expected": true,
+          "subtitles_present": true,
+          "coverage_ratio": 1.0,
+          "timing_drift_detected": false,
+          "issues": []
+        },
+        "transcript_comparison": {
+          "transcript_matches_script": true,
+          "word_accuracy": 1.0,
+          "issues": [
+            "captions use the script's exact words, aligned to the voices"
+          ]
+        }
+      },
+      "issues_found": [
+        "Ghost Editor talking-head budgets (face on screen >= 65 %, full-screen B-roll <= 25 %, <= 3 inserts/min) are exceeded by design: a product skit needs its product shots",
+        "a ~2 s reveal beat between lines (light switch / button / reveal) is a held pause filled by SFX and the theme"
+      ],
+      "recommended_action": "present_to_user",
+      "metadata": {
+        "ghost_editor_qa": {
+          "status": "fail",
+          "pass": 17,
+          "warn": 3,
+          "fail": 4,
+          "skip": 1
+        }
+      }
+    }
+  }
+}

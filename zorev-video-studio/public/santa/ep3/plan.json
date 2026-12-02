@@ -1,0 +1,300 @@
+{
+ "pauses": [
+  0.3,
+  0.22,
+  1.9,
+  0.3,
+  0.3
+ ],
+ "tail": 0.6,
+ "outro": 2.6,
+ "takes": {
+  "leo@main": {
+   "still": "public/santa/cast/leo-base.png",
+   "from": "0",
+   "to": "total",
+   "relight": {
+    "mode": "nimbus",
+    "from": "L2.e+0.5",
+    "ramp": 0.5
+   },
+   "acting": {
+    "curves": {
+     "eye_close": [
+      [
+       "0",
+       0.2
+      ],
+      [
+       "L1.e",
+       0.18
+      ],
+      [
+       "L1.e+0.4",
+       0
+      ],
+      [
+       "L3.s-0.5",
+       -0.28
+      ],
+      [
+       "L3.e",
+       -0.05
+      ],
+      [
+       "L5.e+0.15",
+       0
+      ],
+      [
+       "L5.e+0.9",
+       0.88
+      ]
+     ],
+     "roll": [
+      [
+       "0",
+       3
+      ],
+      [
+       "L1.e",
+       5
+      ],
+      [
+       "L5.e+0.2",
+       2
+      ],
+      [
+       "L5.e+1.0",
+       7
+      ]
+     ],
+     "brow": [
+      [
+       "0",
+       4
+      ],
+      [
+       "L1.m",
+       6
+      ],
+      [
+       "L1.e-0.2",
+       11
+      ],
+      [
+       "L1.e+0.3",
+       4
+      ],
+      [
+       "L3.s-0.5",
+       12
+      ],
+      [
+       "L3.e",
+       6
+      ],
+      [
+       "L5.s",
+       2
+      ]
+     ],
+     "smile": {
+      "mode": "set",
+      "keys": [
+       [
+        "0",
+        -0.3
+       ],
+       [
+        "L1.e",
+        -0.28
+       ],
+       [
+        "L3.s",
+        0
+       ],
+       [
+        "L3.e",
+        0.3
+       ],
+       [
+        "L5.s",
+        0.35
+       ],
+       [
+        "L5.e+0.3",
+        0.45
+       ]
+      ]
+     },
+     "pitch": [
+      [
+       "L3.s-0.5",
+       9
+      ],
+      [
+       "L3.s-0.1",
+       9
+      ],
+      [
+       "L3.s+0.25",
+       0
+      ],
+      [
+       "L5.e+0.2",
+       0
+      ],
+      [
+       "L5.e+1.0",
+       6
+      ]
+     ],
+     "gaze_y": [
+      [
+       "L3.s-0.5",
+       -9
+      ],
+      [
+       "L3.s-0.1",
+       -9
+      ],
+      [
+       "L3.s+0.2",
+       0
+      ]
+     ],
+     "mouth": [
+      [
+       "L3.s-0.5",
+       0.22
+      ],
+      [
+       "L3.s-0.15",
+       0.22
+      ],
+      [
+       "L3.s-0.02",
+       0
+      ]
+     ]
+    },
+    "mute_blinks": [
+     [
+      "L3.s-0.55",
+      "L3.s+0.3"
+     ],
+     [
+      "L5.e+0.1",
+      "total"
+     ]
+    ],
+    "blinks": [
+     "L3.e+0.15"
+    ]
+   }
+  },
+  "priya@base3": {
+   "still": "public/santa/cast/priya-base.png",
+   "from": "L1.e-0.5",
+   "to": "L2.e+0.35",
+   "acting": {
+    "curves": {
+     "smile": [
+      [
+       "L1.e-0.5",
+       0.15
+      ],
+      [
+       "L2.e",
+       0.35
+      ]
+     ],
+     "brow": [
+      [
+       "L2.s+0.3",
+       0
+      ],
+      [
+       "L2.m+0.2",
+       6
+      ],
+      [
+       "L2.e+0.3",
+       3
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "edit": [
+  {
+   "take": "leo@main",
+   "to": "L1.e+0.1"
+  },
+  {
+   "take": "priya@base3",
+   "to": "L2.e+0.15"
+  },
+  {
+   "take": "leo@main",
+   "to": "end"
+  }
+ ],
+ "broll": [
+  {
+   "src": "nimbus_blue_pushin.mp4",
+   "in": 0.3,
+   "from": "L2.e+0.15",
+   "to": "L3.s-0.5",
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "src": "nimbus_color_pushin.mp4",
+   "in": 0.8,
+   "from": "L3.e+0.2",
+   "to": "L4.e+0.15",
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "src": "nimbus_blue_pushin.mp4",
+   "in": 5.8,
+   "from": "end",
+   "to": "total",
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "at": "L2.e+0.22",
+   "file": "public/skit/sfx_click.wav",
+   "db": -6,
+   "why": "the button"
+  }
+ ],
+ "music": {
+  "ambience": {
+   "file": "public/skit/rain_asmr.wav",
+   "from": "L2.e+0.3",
+   "fade": 0.8,
+   "db": -4
+  }
+ },
+ "texts": {
+  "hook": "SECRET SANTA 3/4",
+  "endcard": {
+   "title": "Shop Zorev. Link in bio.",
+   "line": "ZOREV Nimbus \u00b7 Secret Santa 3/4",
+   "url": "@zorevhousing"
+  }
+ }
+}

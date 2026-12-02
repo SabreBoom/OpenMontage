@@ -1,0 +1,170 @@
+{
+ "rain-light-loop": {
+  "file": "rain-light-loop.wav",
+  "title": "Light rain loop",
+  "mixkit_id": 1253,
+  "source": "https://assets.mixkit.co/active_storage/sfx/1253/1253.wav",
+  "duration": 39.374989,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "rain-light-atmosphere": {
+  "file": "rain-light-atmosphere.wav",
+  "title": "Light rain atmosphere",
+  "mixkit_id": 2474,
+  "source": "https://assets.mixkit.co/active_storage/sfx/2474/2474.wav",
+  "duration": 72.897007,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "rain-light-looping": {
+  "file": "rain-light-looping.wav",
+  "title": "Light rain looping",
+  "mixkit_id": 1249,
+  "source": "https://assets.mixkit.co/active_storage/sfx/1249/1249.wav",
+  "duration": 96.0,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "water-drip-sink": {
+  "file": "water-drip-sink.wav",
+  "title": "Bathroom sink water drip",
+  "mixkit_id": 1879,
+  "source": "https://assets.mixkit.co/active_storage/sfx/1879/1879.wav",
+  "duration": 8.030998,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "water-drop-cave": {
+  "file": "water-drop-cave.wav",
+  "title": "Water drop splashes in cave",
+  "mixkit_id": 3179,
+  "source": "https://assets.mixkit.co/active_storage/sfx/3179/3179.wav",
+  "duration": 2.0,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "water-bubble": {
+  "file": "water-bubble.wav",
+  "title": "Water bubble",
+  "mixkit_id": 1317,
+  "source": "https://assets.mixkit.co/active_storage/sfx/1317/1317.wav",
+  "duration": 0.424467,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "sparkle-fairy": {
+  "file": "sparkle-fairy.wav",
+  "title": "Fairy magic sparkle",
+  "mixkit_id": 871,
+  "source": "https://assets.mixkit.co/active_storage/sfx/871/871.wav",
+  "duration": 1.301224,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "sparkle-glow": {
+  "file": "sparkle-glow.wav",
+  "title": "Sparkling fairy glow",
+  "mixkit_id": 870,
+  "source": "https://assets.mixkit.co/active_storage/sfx/870/870.wav",
+  "duration": 3.969116,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "magic-light-transition": {
+  "file": "magic-light-transition.wav",
+  "title": "Magical light transition",
+  "mixkit_id": 2583,
+  "source": "https://assets.mixkit.co/active_storage/sfx/2583/2583.wav",
+  "duration": 5.062721,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "magic-light-sweep": {
+  "file": "magic-light-sweep.wav",
+  "title": "Magical light sweep",
+  "mixkit_id": 2586,
+  "source": "https://assets.mixkit.co/active_storage/sfx/2586/2586.wav",
+  "duration": 4.750794,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "sparkle-touch": {
+  "file": "sparkle-touch.wav",
+  "title": "Magic sparkle touch",
+  "mixkit_id": 3083,
+  "source": "https://assets.mixkit.co/active_storage/sfx/3083/3083.wav",
+  "duration": 2.333333,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "astral-sweep": {
+  "file": "astral-sweep.wav",
+  "title": "Magic astral sweep effect",
+  "mixkit_id": 2629,
+  "source": "https://assets.mixkit.co/active_storage/sfx/2629/2629.wav",
+  "duration": 4.025646,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "air-woosh": {
+  "file": "air-woosh.wav",
+  "title": "Air woosh",
+  "mixkit_id": 1489,
+  "source": "https://assets.mixkit.co/active_storage/sfx/1489/1489.wav",
+  "duration": 2.320658,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "whoosh-fast": {
+  "file": "whoosh-fast.wav",
+  "title": "Cinematic whoosh fast transition",
+  "mixkit_id": 1492,
+  "source": "https://assets.mixkit.co/active_storage/sfx/1492/1492.wav",
+  "duration": 1.334127,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "whoosh-tunnel": {
+  "file": "whoosh-tunnel.wav",
+  "title": "Cinematic tunnel reverb woosh",
+  "mixkit_id": 1486,
+  "source": "https://assets.mixkit.co/active_storage/sfx/1486/1486.wav",
+  "duration": 6.746984,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "whoosh-trailer-impact": {
+  "file": "whoosh-trailer-impact.wav",
+  "title": "Epic movie trailer whoosh impact",
+  "mixkit_id": 2918,
+  "source": "https://assets.mixkit.co/active_storage/sfx/2918/2918.wav",
+  "duration": 9.568345,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "whoosh-swirl": {
+  "file": "whoosh-swirl.wav",
+  "title": "Swirling whoosh",
+  "mixkit_id": 1493,
+  "source": "https://assets.mixkit.co/active_storage/sfx/1493/1493.wav",
+  "duration": 2.485283,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "switch-tap": {
+  "file": "switch-tap.wav",
+  "title": "On or off light switch tap",
+  "mixkit_id": 2585,
+  "source": "https://assets.mixkit.co/active_storage/sfx/2585/2585.wav",
+  "duration": 1.105714,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "click-plastic": {
+  "file": "click-plastic.wav",
+  "title": "Plastic bubble click",
+  "mixkit_id": 1124,
+  "source": "https://assets.mixkit.co/active_storage/sfx/1124/1124.wav",
+  "duration": 0.203968,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "click-interface": {
+  "file": "click-interface.wav",
+  "title": "Cool interface click tone",
+  "mixkit_id": 2568,
+  "source": "https://assets.mixkit.co/active_storage/sfx/2568/2568.wav",
+  "duration": 0.199478,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ },
+ "whoosh-electric": {
+  "file": "whoosh-electric.wav",
+  "title": "Electric whoosh",
+  "mixkit_id": 2596,
+  "source": "https://assets.mixkit.co/active_storage/sfx/2596/2596.wav",
+  "duration": 3.111474,
+  "licence": "Mixkit Sound Effects Free License (commercial use, no attribution required)"
+ }
+}

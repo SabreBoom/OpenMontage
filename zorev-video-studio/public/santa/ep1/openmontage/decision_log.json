@@ -1,0 +1,223 @@
+{
+  "version": "1.0",
+  "project_id": "zorev-secret-santa-1-nova",
+  "decisions": [
+    {
+      "decision_id": "d1",
+      "stage": "idea",
+      "category": "approval_policy",
+      "subject": "Run approval",
+      "options_considered": [
+        {
+          "option_id": "d1-0",
+          "label": "stop at every gate",
+          "score": 0.4,
+          "reason": "the user delegated the creative calls and asked for finished ads",
+          "rejected_because": "the user delegated the creative calls and asked for finished ads"
+        },
+        {
+          "option_id": "d1-1",
+          "label": "user pre-authorized full run",
+          "score": 1.0,
+          "reason": "The user wrote: \"I need four engaging Instagram Reels ads, one for each product. Please use Ghost Editor and Open Montage to create realistic videos with unique voices and a cohesive plot. I'm relying on your marketing expertise to craft compelling content that drives sales. i trust in you my best friend.\" and earlier: \"Stop doubting your ability\"."
+        }
+      ],
+      "selected": "user pre-authorized full run",
+      "reason": "The user wrote: \"I need four engaging Instagram Reels ads, one for each product. Please use Ghost Editor and Open Montage to create realistic videos with unique voices and a cohesive plot. I'm relying on your marketing expertise to craft compelling content that drives sales. i trust in you my best friend.\" and earlier: \"Stop doubting your ability\".",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.8
+    },
+    {
+      "decision_id": "d2",
+      "stage": "idea",
+      "category": "concept_selection",
+      "subject": "Series concept",
+      "options_considered": [
+        {
+          "option_id": "d2-0",
+          "label": "four separate presenter ads",
+          "score": 0.4,
+          "reason": "already made; no plot",
+          "rejected_because": "already made; no plot"
+        },
+        {
+          "option_id": "d2-1",
+          "label": "four unrelated skits",
+          "score": 0.4,
+          "reason": "no thread between the ads",
+          "rejected_because": "no thread between the ads"
+        },
+        {
+          "option_id": "d2-2",
+          "label": "Secret Santa gift chain",
+          "score": 1.0,
+          "reason": "It is December, peak gifting intent; a recurring cast and a loop (the giver of one episode receives in the next, episode 4 closes it) give one plot across four ads while each stands alone: hook, conflict, product reveal, payoff."
+        }
+      ],
+      "selected": "Secret Santa gift chain",
+      "reason": "It is December, peak gifting intent; a recurring cast and a loop (the giver of one episode receives in the next, episode 4 closes it) give one plot across four ads while each stands alone: hook, conflict, product reveal, payoff.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.8
+    },
+    {
+      "decision_id": "d3",
+      "stage": "idea",
+      "category": "provider_selection",
+      "subject": "Presenter (avatar) path",
+      "options_considered": [
+        {
+          "option_id": "d3-0",
+          "label": "heygen_avatar",
+          "score": 0.4,
+          "reason": "no API key configured",
+          "rejected_because": "no API key configured"
+        },
+        {
+          "option_id": "d3-1",
+          "label": "talking_head (SadTalker)",
+          "score": 0.4,
+          "reason": "needs CUDA",
+          "rejected_because": "needs CUDA"
+        },
+        {
+          "option_id": "d3-2",
+          "label": "local LivePortrait acting + MuseTalk lip-sync",
+          "score": 1.0,
+          "reason": "Registry: 0/5 avatar tools available here; the studio's local MIT-licensed path gives head motion, blinks, acting and lip-sync at no cost."
+        }
+      ],
+      "selected": "local LivePortrait acting + MuseTalk lip-sync",
+      "reason": "Registry: 0/5 avatar tools available here; the studio's local MIT-licensed path gives head motion, blinks, acting and lip-sync at no cost.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.8
+    },
+    {
+      "decision_id": "d4",
+      "stage": "idea",
+      "category": "voice_selection",
+      "subject": "Character voices",
+      "options_considered": [
+        {
+          "option_id": "d4-0",
+          "label": "ElevenLabs",
+          "score": 0.4,
+          "reason": "the user asked not to use it",
+          "rejected_because": "the user asked not to use it"
+        },
+        {
+          "option_id": "d4-1",
+          "label": "Piper",
+          "score": 0.4,
+          "reason": "flat, robotic delivery",
+          "rejected_because": "flat, robotic delivery"
+        },
+        {
+          "option_id": "d4-2",
+          "label": "Chatterbox + Kokoro timbres",
+          "score": 1.0,
+          "reason": "Local and free; four distinct timbres (two US, two UK; pitch 84-198 Hz): Maya=af_sarah, Jordan=am_onyx, Priya=bf_emma, Leo=bm_george."
+        }
+      ],
+      "selected": "Chatterbox + Kokoro timbres",
+      "reason": "Local and free; four distinct timbres (two US, two UK; pitch 84-198 Hz): Maya=af_sarah, Jordan=am_onyx, Priya=bf_emma, Leo=bm_george.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.8
+    },
+    {
+      "decision_id": "d5",
+      "stage": "idea",
+      "category": "provider_selection",
+      "subject": "Cast stills",
+      "options_considered": [
+        {
+          "option_id": "d5-0",
+          "label": "Figma generate_image",
+          "score": 0.4,
+          "reason": "Weave not linked; Cloudinary covers it at no cost",
+          "rejected_because": "Weave not linked; Cloudinary covers it at no cost"
+        },
+        {
+          "option_id": "d5-1",
+          "label": "Cloudinary FLUX.2 Pro + Nano Banana 2 edit",
+          "score": 1.0,
+          "reason": "Included free monthly allowance; one base still per character keeps identity across episodes."
+        }
+      ],
+      "selected": "Cloudinary FLUX.2 Pro + Nano Banana 2 edit",
+      "reason": "Included free monthly allowance; one base still per character keeps identity across episodes.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.8
+    },
+    {
+      "decision_id": "d6",
+      "stage": "idea",
+      "category": "render_runtime_selection",
+      "subject": "Composition runtime",
+      "options_considered": [
+        {
+          "option_id": "d6-0",
+          "label": "remotion",
+          "score": 0.4,
+          "reason": "the user named Ghost Editor, which renders with HyperFrames",
+          "rejected_because": "the user named Ghost Editor, which renders with HyperFrames"
+        },
+        {
+          "option_id": "d6-1",
+          "label": "hyperframes",
+          "score": 1.0,
+          "reason": "Ghost Editor builds a HyperFrames composition: face-aware captions, B-roll beats, ducked music, SFX against the voice and its own render QA. Both runtimes are installed here."
+        },
+        {
+          "option_id": "d6-2",
+          "label": "ffmpeg",
+          "score": 0.4,
+          "reason": "no motion layer, captions or beats",
+          "rejected_because": "no motion layer, captions or beats"
+        }
+      ],
+      "selected": "hyperframes",
+      "reason": "Ghost Editor builds a HyperFrames composition: face-aware captions, B-roll beats, ducked music, SFX against the voice and its own render QA. Both runtimes are installed here.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.8
+    },
+    {
+      "decision_id": "d7",
+      "stage": "idea",
+      "category": "music_source",
+      "subject": "Music",
+      "options_considered": [
+        {
+          "option_id": "d7-0",
+          "label": "Ghost Editor library (Mixkit)",
+          "score": 0.4,
+          "reason": "no holiday track; less of a series identity",
+          "rejected_because": "no holiday track; less of a series identity"
+        },
+        {
+          "option_id": "d7-1",
+          "label": "no music",
+          "score": 0.4,
+          "reason": "flat",
+          "rejected_because": "flat"
+        },
+        {
+          "option_id": "d7-2",
+          "label": "original Secret Santa theme",
+          "score": 1.0,
+          "reason": "One synthesised theme (scripts/santa/make_holiday_bed.py) under all four episodes ties the series together and is ours to use commercially."
+        }
+      ],
+      "selected": "original Secret Santa theme",
+      "reason": "One synthesised theme (scripts/santa/make_holiday_bed.py) under all four episodes ties the series together and is ours to use commercially.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.8
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "version": "1.0",
+  "project_id": "zorev-secret-santa-2-hearth",
+  "pipeline_type": "avatar-spokesperson",
+  "stage": "edit",
+  "status": "completed",
+  "timestamp": "2026-12-02T05:37:35.724207+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "edit_decisions": {
+      "version": "1.0",
+      "cuts": [
+        {
+          "id": "shot1",
+          "source": "priya@main",
+          "in_seconds": 0.0,
+          "out_seconds": 2.227,
+          "layer": "primary"
+        },
+        {
+          "id": "shot2",
+          "source": "jordan@base2",
+          "in_seconds": 2.227,
+          "out_seconds": 3.367,
+          "layer": "primary"
+        },
+        {
+          "id": "shot3",
+          "source": "priya@main",
+          "in_seconds": 3.367,
+          "out_seconds": 13.16,
+          "layer": "primary"
+        },
+        {
+          "id": "broll1",
+          "source": "hearth_orange_pushin.mp4",
+          "in_seconds": 1.363,
+          "out_seconds": 2.227,
+          "layer": "overlay"
+        },
+        {
+          "id": "broll2",
+          "source": "hand_mist_split.mp4",
+          "in_seconds": 4.95,
+          "out_seconds": 8.139,
+          "layer": "overlay"
+        },
+        {
+          "id": "broll3",
+          "source": "hearth_blue_pushin.mp4",
+          "in_seconds": 8.189,
+          "out_seconds": 9.256,
+          "layer": "overlay"
+        },
+        {
+          "id": "broll4",
+          "source": "hearth_orange_pushin.mp4",
+          "in_seconds": 9.256,
+          "out_seconds": 10.823,
+          "layer": "overlay"
+        },
+        {
+          "id": "broll5",
+          "source": "hearth_orange_pushin.mp4",
+          "in_seconds": 13.16,
+          "out_seconds": 15.76,
+          "layer": "overlay"
+        }
+      ],
+      "render_runtime": "hyperframes",
+      "composition_mode": "atelier",
+      "renderer_family": "presenter",
+      "subtitles": {
+        "enabled": true,
+        "style": "karaoke-fill (Ghost Editor caption template)"
+      },
+      "metadata": {
+        "editor": "Ghost Editor (kurbaitaev/ghost-editor), reel.json",
+        "reel_json": "/home/user/OpenMontage/zorev-video-studio/reels/ep2/reel.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "project_id": "zorev-secret-santa-4-medusa",
+  "pipeline_type": "avatar-spokesperson",
+  "stage": "script",
+  "status": "completed",
+  "timestamp": "2026-12-02T05:37:36.850499+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "script": {
+      "version": "1.0",
+      "title": "ZOREV Secret Santa 4/4: Medusa",
+      "total_duration_seconds": 15.174,
+      "sections": [
+        {
+          "id": "ep4-1",
+          "label": "Maya (base)",
+          "text": "Leo. I asked for a pet.",
+          "start_seconds": 0.3,
+          "end_seconds": 2.247
+        },
+        {
+          "id": "ep4-2",
+          "label": "Leo (base)",
+          "text": "And I listened.",
+          "start_seconds": 2.467,
+          "end_seconds": 3.837
+        },
+        {
+          "id": "ep4-3",
+          "label": "Maya (lit)",
+          "text": "Is it... alive?",
+          "start_seconds": 5.637,
+          "end_seconds": 6.847
+        },
+        {
+          "id": "ep4-4",
+          "label": "Leo (vo)",
+          "text": "Rotating tentacles. Color-shifting light. Zero feeding.",
+          "start_seconds": 7.147,
+          "end_seconds": 10.837
+        },
+        {
+          "id": "ep4-5",
+          "label": "Maya (lit)",
+          "text": "I'm naming him Kevin.",
+          "start_seconds": 11.137,
+          "end_seconds": 12.124
+        }
+      ],
+      "metadata": {
+        "facts_source": "live Shopify listings, checked 2026-12-01",
+        "cta_language": "on-screen end card"
+      }
+    }
+  }
+}

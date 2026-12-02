@@ -1,0 +1,336 @@
+{
+ "id": "ep3",
+ "product": "Nimbus",
+ "n": 3,
+ "end": 12.883,
+ "total": 15.483,
+ "outro": 2.6,
+ "lines": [
+  {
+   "id": "ep3-1",
+   "who": "leo",
+   "look": "base",
+   "text": "Priya, I can't sleep unless it's raining.",
+   "start": 0.3,
+   "end": 2.658,
+   "words": [
+    {
+     "text": "Priya,",
+     "start": 0.31,
+     "end": 0.81
+    },
+    {
+     "text": "I",
+     "start": 0.81,
+     "end": 0.91
+    },
+    {
+     "text": "can't",
+     "start": 0.91,
+     "end": 1.13
+    },
+    {
+     "text": "sleep",
+     "start": 1.13,
+     "end": 1.46
+    },
+    {
+     "text": "unless",
+     "start": 1.46,
+     "end": 1.85
+    },
+    {
+     "text": "it's",
+     "start": 1.85,
+     "end": 2.11
+    },
+    {
+     "text": "raining.",
+     "start": 2.11,
+     "end": 2.72
+    }
+   ],
+   "loose": []
+  },
+  {
+   "id": "ep3-2",
+   "who": "priya",
+   "look": "base",
+   "text": "I know. Press the button.",
+   "start": 2.878,
+   "end": 4.345,
+   "words": [
+    {
+     "text": "I",
+     "start": 2.878,
+     "end": 3.038
+    },
+    {
+     "text": "know.",
+     "start": 3.038,
+     "end": 3.718
+    },
+    {
+     "text": "Press",
+     "start": 3.718,
+     "end": 4.018
+    },
+    {
+     "text": "the",
+     "start": 4.018,
+     "end": 4.318
+    },
+    {
+     "text": "button.",
+     "start": 4.318,
+     "end": 4.618
+    }
+   ],
+   "loose": [
+    "Press",
+    "the",
+    "button."
+   ]
+  },
+  {
+   "id": "ep3-3",
+   "who": "leo",
+   "look": "lit",
+   "text": "It's raining. Indoors.",
+   "start": 6.245,
+   "end": 7.991,
+   "words": [
+    {
+     "text": "It's",
+     "start": 6.245,
+     "end": 6.625
+    },
+    {
+     "text": "raining.",
+     "start": 6.625,
+     "end": 7.305
+    },
+    {
+     "text": "Indoors.",
+     "start": 7.305,
+     "end": 8.245
+    }
+   ],
+   "loose": []
+  },
+  {
+   "id": "ep3-4",
+   "who": "priya",
+   "look": "vo",
+   "text": "Seven colors. And it doubles as a diffuser.",
+   "start": 8.291,
+   "end": 10.873,
+   "words": [
+    {
+     "text": "Seven",
+     "start": 8.371,
+     "end": 8.791
+    },
+    {
+     "text": "colors.",
+     "start": 8.791,
+     "end": 9.601
+    },
+    {
+     "text": "And",
+     "start": 9.601,
+     "end": 9.811
+    },
+    {
+     "text": "it",
+     "start": 9.811,
+     "end": 9.871
+    },
+    {
+     "text": "doubles",
+     "start": 9.871,
+     "end": 10.251
+    },
+    {
+     "text": "as",
+     "start": 10.251,
+     "end": 10.361
+    },
+    {
+     "text": "a",
+     "start": 10.361,
+     "end": 10.421
+    },
+    {
+     "text": "diffuser.",
+     "start": 10.421,
+     "end": 10.891
+    }
+   ],
+   "loose": []
+  },
+  {
+   "id": "ep3-5",
+   "who": "leo",
+   "look": "lit",
+   "text": "Goodnight, everyone.",
+   "start": 11.173,
+   "end": 12.283,
+   "words": [
+    {
+     "text": "Goodnight,",
+     "start": 11.173,
+     "end": 11.703
+    },
+    {
+     "text": "everyone.",
+     "start": 11.703,
+     "end": 12.293
+    }
+   ],
+   "loose": []
+  }
+ ],
+ "edit": [
+  {
+   "take": "leo@main",
+   "start": 0.0,
+   "end": 2.758
+  },
+  {
+   "take": "priya@base3",
+   "start": 2.758,
+   "end": 4.495
+  },
+  {
+   "take": "leo@main",
+   "start": 4.495,
+   "end": 12.883
+  }
+ ],
+ "broll": [
+  {
+   "src": "nimbus_blue_pushin.mp4",
+   "in": 0.3,
+   "from": "L2.e+0.15",
+   "to": "L3.s-0.5",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "start": 4.495,
+   "end": 5.745
+  },
+  {
+   "src": "nimbus_color_pushin.mp4",
+   "in": 0.8,
+   "from": "L3.e+0.2",
+   "to": "L4.e+0.15",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "start": 8.191,
+   "end": 11.023
+  },
+  {
+   "src": "nimbus_blue_pushin.mp4",
+   "in": 5.8,
+   "from": "end",
+   "to": "total",
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "start": 12.883,
+   "end": 15.483
+  }
+ ],
+ "sfx": [
+  {
+   "at": "L2.e+0.22",
+   "file": "public/skit/sfx_click.wav",
+   "db": -6,
+   "why": "the button",
+   "start": 4.565
+  }
+ ],
+ "takes": {
+  "leo@main": {
+   "still": "public/santa/cast/leo-base.png",
+   "start": 0.0,
+   "end": 15.483,
+   "seconds": 15.483,
+   "visible": [
+    [
+     0.0,
+     2.758
+    ],
+    [
+     5.745,
+     8.191
+    ],
+    [
+     11.023,
+     12.883
+    ]
+   ],
+   "lipsync": [
+    [
+     0.18,
+     2.838
+    ],
+    [
+     6.125,
+     8.171
+    ],
+    [
+     11.053,
+     12.463
+    ]
+   ],
+   "relight": {
+    "mode": "nimbus",
+    "from": "L2.e+0.5",
+    "ramp": 0.5,
+    "start": 4.845
+   }
+  },
+  "priya@base3": {
+   "still": "public/santa/cast/priya-base.png",
+   "start": 2.158,
+   "end": 4.695,
+   "seconds": 2.537,
+   "visible": [
+    [
+     0.6,
+     2.337
+    ]
+   ],
+   "lipsync": [
+    [
+     0.6,
+     2.367
+    ]
+   ],
+   "relight": null
+  }
+ },
+ "texts": {
+  "hook": "SECRET SANTA 3/4",
+  "endcard": {
+   "title": "Shop Zorev. Link in bio.",
+   "line": "ZOREV Nimbus \u00b7 Secret Santa 3/4",
+   "url": "@zorevhousing"
+  }
+ },
+ "music": {
+  "ambience": {
+   "file": "public/skit/rain_asmr.wav",
+   "from": "L2.e+0.3",
+   "fade": 0.8,
+   "db": -4,
+   "start": 4.645
+  }
+ }
+}

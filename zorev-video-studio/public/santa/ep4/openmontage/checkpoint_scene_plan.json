@@ -1,0 +1,74 @@
+{
+  "version": "1.0",
+  "project_id": "zorev-secret-santa-4-medusa",
+  "pipeline_type": "avatar-spokesperson",
+  "stage": "scene_plan",
+  "status": "completed",
+  "timestamp": "2026-12-02T05:37:36.919115+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "scenes": [
+        {
+          "id": "shot1",
+          "type": "talking_head",
+          "description": "maya@main",
+          "start_seconds": 0.0,
+          "end_seconds": 2.347,
+          "framing": "medium close-up, eyes to lens (POV of the other friend)"
+        },
+        {
+          "id": "shot2",
+          "type": "talking_head",
+          "description": "leo@base4",
+          "start_seconds": 2.347,
+          "end_seconds": 3.987,
+          "framing": "medium close-up, eyes to lens (POV of the other friend)"
+        },
+        {
+          "id": "shot3",
+          "type": "talking_head",
+          "description": "maya@main",
+          "start_seconds": 3.987,
+          "end_seconds": 12.574,
+          "framing": "medium close-up, eyes to lens (POV of the other friend)"
+        },
+        {
+          "id": "broll1",
+          "type": "broll",
+          "description": "medusa_macro_desk.mp4",
+          "start_seconds": 3.987,
+          "end_seconds": 5.137,
+          "framing": "full screen"
+        },
+        {
+          "id": "broll2",
+          "type": "broll",
+          "description": "medusa_macro_desk.mp4",
+          "start_seconds": 7.047,
+          "end_seconds": 8.992,
+          "framing": "full screen"
+        },
+        {
+          "id": "broll3",
+          "type": "broll",
+          "description": "medusa_macro_desk.mp4",
+          "start_seconds": 8.992,
+          "end_seconds": 10.987,
+          "framing": "full screen"
+        },
+        {
+          "id": "broll4",
+          "type": "broll",
+          "description": "medusa_macro_desk.mp4",
+          "start_seconds": 12.574,
+          "end_seconds": 15.174,
+          "framing": "full screen"
+        }
+      ]
+    }
+  }
+}

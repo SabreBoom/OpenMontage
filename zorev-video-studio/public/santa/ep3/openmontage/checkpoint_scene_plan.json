@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "project_id": "zorev-secret-santa-3-nimbus",
+  "pipeline_type": "avatar-spokesperson",
+  "stage": "scene_plan",
+  "status": "completed",
+  "timestamp": "2026-12-02T05:37:36.295108+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "scenes": [
+        {
+          "id": "shot1",
+          "type": "talking_head",
+          "description": "leo@main",
+          "start_seconds": 0.0,
+          "end_seconds": 2.758,
+          "framing": "medium close-up, eyes to lens (POV of the other friend)"
+        },
+        {
+          "id": "shot2",
+          "type": "talking_head",
+          "description": "priya@base3",
+          "start_seconds": 2.758,
+          "end_seconds": 4.495,
+          "framing": "medium close-up, eyes to lens (POV of the other friend)"
+        },
+        {
+          "id": "shot3",
+          "type": "talking_head",
+          "description": "leo@main",
+          "start_seconds": 4.495,
+          "end_seconds": 12.883,
+          "framing": "medium close-up, eyes to lens (POV of the other friend)"
+        },
+        {
+          "id": "broll1",
+          "type": "broll",
+          "description": "nimbus_blue_pushin.mp4",
+          "start_seconds": 4.495,
+          "end_seconds": 5.745,
+          "framing": "full screen"
+        },
+        {
+          "id": "broll2",
+          "type": "broll",
+          "description": "nimbus_color_pushin.mp4",
+          "start_seconds": 8.191,
+          "end_seconds": 11.023,
+          "framing": "full screen"
+        },
+        {
+          "id": "broll3",
+          "type": "broll",
+          "description": "nimbus_blue_pushin.mp4",
+          "start_seconds": 12.883,
+          "end_seconds": 15.483,
+          "framing": "full screen"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+ "title": "ZOREV Secret Santa",
+ "about": "A 4-part Secret Santa gift chain. Each episode is one gift; the giver of one episode receives in the next, and episode 4 closes the loop. Product facts from the live Shopify listings (checked 2026-12-01).",
+ "cast": {
+  "maya":   {"name": "Maya",   "voice": "af_sarah",  "still": "public/santa/cast/maya-base.png"},
+  "jordan": {"name": "Jordan", "voice": "am_onyx",   "still": "public/santa/cast/jordan-base.png"},
+  "priya":  {"name": "Priya",  "voice": "bf_emma",   "still": "public/santa/cast/priya-base.png"},
+  "leo":    {"name": "Leo",    "voice": "bm_george", "still": "public/santa/cast/leo-base.png"}
+ },
+ "episodes": [
+  {"id": "ep1", "n": 1, "product": "Nova", "giver": "maya", "receiver": "jordan",
+   "lines": [
+    {"id": "ep1-1", "who": "jordan", "look": "base", "text": "If this is another candle, I'm leaving.", "ex": 0.45, "cfg": 0.5},
+    {"id": "ep1-2", "who": "maya",   "look": "base", "text": "Just turn off the lights.", "ex": 0.6, "cfg": 0.45},
+    {"id": "ep1-3", "who": "jordan", "look": "lit",  "text": "Okay... I'm staying.", "ex": 0.5, "cfg": 0.35},
+    {"id": "ep1-4", "who": "maya",   "look": "vo",   "text": "Thirteen discs. Every one's a different sky.", "ex": 0.55, "cfg": 0.45},
+    {"id": "ep1-5", "who": "jordan", "look": "lit",  "text": "I'm never leaving.", "ex": 0.55, "cfg": 0.4}
+   ]},
+  {"id": "ep2", "n": 2, "product": "Hearth", "giver": "jordan", "receiver": "priya",
+   "lines": [
+    {"id": "ep2-1", "who": "priya",  "look": "base", "text": "Jordan, why is my gift on fire?", "ex": 0.7, "cfg": 0.45},
+    {"id": "ep2-2", "who": "jordan", "look": "base", "text": "Put your hand in it.", "ex": 0.4, "cfg": 0.5},
+    {"id": "ep2-3", "who": "priya",  "look": "base", "text": "Absolutely not.", "ex": 0.75, "cfg": 0.45},
+    {"id": "ep2-4", "who": "priya",  "look": "lit",  "text": "Wait... it's mist?", "ex": 0.7, "cfg": 0.4},
+    {"id": "ep2-5", "who": "jordan", "look": "vo",   "text": "Cool mist. Warm light. No real flame.", "ex": 0.45, "cfg": 0.45},
+    {"id": "ep2-6", "who": "priya",  "look": "lit",  "text": "Okay. You're forgiven for the socks.", "ex": 0.65, "cfg": 0.45}
+   ]},
+  {"id": "ep3", "n": 3, "product": "Nimbus", "giver": "priya", "receiver": "leo",
+   "lines": [
+    {"id": "ep3-1", "who": "leo",   "look": "base", "text": "Priya, I can't sleep unless it's raining.", "ex": 0.5, "cfg": 0.4},
+    {"id": "ep3-2", "who": "priya", "look": "base", "text": "I know. Press the button.", "ex": 0.6, "cfg": 0.45},
+    {"id": "ep3-3", "who": "leo",   "look": "lit",  "text": "It's raining. Indoors.", "ex": 0.45, "cfg": 0.35},
+    {"id": "ep3-4", "who": "priya", "look": "vo",   "text": "Seven colors. And it doubles as a diffuser.", "ex": 0.55, "cfg": 0.45},
+    {"id": "ep3-5", "who": "leo",   "look": "lit",  "text": "Goodnight, everyone.", "ex": 0.45, "cfg": 0.35}
+   ]},
+  {"id": "ep4", "n": 4, "product": "Medusa", "giver": "leo", "receiver": "maya",
+   "lines": [
+    {"id": "ep4-1", "who": "maya", "look": "base", "text": "Leo. I asked for a pet.", "ex": 0.65, "cfg": 0.45},
+    {"id": "ep4-2", "who": "leo",  "look": "base", "text": "And I listened.", "ex": 0.55, "cfg": 0.45},
+    {"id": "ep4-3", "who": "maya", "look": "lit",  "text": "Is it... alive?", "ex": 0.7, "cfg": 0.4},
+    {"id": "ep4-4", "who": "leo",  "look": "vo",   "text": "Rotating tentacles. Color-shifting light. Zero feeding.", "ex": 0.5, "cfg": 0.45},
+    {"id": "ep4-5", "who": "maya", "look": "lit",  "text": "I'm naming him Kevin.", "ex": 0.7, "cfg": 0.45}
+   ]}
+ ]
+}

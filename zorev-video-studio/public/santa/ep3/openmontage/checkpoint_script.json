@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "project_id": "zorev-secret-santa-3-nimbus",
+  "pipeline_type": "avatar-spokesperson",
+  "stage": "script",
+  "status": "completed",
+  "timestamp": "2026-12-02T05:37:36.230178+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "script": {
+      "version": "1.0",
+      "title": "ZOREV Secret Santa 3/4: Nimbus",
+      "total_duration_seconds": 15.483,
+      "sections": [
+        {
+          "id": "ep3-1",
+          "label": "Leo (base)",
+          "text": "Priya, I can't sleep unless it's raining.",
+          "start_seconds": 0.3,
+          "end_seconds": 2.658
+        },
+        {
+          "id": "ep3-2",
+          "label": "Priya (base)",
+          "text": "I know. Press the button.",
+          "start_seconds": 2.878,
+          "end_seconds": 4.345
+        },
+        {
+          "id": "ep3-3",
+          "label": "Leo (lit)",
+          "text": "It's raining. Indoors.",
+          "start_seconds": 6.245,
+          "end_seconds": 7.991
+        },
+        {
+          "id": "ep3-4",
+          "label": "Priya (vo)",
+          "text": "Seven colors. And it doubles as a diffuser.",
+          "start_seconds": 8.291,
+          "end_seconds": 10.873
+        },
+        {
+          "id": "ep3-5",
+          "label": "Leo (lit)",
+          "text": "Goodnight, everyone.",
+          "start_seconds": 11.173,
+          "end_seconds": 12.283
+        }
+      ],
+      "metadata": {
+        "facts_source": "live Shopify listings, checked 2026-12-01",
+        "cta_language": "on-screen end card"
+      }
+    }
+  }
+}

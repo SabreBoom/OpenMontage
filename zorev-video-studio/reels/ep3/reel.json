@@ -1,0 +1,184 @@
+{
+ "title": "ZOREV Secret Santa 3/4: Nimbus",
+ "source": "assets/talk.mp4",
+ "words": "build/words.whisper.json",
+ "face": "build/face.json",
+ "fps": 30,
+ "platform": "instagram",
+ "sfxProfile": "restrained",
+ "outro": 2.6,
+ "takes": [
+  {
+   "a": 0.0,
+   "b": 12.883,
+   "note": "the assembled skit plate (one take)"
+  }
+ ],
+ "zoom": {
+  "origin": "50% 38%",
+  "snaps": [],
+  "pushes": [
+   {
+    "at": 5.895,
+    "z": 1.07,
+    "up": 0.6,
+    "until": 8.091,
+    "down": 0.25
+   },
+   {
+    "at": 11.073,
+    "z": 1.1,
+    "up": 0.5,
+    "until": 12.683,
+    "down": 0.2
+   }
+  ],
+  "snapSfx": false
+ },
+ "captions": {
+  "style": "karaoke-fill",
+  "accent": "#8FE3FF",
+  "group": 3,
+  "fixes": {
+   "pria": "Priya",
+   "prya": "Priya",
+   "maia": "Maya",
+   "kevan": "Kevin"
+  }
+ },
+ "brand": {
+  "accent": "#8FE3FF",
+  "accentDark": "#8FE3FF",
+  "ink": "#141414",
+  "onAccent": "#141414"
+ },
+ "music": {
+  "src": "assets/music.wav",
+  "db": -13,
+  "fadeIn": 0.2,
+  "fadeOut": 1.4,
+  "duck": [
+   {
+    "from": 0.3,
+    "to": 2.658,
+    "db": -6
+   },
+   {
+    "from": 2.878,
+    "to": 4.345,
+    "db": -6
+   },
+   {
+    "from": 6.245,
+    "to": 7.991,
+    "db": -6
+   },
+   {
+    "from": 8.291,
+    "to": 10.873,
+    "db": -6
+   },
+   {
+    "from": 11.173,
+    "to": 12.283,
+    "db": -6
+   }
+  ]
+ },
+ "beats": [
+  {
+   "type": "title",
+   "at": 0.05,
+   "words": [
+    {
+     "text": "SECRET",
+     "at": 0.05
+    },
+    {
+     "text": "SANTA",
+     "at": 0.19
+    },
+    {
+     "text": "3/4",
+     "at": 0.33
+    }
+   ],
+   "to": 2.6,
+   "y": 140,
+   "size": 76,
+   "anim": "pop",
+   "color": "#ffffff",
+   "glow": "#8FE3FF",
+   "tracking": "-1px"
+  },
+  {
+   "type": "broll",
+   "src": "broll/b1_nimbus_blue_pushin.mp4",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "at": 4.495,
+   "to": 5.745
+  },
+  {
+   "type": "broll",
+   "src": "broll/b2_nimbus_color_pushin.mp4",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "at": 8.191,
+   "to": 11.023
+  },
+  {
+   "type": "broll",
+   "src": "broll/b3_nimbus_blue_pushin.mp4",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "at": "outro+0",
+   "to": "end"
+  },
+  {
+   "type": "endcard",
+   "at": "outro+0.2",
+   "title": "Shop Zorev. Link in bio.",
+   "line": "ZOREV Nimbus \u00b7 Secret Santa 3/4",
+   "url": "@zorevhousing"
+  },
+  {
+   "type": "title",
+   "at": "outro+0.05",
+   "to": "end",
+   "y": 330,
+   "size": 132,
+   "anim": "blur",
+   "color": "#ffffff",
+   "glow": "#8FE3FF",
+   "tracking": "-3px",
+   "sfx": "none",
+   "words": [
+    {
+     "text": "ZOREV",
+     "at": "outro+0.05"
+    },
+    {
+     "text": "NIMBUS",
+     "at": "outro+0.3"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "at": 4.565,
+   "id": "light-switch",
+   "db": -6
+  }
+ ]
+}

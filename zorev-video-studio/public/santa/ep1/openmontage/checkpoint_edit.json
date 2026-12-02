@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "project_id": "zorev-secret-santa-1-nova",
+  "pipeline_type": "avatar-spokesperson",
+  "stage": "edit",
+  "status": "completed",
+  "timestamp": "2026-12-02T05:37:34.486719+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "edit_decisions": {
+      "version": "1.0",
+      "cuts": [
+        {
+          "id": "shot1",
+          "source": "jordan@base",
+          "in_seconds": 0.0,
+          "out_seconds": 2.414,
+          "layer": "primary"
+        },
+        {
+          "id": "shot2",
+          "source": "maya@base",
+          "in_seconds": 2.414,
+          "out_seconds": 3.812,
+          "layer": "primary"
+        },
+        {
+          "id": "shot3",
+          "source": "jordan@lit",
+          "in_seconds": 3.812,
+          "out_seconds": 11.42,
+          "layer": "primary"
+        },
+        {
+          "id": "broll1",
+          "source": "reveal_nova.mp4",
+          "in_seconds": 3.812,
+          "out_seconds": 5.112,
+          "layer": "overlay"
+        },
+        {
+          "id": "broll2",
+          "source": "nova_ceiling_nightstand.mp4",
+          "in_seconds": 7.151,
+          "out_seconds": 8.591,
+          "layer": "overlay"
+        },
+        {
+          "id": "broll3",
+          "source": "nova_hand_tilt.mp4",
+          "in_seconds": 8.591,
+          "out_seconds": 9.881,
+          "layer": "overlay"
+        },
+        {
+          "id": "broll4",
+          "source": "nova_ceiling_phone.mp4",
+          "in_seconds": 11.42,
+          "out_seconds": 14.02,
+          "layer": "overlay"
+        }
+      ],
+      "render_runtime": "hyperframes",
+      "composition_mode": "atelier",
+      "renderer_family": "presenter",
+      "subtitles": {
+        "enabled": true,
+        "style": "karaoke-fill (Ghost Editor caption template)"
+      },
+      "metadata": {
+        "editor": "Ghost Editor (kurbaitaev/ghost-editor), reel.json",
+        "reel_json": "/home/user/OpenMontage/zorev-video-studio/reels/ep1/reel.json"
+      }
+    }
+  }
+}

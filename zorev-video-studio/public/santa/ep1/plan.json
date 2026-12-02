@@ -1,0 +1,36 @@
+{
+ "pauses": [0.35, 0.22, 2.05, 0.3, 0.3],
+ "tail": 0.45, "outro": 2.6,
+ "takes": {
+  "jordan@base": {"still": "public/santa/cast/jordan-base.png", "from": "0", "to": "L2.e+0.3",
+   "acting": {"curves": {
+     "smile": [["0", -0.1], ["L1.e", -0.12]],
+     "brow": [["L1.s+0.6", 0], ["L1.s+0.95", 7], ["L1.e-0.2", 5], ["L1.e+0.3", 0]],
+     "yaw": [["L1.e-0.55", 0], ["L1.e-0.38", 3], ["L1.e-0.2", -3], ["L1.e", 0]]}}},
+  "maya@base": {"still": "public/santa/cast/maya-base.png", "from": "L1.e-0.5", "to": "L2.e+0.35",
+   "acting": {"curves": {
+     "smile": [["L1.e-0.5", 0.12], ["L2.s", 0.2], ["L2.e", 0.4]],
+     "brow": [["L2.s+0.2", 0], ["L2.s+0.5", 8], ["L2.e+0.3", 3]]}}},
+  "jordan@lit": {"still": "public/santa/cast/jordan-nova-lit.png", "from": "L2.e+0.2", "to": "total",
+   "acting": {"curves": {
+     "pitch": [["L3.s-0.6", -8], ["L3.s-0.2", -8], ["L3.s+0.15", 0], ["L4.e+0.1", -6], ["L5.s-0.25", -6], ["L5.s", 0]],
+     "gaze_y": [["L3.s-0.6", 8], ["L3.s-0.2", 8], ["L3.s+0.1", 0], ["L4.e+0.1", 6], ["L5.s-0.25", 6], ["L5.s-0.05", 0]],
+     "mouth": [["L3.s-0.6", 0.25], ["L3.s-0.25", 0.25], ["L3.s-0.05", 0]],
+     "brow": [["L3.s-0.6", 6], ["L3.e", 4], ["L5.e", 3]],
+     "eye_close": [["L3.s-0.6", -0.1], ["L3.e", 0]],
+     "smile": [["L3.s", 0], ["L3.e", 0.25], ["L4.e", 0.3], ["L5.e+0.2", 0.45]]},
+    "mute_blinks": [["L3.s-0.6", "L3.s+0.25"]], "blinks": ["L3.e+0.12", "L5.e+0.35"]}}
+ },
+ "edit": [{"take": "jordan@base", "to": "L1.e+0.12"}, {"take": "maya@base", "to": "L2.e+0.2"}, {"take": "jordan@lit", "to": "end"}],
+ "broll": [
+  {"src": "reveal_nova.mp4", "in": 0, "from": "L2.e+0.2", "to": "L3.s-0.55", "zoom": [1.0, 1.04]},
+  {"src": "nova_ceiling_nightstand.mp4", "in": 0.8, "from": "L3.e+0.2", "to": "L4.m+0.1", "zoom": [1.0, 1.06]},
+  {"src": "nova_hand_tilt.mp4", "in": 1.5, "from": "L4.m+0.1", "to": "L4.e+0.15", "zoom": [1.04, 1.1]},
+  {"src": "nova_ceiling_phone.mp4", "in": 6.0, "from": "end", "to": "total", "zoom": [1.0, 1.05]}
+ ],
+ "sfx": [
+  {"at": "L2.e+0.2", "file": "public/skit/sfx_click.wav", "db": -4, "why": "light switch"},
+  {"at": "L2.e+0.55", "kit": "whoosh-1", "db": -4, "why": "the sky appears"}
+ ],
+ "texts": {"hook": "SECRET SANTA 1/4", "endcard": {"title": "Shop Zorev. Link in bio.", "line": "ZOREV Nova · Secret Santa 1/4", "url": "@zorevhousing"}}
+}

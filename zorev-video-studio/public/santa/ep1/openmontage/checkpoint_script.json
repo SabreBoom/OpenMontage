@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "project_id": "zorev-secret-santa-1-nova",
+  "pipeline_type": "avatar-spokesperson",
+  "stage": "script",
+  "status": "completed",
+  "timestamp": "2026-12-02T05:37:34.185550+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "script": {
+      "version": "1.0",
+      "title": "ZOREV Secret Santa 1/4: Nova",
+      "total_duration_seconds": 14.02,
+      "sections": [
+        {
+          "id": "ep1-1",
+          "label": "Jordan (base)",
+          "text": "If this is another candle, I'm leaving.",
+          "start_seconds": 0.35,
+          "end_seconds": 2.294
+        },
+        {
+          "id": "ep1-2",
+          "label": "Maya (base)",
+          "text": "Just turn off the lights.",
+          "start_seconds": 2.514,
+          "end_seconds": 3.612
+        },
+        {
+          "id": "ep1-3",
+          "label": "Jordan (lit)",
+          "text": "Okay... I'm staying.",
+          "start_seconds": 5.662,
+          "end_seconds": 6.951
+        },
+        {
+          "id": "ep1-4",
+          "label": "Maya (vo)",
+          "text": "Thirteen discs. Every one's a different sky.",
+          "start_seconds": 7.251,
+          "end_seconds": 9.731
+        },
+        {
+          "id": "ep1-5",
+          "label": "Jordan (lit)",
+          "text": "I'm never leaving.",
+          "start_seconds": 10.031,
+          "end_seconds": 10.97
+        }
+      ],
+      "metadata": {
+        "facts_source": "live Shopify listings, checked 2026-12-01",
+        "cta_language": "on-screen end card"
+      }
+    }
+  }
+}

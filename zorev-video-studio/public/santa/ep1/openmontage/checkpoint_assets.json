@@ -1,0 +1,103 @@
+{
+  "version": "1.0",
+  "project_id": "zorev-secret-santa-1-nova",
+  "pipeline_type": "avatar-spokesperson",
+  "stage": "assets",
+  "status": "completed",
+  "timestamp": "2026-12-02T05:37:34.367321+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "asset_manifest": {
+      "version": "1.0",
+      "assets": [
+        {
+          "id": "jordan@base",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/public/santa/ep1/takes/jordan@base/take.mp4",
+          "source_tool": "LivePortrait + MuseTalk (scripts/santa/render_takes.py)",
+          "scene_id": "jordan@base",
+          "provider": "local",
+          "cost_usd": 0,
+          "duration_seconds": 3.912
+        },
+        {
+          "id": "maya@base",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/public/santa/ep1/takes/maya@base/take.mp4",
+          "source_tool": "LivePortrait + MuseTalk (scripts/santa/render_takes.py)",
+          "scene_id": "maya@base",
+          "provider": "local",
+          "cost_usd": 0,
+          "duration_seconds": 2.168
+        },
+        {
+          "id": "jordan@lit",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/public/santa/ep1/takes/jordan@lit/take.mp4",
+          "source_tool": "LivePortrait + MuseTalk (scripts/santa/render_takes.py)",
+          "scene_id": "jordan@lit",
+          "provider": "local",
+          "cost_usd": 0,
+          "duration_seconds": 10.208
+        },
+        {
+          "id": "dialogue",
+          "type": "narration",
+          "path": "/home/user/OpenMontage/zorev-video-studio/public/santa/ep1/dialogue.wav",
+          "source_tool": "Chatterbox TTS (scripts/santa/voice_takes.py)",
+          "scene_id": "all",
+          "provider": "local",
+          "cost_usd": 0
+        },
+        {
+          "id": "theme",
+          "type": "music",
+          "path": "/home/user/OpenMontage/zorev-video-studio/reels/ep1/assets/music.wav",
+          "source_tool": "scripts/santa/make_holiday_bed.py",
+          "scene_id": "all",
+          "provider": "local",
+          "cost_usd": 0
+        },
+        {
+          "id": "broll1",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/reels/ep1/broll/reveal_nova.mp4",
+          "source_tool": "ZOREV product footage (Higgsfield clips), upscaled",
+          "scene_id": "broll1",
+          "provider": "user library",
+          "cost_usd": 0
+        },
+        {
+          "id": "broll2",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/reels/ep1/broll/nova_ceiling_nightstand.mp4",
+          "source_tool": "ZOREV product footage (Higgsfield clips), upscaled",
+          "scene_id": "broll2",
+          "provider": "user library",
+          "cost_usd": 0
+        },
+        {
+          "id": "broll3",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/reels/ep1/broll/nova_hand_tilt.mp4",
+          "source_tool": "ZOREV product footage (Higgsfield clips), upscaled",
+          "scene_id": "broll3",
+          "provider": "user library",
+          "cost_usd": 0
+        },
+        {
+          "id": "broll4",
+          "type": "video",
+          "path": "/home/user/OpenMontage/zorev-video-studio/reels/ep1/broll/nova_ceiling_phone.mp4",
+          "source_tool": "ZOREV product footage (Higgsfield clips), upscaled",
+          "scene_id": "broll4",
+          "provider": "user library",
+          "cost_usd": 0
+        }
+      ],
+      "total_cost_usd": 0
+    }
+  }
+}
