@@ -275,27 +275,27 @@
    "end": 8.139
   },
   {
-   "src": "hearth_orange_pushin.mp4",
-   "in": 4.5,
-   "from": "L4.e+0.15",
-   "to": "L5.m+0.1",
-   "zoom": [
-    1.0,
-    1.06
-   ],
-   "start": 8.189,
-   "end": 9.606
-  },
-  {
    "src": "hearth_blue_pushin.mp4",
    "in": 2.0,
-   "from": "L5.m+0.1",
-   "to": "L5.e+0.15",
+   "from": "L4.e+0.15",
+   "to": "L5.m-0.25",
    "zoom": [
     1.02,
     1.08
    ],
-   "start": 9.606,
+   "start": 8.189,
+   "end": 9.256
+  },
+  {
+   "src": "hearth_orange_pushin.mp4",
+   "in": 4.5,
+   "from": "L5.m-0.25",
+   "to": "L5.e+0.15",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "start": 9.256,
    "end": 10.823
   },
   {
