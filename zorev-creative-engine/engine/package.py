@@ -18,8 +18,11 @@ for f in sorted(glob.glob(f'{CE}/out/ZOREV-*.mp4')):
     cp(f, d('videos'))
 for f in sorted(glob.glob(f'{CE}/out/*-THUMB.png')):
     Image.open(f).convert('RGB').save(os.path.join(d('thumbnails'), os.path.basename(f)[:-4] + '.jpg'), quality=92)
-for f in sorted(glob.glob(f'{CE}/build/*/*.srt')):
-    cp(f, d('captions'))
+for f in sorted(glob.glob(f'{CE}/build/*/*.srt')):   # name captions after their video: hearth -> ZOREV-HEARTH-ORIGINAL, hearth_hookA -> ZOREV-HEARTH-HOOK-A
+    sid = os.path.basename(f)[:-4]; ad, _, var = sid.partition('_')
+    vname = f"ZOREV-{ad.upper()}-{'HOOK-' + var[-1].upper() if var else 'ORIGINAL'}"
+    if os.path.exists(f'{CE}/out/{vname}.mp4'):
+        cp(f, d('captions'), vname + '.srt')
 for f in sorted(glob.glob(f'{CE}/build/voice/final/*')):
     cp(f, d('voice', 'final'))
 for f in sorted(glob.glob(f'{CE}/build/voice/audition/*.wav')) + sorted(glob.glob(f'{CE}/build/voice/audition/conversations/*.wav')):
