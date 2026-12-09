@@ -116,7 +116,7 @@ for (px, py), (sx_, sy_) in slabs:
 bpy.ops.mesh.primitive_plane_add(size=BIG, location=(0, 0, -0.02))
 basin = bpy.context.active_object; basin.data.materials.append(mat_dark())
 
-bpy.ops.mesh.primitive_plane_add(size=1.0, location=(0, 1.25, 0.30), rotation=(math.radians(90), 0, 0))
+bpy.ops.mesh.primitive_plane_add(size=1.0, location=(0, 1.25, 0.26), rotation=(math.radians(90), 0, 0))
 back = bpy.context.active_object; back.scale = (2.4, 0.9, 1.0)
 back.data.materials.append(mat_emit_image(tex_path, 3.5))
 
@@ -125,12 +125,12 @@ world.node_tree.nodes['Background'].inputs['Color'].default_value = (0.0, 0.0, 0
 sc.view_settings.exposure = -0.3
 
 # camera: macro, shallow depth of field
-bpy.ops.object.camera_add(location=(0.0, -0.105, 0.03))
+bpy.ops.object.camera_add(location=(0.0, -0.18, 0.042))
 cam = bpy.context.active_object; sc.camera = cam
-cam.data.lens = 100; cam.data.sensor_width = 36
+cam.data.lens = 50; cam.data.sensor_width = 36; cam.data.clip_start = 0.01
 tgt = bpy.data.objects.new('tgt', None); sc.collection.objects.link(tgt); tgt.location = (0.0, 0.015, 0.0)
 c = cam.constraints.new('TRACK_TO'); c.target = tgt; c.track_axis = 'TRACK_NEGATIVE_Z'; c.up_axis = 'UP_Y'
-cam.data.dof.use_dof = True; cam.data.dof.focus_object = tgt; cam.data.dof.aperture_fstop = 2.2
+cam.data.dof.use_dof = True; cam.data.dof.focus_object = tgt; cam.data.dof.aperture_fstop = 8.0  # macro with readable bokeh: a 50 mm at f/8 keeps far reflections as soft discs, not haze
 
 # drops
 SLOW = 0.16  # slow motion factor (real seconds per rendered second)
