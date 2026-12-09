@@ -1,0 +1,44 @@
+# ZOREV V3 — resume notes
+
+Four original vertical ads (Hearth, Nova, Nimbus, Medusa). Separate from V1/V2; nothing in those projects was touched.
+Shopify was used read-only. $0 spent.
+
+## Where things are
+
+| What | Where |
+|---|---|
+| Editable project (code, specs, scripts, docs) | GitHub `SabreBoom/openmontage`, branch `zorev-v3-original-ads`, folder `zorev-ad-studio-v3/` |
+| Render box (media, builds, renders) | Higgsfield sandbox `/home/user/v3` (used only as a Linux render machine; no Higgsfield generation) |
+| Local render copy of Remotion | `/tmp/rp3` (node_modules symlinked to `/tmp/rp/node_modules`; rebuild with `/home/user/v2/bin/setup_local.sh`) |
+| Kokoro venv / rembg venv | `/tmp/kvenv`, `/tmp/rbvenv` (run rembg with `PYTHONPATH` unset) |
+| Canva originals | `/home/user/v3/src/canva/*.png`; Canva media ids in `docs/license-manifest.md`; scratch export design `DAHdL9ypEVM` (copy of "ZOREV launch — story", original untouched) |
+| Product cut-outs / composites | `/home/user/v3/src/cut/`, `/home/user/v3/build/comp/` (built by `bin/comp3.py`) |
+| Stock + music + SFX | `/home/user/v3/src/mixkit/{video,music,sfx}` with `licenses.json` (licence read on each item page) |
+| Voices | `/home/user/v3/voice/lines/*.wav` from `voice/lines.json` (`bin/tts3.py`) |
+
+## Rebuild
+
+```
+python3 bin/comp3.py                                   # composites, end cards, thumbnail backgrounds
+python3 bin/build_v3.py specs/<ad>.json --render preview
+python3 bin/build_v3.py specs/<ad>.json --render final   # -> out/ZOREV-<AD>-V3-FINAL.mp4
+python3 bin/qa_v3.py specs/hearth.json out/ZOREV-HEARTH-V3-FINAL.mp4 ...
+python3 bin/manifest_v3.py <final folder>
+```
+
+## Facts used (verified in Shopify 2026-12-08)
+
+Hearth $59.99, Nova $59.99, Nimbus $54.99, Medusa $34.99; Buy 2 save 10% / 3 save 15% / 4 save 20% (active, no end date);
+free US shipping on orders $50+, $4.95 below. No product videos exist in Shopify.
+
+## Blockers recorded
+
+- Canva AI image quota ran out after 7 images; the remaining backdrops are code-made graphics (GRAPHIC_ASSET).
+- Mixkit's bot check blocks bursts of requests; fetch slowly.
+- Workspace proxy blocks Shopify CDN, Mixkit, Canva export and Higgsfield hosts; all media work happens in the sandbox.
+
+## Open owner checks before paid use
+
+1. Listen to all four ads (audio was verified by measurement and transcript only).
+2. Confirm rights to the store/supplier product photos used, and that they match the units shipped.
+3. Confirm Remotion free-licence eligibility (≤3 people) or buy a Remotion company licence.
