@@ -1,0 +1,83 @@
+{
+ "mode": "custom",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+ "lines": [
+  {
+   "id": "qc__aiden__casual__a1",
+   "text": "Wait... that's actually a lamp?",
+   "speaker": "Aiden",
+   "style": "Say it casually, at a relaxed pace.",
+   "seed": 11
+  },
+  {
+   "id": "qc__aiden__casual__a2",
+   "text": "Okay, that's pretty cool.",
+   "speaker": "Aiden",
+   "style": "Say it casually, at a relaxed pace.",
+   "seed": 11
+  },
+  {
+   "id": "qc__aiden__playful__a1",
+   "text": "Wait... that's actually a lamp?",
+   "speaker": "Aiden",
+   "style": "Say it playfully, with a teasing smile in the voice.",
+   "seed": 11
+  },
+  {
+   "id": "qc__aiden__playful__a2",
+   "text": "Okay, that's pretty cool.",
+   "speaker": "Aiden",
+   "style": "Say it playfully, with a teasing smile in the voice.",
+   "seed": 11
+  },
+  {
+   "id": "qc__aiden__amused__a1",
+   "text": "Wait... that's actually a lamp?",
+   "speaker": "Aiden",
+   "style": "Say it slightly amused, with a small breathy laugh in the voice.",
+   "seed": 11
+  },
+  {
+   "id": "qc__aiden__amused__a2",
+   "text": "Okay, that's pretty cool.",
+   "speaker": "Aiden",
+   "style": "Say it slightly amused, with a small breathy laugh in the voice.",
+   "seed": 11
+  },
+  {
+   "id": "qc__aiden__surprise__a1",
+   "text": "Wait... that's actually a lamp?",
+   "speaker": "Aiden",
+   "style": "Say it quietly, with genuine surprise.",
+   "seed": 11
+  },
+  {
+   "id": "qc__aiden__surprise__a2",
+   "text": "Okay, that's pretty cool.",
+   "speaker": "Aiden",
+   "style": "Say it quietly, with genuine surprise.",
+   "seed": 11
+  },
+  {
+   "id": "qc__aiden__natural__a1",
+   "text": "Wait... that's actually a lamp?",
+   "speaker": "Aiden",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 11
+  },
+  {
+   "id": "qc__aiden__natural__a2",
+   "text": "Okay, that's pretty cool.",
+   "speaker": "Aiden",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 11
+  },
+  {
+   "id": "qc__ryan__natural__b1",
+   "text": "Yeah.",
+   "speaker": "Ryan",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 11
+  }
+ ]
+}

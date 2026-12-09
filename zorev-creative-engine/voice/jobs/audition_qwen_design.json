@@ -1,0 +1,195 @@
+{
+ "mode": "design",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+ "lines": [
+  {
+   "id": "qd__jess__casual__a1",
+   "text": "Wait... that's actually a lamp?",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Say it casually, at a relaxed pace.",
+   "seed": 11
+  },
+  {
+   "id": "qd__jess__casual__a2",
+   "text": "Okay, that's pretty cool.",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Say it casually, at a relaxed pace.",
+   "seed": 11
+  },
+  {
+   "id": "qd__jess__playful__a1",
+   "text": "Wait... that's actually a lamp?",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Say it playfully, with a teasing smile in the voice.",
+   "seed": 11
+  },
+  {
+   "id": "qd__jess__playful__a2",
+   "text": "Okay, that's pretty cool.",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Say it playfully, with a teasing smile in the voice.",
+   "seed": 11
+  },
+  {
+   "id": "qd__jess__amused__a1",
+   "text": "Wait... that's actually a lamp?",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Say it slightly amused, with a small breathy laugh in the voice.",
+   "seed": 11
+  },
+  {
+   "id": "qd__jess__amused__a2",
+   "text": "Okay, that's pretty cool.",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Say it slightly amused, with a small breathy laugh in the voice.",
+   "seed": 11
+  },
+  {
+   "id": "qd__jess__surprise__a1",
+   "text": "Wait... that's actually a lamp?",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Say it quietly, with genuine surprise.",
+   "seed": 11
+  },
+  {
+   "id": "qd__jess__surprise__a2",
+   "text": "Okay, that's pretty cool.",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Say it quietly, with genuine surprise.",
+   "seed": 11
+  },
+  {
+   "id": "qd__jess__natural__a1",
+   "text": "Wait... that's actually a lamp?",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 11
+  },
+  {
+   "id": "qd__jess__natural__a2",
+   "text": "Okay, that's pretty cool.",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 11
+  },
+  {
+   "id": "qd__kai__casual__a1",
+   "text": "Wait... that's actually a lamp?",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Say it casually, at a relaxed pace.",
+   "seed": 11
+  },
+  {
+   "id": "qd__kai__casual__a2",
+   "text": "Okay, that's pretty cool.",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Say it casually, at a relaxed pace.",
+   "seed": 11
+  },
+  {
+   "id": "qd__kai__playful__a1",
+   "text": "Wait... that's actually a lamp?",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Say it playfully, with a teasing smile in the voice.",
+   "seed": 11
+  },
+  {
+   "id": "qd__kai__playful__a2",
+   "text": "Okay, that's pretty cool.",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Say it playfully, with a teasing smile in the voice.",
+   "seed": 11
+  },
+  {
+   "id": "qd__kai__amused__a1",
+   "text": "Wait... that's actually a lamp?",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Say it slightly amused, with a small breathy laugh in the voice.",
+   "seed": 11
+  },
+  {
+   "id": "qd__kai__amused__a2",
+   "text": "Okay, that's pretty cool.",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Say it slightly amused, with a small breathy laugh in the voice.",
+   "seed": 11
+  },
+  {
+   "id": "qd__kai__surprise__a1",
+   "text": "Wait... that's actually a lamp?",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Say it quietly, with genuine surprise.",
+   "seed": 11
+  },
+  {
+   "id": "qd__kai__surprise__a2",
+   "text": "Okay, that's pretty cool.",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Say it quietly, with genuine surprise.",
+   "seed": 11
+  },
+  {
+   "id": "qd__kai__natural__a1",
+   "text": "Wait... that's actually a lamp?",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 11
+  },
+  {
+   "id": "qd__kai__natural__a2",
+   "text": "Okay, that's pretty cool.",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 11
+  },
+  {
+   "id": "qd__dev__natural__b1",
+   "text": "Yeah.",
+   "voice": "A man in his late twenties with a soft, slightly husky American voice, speaking quietly at night in his bedroom. Natural, conversational and intimate, not an announcer.",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 11
+  },
+  {
+   "id": "qd__mira__natural__b1",
+   "text": "Yeah.",
+   "voice": "A woman in her early thirties with a soft, breathy, calm American voice, whispering close to the microphone, gentle and natural.",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 11
+  },
+  {
+   "id": "ref__jess",
+   "text": "So I finally fixed the lighting in my room. It used to feel so flat, you know? Now it actually feels like mine, and honestly it took like two minutes.",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 5
+  },
+  {
+   "id": "ref__dev",
+   "text": "So I finally fixed the lighting in my room. It used to feel so flat, you know? Now it actually feels like mine, and honestly it took like two minutes.",
+   "voice": "A man in his late twenties with a soft, slightly husky American voice, speaking quietly at night in his bedroom. Natural, conversational and intimate, not an announcer.",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 5
+  },
+  {
+   "id": "ref__mira",
+   "text": "So I finally fixed the lighting in my room. It used to feel so flat, you know? Now it actually feels like mine, and honestly it took like two minutes.",
+   "voice": "A woman in her early thirties with a soft, breathy, calm American voice, whispering close to the microphone, gentle and natural.",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 5
+  },
+  {
+   "id": "ref__kai",
+   "text": "So I finally fixed the lighting in my room. It used to feel so flat, you know? Now it actually feels like mine, and honestly it took like two minutes.",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 5
+  },
+  {
+   "id": "ref__narr",
+   "text": "Here, in the quiet of the night, something small begins to glow. It does not hurry. It simply drifts, and waits, and glows.",
+   "voice": "A middle-aged British man with a hushed, warm documentary narration voice, speaking softly as if not to disturb a wild animal, slightly amused.",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 5
+  }
+ ]
+}

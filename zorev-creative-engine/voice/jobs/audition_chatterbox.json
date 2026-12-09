@@ -1,0 +1,53 @@
+{
+ "nano": false,
+ "lines": [
+  {
+   "id": "cb__jess__natural__a1",
+   "text": "Wait... that's actually a lamp?",
+   "ref": "/home/user/ce/build/voice/audition/ref__jess.wav",
+   "seed": 3
+  },
+  {
+   "id": "cb__jess__amused__a1",
+   "text": "Wait... [chuckle] that's actually a lamp?",
+   "ref": "/home/user/ce/build/voice/audition/ref__jess.wav",
+   "seed": 3
+  },
+  {
+   "id": "cb__jess__natural__a2",
+   "text": "Okay, that's pretty cool.",
+   "ref": "/home/user/ce/build/voice/audition/ref__jess.wav",
+   "seed": 3
+  },
+  {
+   "id": "cb__jess__amused__a2",
+   "text": "[laugh] Okay, that's pretty cool.",
+   "ref": "/home/user/ce/build/voice/audition/ref__jess.wav",
+   "seed": 3
+  },
+  {
+   "id": "cb__kai__natural__a1",
+   "text": "Wait... that's actually a lamp?",
+   "ref": "/home/user/ce/build/voice/audition/ref__kai.wav",
+   "seed": 3
+  },
+  {
+   "id": "cb__kai__amused__a1",
+   "text": "Wait... [chuckle] that's actually a lamp?",
+   "ref": "/home/user/ce/build/voice/audition/ref__kai.wav",
+   "seed": 3
+  },
+  {
+   "id": "cb__kai__natural__a2",
+   "text": "Okay, that's pretty cool.",
+   "ref": "/home/user/ce/build/voice/audition/ref__kai.wav",
+   "seed": 3
+  },
+  {
+   "id": "cb__kai__amused__a2",
+   "text": "[laugh] Okay, that's pretty cool.",
+   "ref": "/home/user/ce/build/voice/audition/ref__kai.wav",
+   "seed": 3
+  }
+ ]
+}

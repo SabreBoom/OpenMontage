@@ -1,0 +1,152 @@
+#!/usr/bin/env python3
+"""ZOREV creative engine — build one ad from its spec: 2.5D shots -> soundtrack -> Remotion edit -> master -> MP4.
+
+usage: python3 build_ad.py specs/hearth.json [--render preview|final] [--only-shots] [--name ZOREV-HEARTH-ORIGINAL]
+All paths in a spec are relative to /home/user/ce. Pre-rendered shots live in build/shots/, images in build/img/,
+voices in build/voice/, sound in build/sfx and build/music. Output: out/<name>.mp4 (+ build/<id>/ props, stems, SRT).
+"""
+import hashlib, json, os, shutil, subprocess, sys, time
+
+CE = '/home/user/ce'
+sys.path.insert(0, os.path.join(CE, 'engine'))
+import parallax  # noqa: E402
+import mix as mixer  # noqa: E402
+
+EDIT = '/tmp/edit'
+
+
+def sh(cmd, **kw):
+    r = subprocess.run(cmd, capture_output=True, text=True, **kw)
+    if r.returncode:
+        raise SystemExit(f"FAILED: {' '.join(cmd[:4])}...\n{r.stdout[-2500:]}\n{r.stderr[-2500:]}")
+    return r
+
+
+def shots(spec):
+    """Render every shot that carries a 'parallax' block (skips unchanged ones)."""
+    os.makedirs(f'{CE}/build/shots', exist_ok=True)
+    for s in spec['shots']:
+        p = s.get('parallax')
+        if not p:
+            continue
+        p = dict(p)
+        p.setdefault('dur', round(s['to'] - s['from'] + s.get('pad', 0.15), 3))
+        for k in ('image', 'depth'):
+            p[k] = os.path.join(CE, p[k])
+        out = os.path.join(CE, 'build/shots', f"{spec['id']}_{s['id']}.mp4")
+        key = hashlib.md5(json.dumps(p, sort_keys=True).encode()).hexdigest()
+        p['out'] = out
+        if not (os.path.exists(out) and os.path.exists(out + '.key') and open(out + '.key').read() == key):
+            t0 = time.time(); parallax.render(p); open(out + '.key', 'w').write(key)
+            print('  parallax', s['id'], f'{time.time() - t0:.0f}s', flush=True)
+        s['kind'] = 'video'; s['src'] = os.path.relpath(out, CE)
+
+
+def captions(spec, lines):
+    caps = list(spec.get('captions', []))
+    for L in spec.get('lines', []):
+        if not L.get('cap', True):
+            continue
+        d = next(x['dur'] for x in lines if x['id'] == L['id'])
+        caps.append({'from': round(L['at'] - 0.05, 3), 'to': round(L['at'] + d + L.get('hold', 0.25), 3), 'text': L.get('captext', L.get('text', '')),
+                     'who': L.get('who'), 'hi': L.get('hi', []), **({'y': L['capy']} if 'capy' in L else {}), **({'size': L['capsize']} if 'capsize' in L else {})})
+    return sorted(caps, key=lambda c: c['from'])
+
+
+def srt(caps, path):
+    t = lambda s: f"{int(s // 3600):02d}:{int(s % 3600 // 60):02d}:{int(s % 60):02d},{int(round((s % 1) * 1000)):03d}"
+    with open(path, 'w') as fh:
+        for i, c in enumerate(caps, 1):
+            who = f"{c['who']}: " if c.get('who') else ''
+            fh.write(f"{i}\n{t(max(0, c['from']))} --> {t(c['to'])}\n{who}{c['text']}\n\n")
+
+
+def stage(spec, props, mode):
+    """Copy every referenced file into /tmp/edit/public/<id>/ so the renderer reads local disk."""
+    pub = os.path.join(EDIT, 'public', spec['id'])
+    shutil.rmtree(pub, ignore_errors=True); os.makedirs(pub)
+
+    def put(rel):
+        if not rel:
+            return rel
+        src = os.path.join(CE, rel)
+        name = rel.replace('/', '__')
+        dst = os.path.join(pub, name)
+        if mode == 'preview' and rel.endswith('.png') and os.path.getsize(src) > 1_500_000:
+            sh(['ffmpeg', '-v', 'error', '-y', '-i', src, '-vf', 'scale=540:-2', dst])
+        else:
+            shutil.copy2(src, dst)
+        return f"{spec['id']}/{name}"
+    for s in props['shots']:
+        s['src'] = put(s['src'])
+    e = props['end']
+    e['product'] = put(e['product']); e['bg'] = put(e.get('bg'))
+    if props.get('thumb'):
+        props['thumb']['src'] = put(props['thumb']['src'])
+    props['audio'] = put(props.get('audio'))
+    return props
+
+
+def render(spec, props, mode):
+    pj = os.path.join(CE, 'build', spec['id'], f'props_{mode}.json')
+    json.dump(props, open(pj, 'w'), indent=1)
+    raw = os.path.join(CE, 'renders', f"{spec['id']}_{mode}_raw.mp4"); os.makedirs(os.path.dirname(raw), exist_ok=True)
+    conc = os.environ.get('CE_CONCURRENCY', str(min(4, os.cpu_count() or 1)))
+    cmd = ['npx', 'remotion', 'render', 'src/index.ts', 'ZorevOriginal', raw, f'--props={pj}', '--codec=h264', '--audio-codec=aac',
+           '--pixel-format=yuv420p', f'--concurrency={conc}', '--timeout=240000', '--log=error']
+    cmd += ['--scale=0.5', '--crf=24'] if mode == 'preview' else ['--crf=12']
+    t0 = time.time(); sh(cmd, cwd=EDIT)
+    print('  render', mode, f'{time.time() - t0:.0f}s', raw, flush=True)
+    return raw
+
+
+def finalize(spec, raw, master, name):
+    out = os.path.join(CE, 'out', f'{name}.mp4'); os.makedirs(os.path.dirname(out), exist_ok=True)
+    sh(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-i', master, '-map', '0:v:0', '-map', '1:a:0',
+        '-c:v', 'libx264', '-profile:v', 'high', '-level:v', '4.1', '-preset', 'slow', '-crf', '18', '-maxrate', '16M', '-bufsize', '32M',
+        '-pix_fmt', 'yuv420p', '-r', '30', '-fps_mode', 'cfr', '-g', '60', '-bf', '2', '-color_primaries', 'bt709', '-color_trc', 'bt709',
+        '-colorspace', 'bt709', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-ac', '2', '-shortest', '-movflags', '+faststart', out])
+    I, tp, lra = mixer.loudness(out)
+    print('  final', out, {'I': I, 'TP': tp, 'LRA': lra}, flush=True)
+    return out
+
+
+def build(spec_path, mode=None, name=None, only_shots=False):
+    spec = json.load(open(spec_path))
+    work = os.path.join(CE, 'build', spec['id']); os.makedirs(work, exist_ok=True)
+    t0 = time.time()
+    shots(spec)
+    if only_shots:
+        return
+    snd = mixer.mix(spec, work)
+    print('  mix', snd['loudness'], snd['voice_vs_music'], flush=True)
+    caps = captions(spec, snd['lines'])
+    srt(caps, os.path.join(work, f"{spec['id']}.srt"))
+    keep = ('id', 'duration', 'theme', 'chips', 'toasts', 'stamps', 'flashes', 'tags', 'hooks', 'end', 'thumb')
+    props = {k: json.loads(json.dumps(spec[k])) for k in keep if k in spec}
+    props['shots'] = [{k: v for k, v in s.items() if k not in ('parallax', 'pad', 'note', 'class', 'license')} for s in spec['shots']]
+    props['captions'] = caps
+    props['audio'] = os.path.relpath(snd['mix'], CE)
+    props.setdefault('chips', [])
+    manifest = {'id': spec['id'], 'duration': spec['duration'], 'shots': [{k: s.get(k) for k in ('id', 'from', 'to', 'src', 'class', 'license', 'note')}
+                for s in spec['shots']], 'lines': snd['lines'], 'captions': caps, 'voice_vs_music': snd['voice_vs_music'],
+                'loudness_master': snd['loudness'], 'sfx': spec.get('sfx'), 'music': spec.get('music'), 'ambience': spec.get('ambience')}
+    json.dump(manifest, open(os.path.join(work, 'timeline_manifest.json'), 'w'), indent=1)
+    if not mode:
+        return
+    staged = stage(spec, json.loads(json.dumps(props)), mode)
+    raw = render(spec, staged, mode)
+    if mode == 'final':
+        finalize(spec, raw, snd['master'], name or f"ZOREV-{spec['id'].upper()}-ORIGINAL")
+    else:
+        prev = os.path.join(CE, 'previews', f"{spec['id']}_preview.mp4"); os.makedirs(os.path.dirname(prev), exist_ok=True)
+        sh(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-i', snd['master'], '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy', '-c:a', 'aac', '-shortest', prev])
+        print('  preview', prev, flush=True)
+    print('done', spec['id'], f'{time.time() - t0:.0f}s', flush=True)
+
+
+if __name__ == '__main__':
+    a = sys.argv[1:]
+    mode = a[a.index('--render') + 1] if '--render' in a else None
+    name = a[a.index('--name') + 1] if '--name' in a else None
+    build(a[0], mode, name, '--only-shots' in a)
