@@ -46,29 +46,29 @@
   {
    "name": "medusa_desk",
    "bg": "/home/user/ce/build/img/medusa_desk_gaming.png",
-   "cut": "/home/user/ce/src/cut/medusa_teal.png",
-   "w": 110,
-   "cx": 230,
-   "by": 1415,
-   "gain": 0.95,
+   "cut": "/home/user/ce/src/cut/medusa_pink.png",
+   "w": 100,
+   "cx": 232,
+   "by": 1418,
+   "gain": 0.72,
    "tint": [
-    1,
-    1,
-    1
+    0.92,
+    0.82,
+    1.06
    ],
-   "emis_lo": 0.45,
-   "emis_white": 0.5,
+   "emis_lo": 0.6,
+   "emis_white": 0.0,
    "shadow": {
     "op": 0.5,
     "op2": 0.2
    },
    "glow": {
-    "r": 40,
-    "amt": 0.65
+    "r": 42,
+    "amt": 0.75
    },
    "refl": {
     "op": 0.16,
-    "len": 0.22
+    "len": 0.2
    }
   },
   {
