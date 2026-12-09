@@ -22,6 +22,7 @@ engine/mix.py
 engine/parallax.py
 engine/prep_assets.py
 engine/qa.py
+engine/sheet.py
 engine/upscale.py
 engine/water2d.py
 specs/comps.json
