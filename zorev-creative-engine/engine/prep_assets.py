@@ -58,6 +58,8 @@ if 'relight' in steps:
     jobs = json.load(open(f'{CE}/specs/relight.json'))['jobs'] if os.path.exists(f'{CE}/specs/relight.json') else []
     for j in jobs:
         src = f"{CE}/{j['src']}"; dep = src.rsplit('.', 1)[0] + '_depth.png'; out = f"{CE}/{j['out']}"
+        if not (os.path.exists(src) and os.path.exists(dep)):
+            print('skip relight (source not ready)', j['out'], flush=True); continue
         if os.path.exists(out) and os.path.getmtime(out) > os.path.getmtime(src):
             continue
         subprocess.run([sys.executable, f'{CE}/engine/composite.py', 'relight', src, dep, j['mode'], out], check=True)
