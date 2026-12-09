@@ -70,6 +70,30 @@
     "op": 0.16,
     "len": 0.22
    }
+  },
+  {
+   "name": "nimbus_room",
+   "bg": "/home/user/ce/build/img/nimbus_bedroom_night.png",
+   "cut": "/home/user/ce/src/cut/nimbus.png",
+   "w": 210,
+   "cx": 285,
+   "by": 1440,
+   "gain": 0.85,
+   "tint": [
+    1.0,
+    0.95,
+    0.88
+   ],
+   "emis_lo": 0.95,
+   "shadow": {
+    "op": 0.75,
+    "op2": 0.3,
+    "sy": 0.06
+   },
+   "refl": {
+    "op": 0.08,
+    "len": 0.12
+   }
   }
  ]
 }

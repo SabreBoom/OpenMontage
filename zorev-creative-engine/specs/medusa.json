@@ -182,8 +182,8 @@
    "inFx": "fade",
    "inDur": 0.12,
    "parallax": {
-    "image": "build/img/medusa_gamer_glance.png",
-    "depth": "build/img/medusa_gamer_glance_depth.png",
+    "image": "build/img/medusa_gamer_glance_clean.png",
+    "depth": "build/img/medusa_gamer_glance_clean_depth.png",
     "cam": {
      "zoom": [
       1.05,

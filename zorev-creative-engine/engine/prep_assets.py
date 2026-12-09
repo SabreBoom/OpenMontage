@@ -35,6 +35,15 @@ if 'crops' in steps or 'upscale' in steps:
         if not os.path.exists(src) or (os.path.exists(out) and os.path.getmtime(out) > os.path.getmtime(src)):
             continue
         im = Image.open(src).convert('RGB'); W, H = im.size
+        if j.get('inpaint'):   # remove stray generated lettering (e.g. garbled text on a T-shirt): bright pixels in a box
+            import cv2, numpy as np
+            a = np.asarray(im).copy(); g = a.mean(-1) / 255.0
+            x0, y0, x1, y1 = [round(v * n) for v, n in zip(j['inpaint']['box'], (W, H, W, H))]
+            m = np.zeros(g.shape, np.uint8); m[y0:y1, x0:x1] = (g[y0:y1, x0:x1] > j['inpaint'].get('thr', 0.45)).astype(np.uint8) * 255
+            m = cv2.dilate(m, np.ones((5, 5), np.uint8))
+            a = cv2.inpaint(a, m, 7, cv2.INPAINT_TELEA)
+            Image.fromarray(a).save(out); print('cleaned', os.path.basename(out), int((m > 0).sum()), 'px', flush=True)
+            continue
         x0, y0, x1, y1 = j['box']
         im.crop((round(x0 * W), round(y0 * H), round(x1 * W), round(y1 * H))).resize((W, H), Image.LANCZOS).save(out)
         print('crop', os.path.basename(out), flush=True)
