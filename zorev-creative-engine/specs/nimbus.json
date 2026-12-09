@@ -311,9 +311,10 @@
   "to": 11.5
  },
  "thumb": {
-  "src": "src/store/zorev-nimbus-charcoal-studio.jpg",
+  "src": "build/comp/nimbus_room_flat.png",
   "title": "turn your sound up",
-  "hi": []
+  "hi": [],
+  "y": 380
  },
  "variants": {
   "hookA": {

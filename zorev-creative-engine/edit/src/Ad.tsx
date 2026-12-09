@@ -313,7 +313,7 @@ export const Thumb: React.FC<AdProps> = (p) => {
     <AbsoluteFill style={{background: '#000'}}>
       <Img src={staticFile(t.src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
       <Vignette amt={p.theme.vignette} />
-      <Cap c={{from: 0, to: 10, text: t.title, hi: t.hi, y: 420}} theme={p.theme} />
+      <Cap c={{from: 0, to: 10, text: t.title, hi: t.hi, y: t.y ?? 420}} theme={p.theme} />
       {t.ai ? <TagView t={{from: 0, to: 10, text: 'AI-generated person'}} theme={p.theme} /> : null}
     </AbsoluteFill>
   );

@@ -203,4 +203,11 @@ if __name__ == '__main__':
     mode = a[a.index('--render') + 1] if '--render' in a else None
     name = a[a.index('--name') + 1] if '--name' in a else None
     variant = a[a.index('--variant') + 1] if '--variant' in a else None
-    build(a[0], mode, name, '--only-shots' in a, variant)
+    if '--thumb' in a:   # cover image only
+        spec = json.load(open(a[0]))
+        props = {k: spec[k] for k in ('id', 'duration', 'theme', 'end', 'thumb') if k in spec}
+        props.update(shots=[], captions=[], chips=[])
+        os.makedirs(os.path.join(CE, 'build', spec['id']), exist_ok=True)
+        thumb(spec, stage(spec, props, 'final'), name or f"ZOREV-{spec['id'].upper()}-ORIGINAL")
+    else:
+        build(a[0], mode, name, '--only-shots' in a, variant)
