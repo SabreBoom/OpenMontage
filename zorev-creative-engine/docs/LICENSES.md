@@ -21,7 +21,7 @@ Check the linked licence pages again before you scale spend: licences can change
 | Asset | Source | Licence / basis | Notes |
 |---|---|---|---|
 | Character voices (5 designed voices) | Qwen3-TTS-12Hz-1.7B-VoiceDesign, run locally | Apache-2.0 | Each voice was designed from a written description (voice/jobs/voices.json). No cloning, no real person's voice, no voice actor's recording. |
-| Backup cloning path | Chatterbox Turbo (Resemble AI) | MIT, with the built-in Perth watermark kept on | Only ever cloned the voices designed above. Not used in the finals. |
+| Backup cloning path | Chatterbox Turbo (Resemble AI) | MIT, with the built-in Perth watermark kept on | Set up to clone only the voices designed above. On this CPU build it returned non-finite audio before watermarking, so it produced nothing and is not in the finals. |
 | Music beds and sound effects | audio/synth.py | Own code, procedural | No samples, no stock library. |
 | Transcription / naturalness scoring | faster-whisper (MIT) + Whisper small.en (MIT); UTMOS-22 via SpeechMOS | Internal QA only | Not part of any output. |
 
@@ -39,7 +39,7 @@ Check the linked licence pages again before you scale spend: licences can change
 |---|---|
 | ElevenLabs (free tier) | Free-tier output is not cleared for commercial ads. Not used. |
 | Pocket TTS (Kyutai) | Weights are gated behind a per-voice permission form; voices with non-commercial terms (expresso, EARS) are excluded. Not used. |
-| Kokoro-82M, KittenTTS | Apache-2.0 and fine to use; kept as quick fallbacks. The Qwen designed voices sounded more like real people on the objective scores. |
+| Kokoro-82M, KittenTTS | Apache-2.0 and fine to use. In the audition Kokoro scored cleanest (UTMOS 4.02 vs Qwen 3.95) but moved its pitch less and can't be directed per character; KittenTTS missed about a third of the words. Kokoro af_heart is the first fallback. |
 
 ## People and endorsements
 
