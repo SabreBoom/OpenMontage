@@ -108,7 +108,8 @@ class Shot:
 
         def q(hh):
             s = 1.0 / (p['zoom'] * (1.0 + p['push'] * (hh - p['focus'])))
-            return p['ax'] * (w - 1) + (xx - cx) * s + Dx * (hh - p['focus']), p['ay'] * (h - 1) + (yy - cy) * s + Dy * (hh - p['focus'])
+            return ((p['ax'] * (w - 1) + (xx - cx) * s + Dx * (hh - p['focus'])).astype(np.float32),
+                    (p['ay'] * (h - 1) + (yy - cy) * s + Dy * (hh - p['focus'])).astype(np.float32))
 
         for k in range(STEPS + 1):
             hh = 1.0 - k / STEPS
