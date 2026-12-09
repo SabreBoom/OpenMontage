@@ -1,0 +1,24 @@
+{
+  "name": "zorev-ad-studio-v3",
+  "version": "1.0.0",
+  "description": "ZOREV V3 original vertical ads (Remotion). Separate from V1/V2 projects.",
+  "private": true,
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "@remotion/google-fonts": "4.0.547",
+    "@remotion/media": "4.0.547",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.547",
+    "@remotion/fonts": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "lint": "tsc --noEmit"
+  }
+}
