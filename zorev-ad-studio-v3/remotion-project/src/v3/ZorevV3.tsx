@@ -247,7 +247,7 @@ const CaptionLayer: React.FC<{ caps: Caption[]; theme: Theme; t: number }> = ({ 
   const typing = shown < chars;
   const blink = Math.floor(t * 2.4) % 2 === 0;
   return (
-    <div style={{ position: "absolute", left: 120, right: 120, top: 1010, opacity: o }}>
+    <div style={{ position: "absolute", left: 120, right: 120, top: theme.capTop ?? 1040, opacity: o }}>
       <div
         style={{
           background: theme.panel,
@@ -357,12 +357,15 @@ export const HookView: React.FC<{ h: Hook; theme: Theme; t: number }> = ({ h, th
     position: "absolute",
     left: 120,
     right: 120,
-    top: 330,
+    top: h.y ?? 330,
     textAlign: "center",
     opacity: o,
     transform: `scale(${settle})`,
     transformOrigin: "50% 0%",
   };
+  const panel: React.CSSProperties = h.panel
+    ? { display: "inline-block", padding: "18px 30px 22px", borderRadius: 30, background: theme.panel, boxShadow: "0 10px 40px rgba(0,0,0,0.35)" }
+    : {};
   if (theme.key === "hearth")
     return (
       <div style={base}>
@@ -416,6 +419,7 @@ export const HookView: React.FC<{ h: Hook; theme: Theme; t: number }> = ({ h, th
       <div style={base}>
         <div
           style={{
+            ...panel,
             fontFamily: theme.display,
             fontWeight: 900,
             fontSize: 84,
@@ -455,12 +459,18 @@ export const HookView: React.FC<{ h: Hook; theme: Theme; t: number }> = ({ h, th
       {h.sub ? (
         <div
           style={{
-            marginTop: 18,
+            display: "inline-block",
+            marginTop: 20,
+            padding: "10px 22px",
+            borderRadius: 12,
+            background: "rgba(8,8,14,0.72)",
+            border: `1.5px solid ${theme.accent}88`,
             fontFamily: theme.mono,
-            fontSize: 32,
-            letterSpacing: "0.12em",
-            color: theme.accent2,
-            opacity: interpolate(t, [h.from + 0.5, h.from + 0.7], [0, 1], clamp),
+            fontWeight: 600,
+            fontSize: 34,
+            letterSpacing: "0.08em",
+            color: "#ffffff",
+            opacity: interpolate(t, [h.from + 0.45, h.from + 0.6], [0, 1], clamp),
           }}
         >
           {h.sub}
@@ -601,7 +611,7 @@ const EndCard: React.FC<{ e: End; theme: Theme; dur: number }> = ({ e, theme, du
             fontWeight: 800,
             fontSize: 56,
             lineHeight: 1.15,
-            color: theme.accent,
+            color: theme.price ?? theme.accent,
             opacity: Math.min(1, rise(10) * 1.3),
             transform: `translateY(${(1 - rise(10)) * 30}px)`,
             textShadow: "0 2px 20px rgba(0,0,0,0.5)",
@@ -629,7 +639,7 @@ const EndCard: React.FC<{ e: End; theme: Theme; dur: number }> = ({ e, theme, du
               display: "flex",
               alignItems: "center",
               background: theme.accent,
-              color: "#101014",
+              color: theme.ctaInk ?? "#101014",
               fontFamily: "'V3 Sora'",
               fontWeight: 700,
               fontSize: 34,

@@ -14,6 +14,9 @@ export type Theme = {
   grain: number; // 0..1 film grain opacity
   vignette: number; // 0..1
   scrim: string; // top/bottom legibility scrim colour (rgba)
+  price?: string; // end-card price colour (defaults to accent)
+  ctaInk?: string; // CTA label colour (defaults to near-black)
+  capTop?: number; // caption block top (px)
 };
 
 export type Layer = {
@@ -51,7 +54,7 @@ export type Shot = {
 };
 
 export type Caption = { from: number; to: number; text: string; who: "N" | "A" | "B"; hi?: string[] };
-export type Hook = { from: number; to: number; text: string; hi?: string[]; sub?: string };
+export type Hook = { from: number; to: number; text: string; hi?: string[]; sub?: string; y?: number; panel?: boolean };
 export type Chip = { from: number; to: number; text: string; y?: number };
 export type Flash = { at: number; color?: string; dur?: number; amt?: number };
 
