@@ -44,7 +44,7 @@ def shots(spec):
         for k in ('image', 'depth'):
             p[k] = os.path.join(CE, p[k])
         out = os.path.join(CE, 'build/shots', f"{spec['id']}_{s['id']}.mp4")
-        key = hashlib.md5(json.dumps(p, sort_keys=True).encode()).hexdigest()
+        key = hashlib.md5((json.dumps(p, sort_keys=True) + str([round(os.path.getmtime(p[k])) for k in ('image', 'depth')])).encode()).hexdigest()
         p['out'] = out
         if not (os.path.exists(out) and os.path.exists(out + '.key') and open(out + '.key').read() == key):
             t0 = time.time(); parallax.render(p); open(out + '.key', 'w').write(key)
