@@ -14,7 +14,6 @@ def analyze(f):
     sc = run(['ffmpeg', '-hide_banner', '-i', f, '-vf', "select='gt(scene,0.32)',showinfo", '-an', '-f', 'null', '-']).stderr
     cuts = [round(float(x), 2) for x in re.findall(r'pts_time:([0-9.]+)', sc)]
     # brightness per 0.5 s
-    raw = run(['ffmpeg', '-v', 'error', '-i', f, '-vf', 'fps=2,scale=64:-2,format=gray', '-f', 'rawvideo', '-']).stdout
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-vf', 'fps=2,scale=64:114,format=gray', '-f', 'rawvideo', '-'], capture_output=True).stdout
     fr = np.frombuffer(raw, np.uint8).reshape(-1, 114, 64).astype(np.float32) / 255
     luma = fr.mean((1, 2))
