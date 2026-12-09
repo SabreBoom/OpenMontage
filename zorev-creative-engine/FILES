@@ -5,6 +5,7 @@ blender/water_macro.py
 docs/AD-COPY.md
 docs/AI-DISCLOSURE.md
 docs/LICENSES.md
+docs/OLD-ADS.md
 edit/.gitignore
 edit/package-lock.json
 edit/package.json
