@@ -56,8 +56,8 @@ def mat_water():
     bs.inputs['Transmission Weight'].default_value = 1.0
     nt.links.new(bs.outputs['BSDF'], out.inputs['Surface'])
     vol = nt.nodes.new('ShaderNodeVolumeAbsorption')
-    vol.inputs['Color'].default_value = (0.75, 0.9, 1.0, 1) if PAL == 'cool' else (1.0, 0.85, 0.7, 1)
-    vol.inputs['Density'].default_value = 8.0
+    vol.inputs['Color'].default_value = (0.35, 0.6, 0.95, 1) if PAL == 'cool' else (0.95, 0.6, 0.3, 1)
+    vol.inputs['Density'].default_value = 30.0
     nt.links.new(vol.outputs['Volume'], out.inputs['Volume'])
     return m
 
@@ -73,7 +73,7 @@ def mat_emit_image(path, strength):
 def mat_dark():
     m = bpy.data.materials.new('basin'); m.use_nodes = True
     bs = m.node_tree.nodes['Principled BSDF']
-    bs.inputs['Base Color'].default_value = (0.012, 0.016, 0.024, 1) if PAL == 'cool' else (0.03, 0.02, 0.014, 1)
+    bs.inputs['Base Color'].default_value = (0.002, 0.003, 0.005, 1) if PAL == 'cool' else (0.006, 0.004, 0.003, 1)
     bs.inputs['Roughness'].default_value = 0.35
     return m
 
@@ -84,10 +84,10 @@ yy, xx = np.mgrid[0:TH, 0:TW].astype(np.float32)
 img = np.zeros((TH, TW, 3), np.float32)
 cols = [(0.25, 0.55, 1.0), (0.2, 0.9, 1.0), (0.55, 0.35, 1.0), (0.9, 0.95, 1.0)] if PAL == 'cool' else \
        [(1.0, 0.6, 0.25), (1.0, 0.8, 0.45), (0.9, 0.45, 0.2), (1.0, 0.95, 0.85)]
-for _ in range(26):
-    cx, cy, r = rng.uniform(0, TW), rng.uniform(TH * 0.15, TH * 0.85), rng.uniform(18, 60)
-    c = cols[rng.integers(len(cols))]; a = rng.uniform(0.25, 1.0)
-    disk = np.clip((r - np.sqrt((xx - cx) ** 2 + (yy - cy) ** 2)) / 3.0, 0, 1) * a
+for _ in range(18):
+    cx, cy, r = rng.uniform(0, TW), rng.uniform(TH * 0.25, TH * 0.75), rng.uniform(10, 34)
+    c = cols[rng.integers(len(cols))]; a = rng.uniform(0.35, 1.0)
+    disk = np.clip((r - np.sqrt((xx - cx) ** 2 + (yy - cy) ** 2)) / 2.0, 0, 1) * a
     img += disk[..., None] * np.array(c, np.float32)
 img = np.clip(img, 0, 1.4) / 1.4
 tex_path = os.path.join(OUT, '_bokeh.png')
@@ -109,22 +109,21 @@ base = base.reshape(-1, 3)
 bpy.ops.mesh.primitive_plane_add(size=S * 1.4, location=(0, 0, -0.012))
 basin = bpy.context.active_object; basin.data.materials.append(mat_dark())
 
-bpy.ops.mesh.primitive_plane_add(size=1.0, location=(0, 0.55, 0.12), rotation=(math.radians(90), 0, 0))
-back = bpy.context.active_object; back.scale = (1.6, 1.0, 1.0)
-back.data.materials.append(mat_emit_image(tex_path, 3.0))
+bpy.ops.mesh.primitive_plane_add(size=1.0, location=(0, 0.95, 0.16), rotation=(math.radians(90), 0, 0))
+back = bpy.context.active_object; back.scale = (1.5, 0.6, 1.0)
+back.data.materials.append(mat_emit_image(tex_path, 1.4))
 
 bpy.ops.object.light_add(type='AREA', location=(0.0, 0.25, 0.35))
-key = bpy.context.active_object; key.data.energy = 18; key.data.size = 0.25
-key.rotation_euler = (math.radians(-35), 0, 0)
+key = bpy.context.active_object; key.data.energy = 2.2; key.data.size = 0.12
+key.location = (0.0, 0.32, 0.16); key.rotation_euler = (math.radians(-70), 0, 0)
 key.data.color = (0.85, 0.93, 1.0) if PAL == 'cool' else (1.0, 0.85, 0.7)
-bpy.ops.object.light_add(type='AREA', location=(-0.2, -0.1, 0.25))
-fill = bpy.context.active_object; fill.data.energy = 3; fill.data.size = 0.4
 
 world = bpy.data.worlds.new('w'); sc.world = world; world.use_nodes = True
-world.node_tree.nodes['Background'].inputs['Color'].default_value = (0.004, 0.006, 0.01, 1)
+world.node_tree.nodes['Background'].inputs['Color'].default_value = (0.0, 0.0, 0.0, 1)
+sc.view_settings.exposure = -0.3
 
 # camera: macro, shallow depth of field
-bpy.ops.object.camera_add(location=(0.0, -0.105, 0.042))
+bpy.ops.object.camera_add(location=(0.0, -0.11, 0.026))
 cam = bpy.context.active_object; sc.camera = cam
 cam.data.lens = 100; cam.data.sensor_width = 36
 tgt = bpy.data.objects.new('tgt', None); sc.collection.objects.link(tgt); tgt.location = (0.0, 0.012, 0.0)

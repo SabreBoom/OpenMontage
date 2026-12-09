@@ -17,6 +17,7 @@ const ShotView: React.FC<{s: Shot}> = ({s}) => {
   const e = ease(s.kb?.ease)(Math.min(1, f / dur));
   const lerp = (v?: [number, number], d = 0) => (v ? v[0] + (v[1] - v[0]) * e : d);
   let sc = lerp(s.kb?.s, 1), tx = lerp(s.kb?.x), ty = lerp(s.kb?.y), blur = 0, bright = 1, op = 1;
+  const rot = lerp(s.kb?.r, 0);
   const inF = Math.max(1, fr(s.inDur ?? 0.22));
   const k = Math.min(1, f / inF);
   if (f < inF) {
@@ -35,7 +36,7 @@ const ShotView: React.FC<{s: Shot}> = ({s}) => {
   const style: React.CSSProperties = {width: '100%', height: '100%', objectFit: 'cover', objectPosition: s.objectPosition ?? '50% 50%'};
   const filt = `${s.grade ?? ''}${bright !== 1 ? ` brightness(${bright})` : ''}${blur > 0.5 ? ` blur(${blur.toFixed(1)}px)` : ''}`.trim();
   return (
-    <AbsoluteFill style={{opacity: op, transform: `translate(${tx}px, ${ty}px) scale(${sc})`, filter: filt || undefined}}>
+    <AbsoluteFill style={{opacity: op, transform: `translate(${tx}px, ${ty}px) scale(${s.mirror ? -sc : sc}, ${sc}) rotate(${rot}deg)`, filter: filt || undefined}}>
       {s.kind === 'video'
         ? <OffthreadVideo src={staticFile(s.src)} startFrom={fr(s.start ?? 0)} playbackRate={s.rate ?? 1} muted style={style} />
         : <Img src={staticFile(s.src)} style={style} />}

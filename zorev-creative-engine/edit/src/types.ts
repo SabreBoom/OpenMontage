@@ -1,8 +1,8 @@
 export type Fx = 'cut' | 'flash' | 'whip' | 'whipUp' | 'punch' | 'blowout' | 'fade' | 'dip';
 export type Shot = {
   id: string; src: string; kind: 'video' | 'image'; from: number; to: number; start?: number; rate?: number;
-  kb?: {s?: [number, number]; x?: [number, number]; y?: [number, number]; ease?: 'inout' | 'out' | 'in' | 'linear'};
-  inFx?: Fx; inDur?: number; shake?: number; grade?: string; objectPosition?: string;
+  kb?: {s?: [number, number]; x?: [number, number]; y?: [number, number]; r?: [number, number]; ease?: 'inout' | 'out' | 'in' | 'linear'};
+  inFx?: Fx; inDur?: number; shake?: number; grade?: string; objectPosition?: string; mirror?: boolean;
 };
 export type Caption = {from: number; to: number; text: string; who?: string; hi?: string[]; y?: number; size?: number};
 export type Chip = {from: number; to: number; text: string; y?: number};
