@@ -1,0 +1,70 @@
+{
+  "id": "nimbus",
+  "title": "WHY IS IT RAINING INSIDE?",
+  "theme": {"key": "nimbus", "ink": "#F3F8FF", "dim": "#CFE0F5", "accent": "#8EC5FF", "accent2": "#FFE2B8", "panel": "rgba(10,22,40,0.62)",
+            "display": "'V3 Nunito', 'V3 Emoji'", "body": "'V3 Nunito', 'V3 Emoji'", "grain": 0.045, "vignette": 0.42, "scrim": "rgba(4,12,26,0.62)"},
+  "speakers": {"N": "NARRATOR", "A": "HIM (off camera)", "B": "HER (off camera)"},
+  "lines": [
+    {"id": "b01", "wav": "b01.wav", "who": "N", "voice": "af_nicole:0.6,af_heart:0.4", "text": "Imagine hearing this at one in the morning.", "at": 2.4, "captext": "Imagine hearing this at 1 a.m.", "hi": ["1", "a.m."]},
+    {"id": "b02", "wav": "b02.wav", "who": "A", "voice": "am_eric:0.5,am_fenrir:0.5", "text": "Is something leaking?", "at": 5.25},
+    {"id": "b03", "wav": "b03.wav", "who": "B", "voice": "af_alloy:0.5,af_heart:0.5", "text": "No.", "after": "b02", "gap": 0.4},
+    {"id": "b04", "wav": "b04.wav", "who": "B", "voice": "af_alloy:0.5,af_heart:0.5", "text": "It's just my rain cloud.", "at": 7.95, "hi": ["rain", "cloud"]},
+    {"id": "b05", "wav": "b05.wav", "who": "A", "voice": "am_eric:0.5,am_fenrir:0.5", "text": "Okay... leave it on.", "at": 17.3, "captext": "Okay… leave it on."}
+  ],
+  "shots": [
+    {"id": "s01", "kind": "video", "src": "src/mixkit/video/110.mp4", "in": 7.4, "cropx": 0.5, "from": 0, "to": 1.2, "rate": 0.6, "zoom": [1.1, 1.16],
+     "grade": "sepia(0.35) hue-rotate(175deg) saturate(1.5) brightness(0.72) contrast(1.15)",
+     "class": "LICENSED_HUMAN_MOTION", "license": "Mixkit Stock Video Free License (videoFree) #110", "note": "generic macro water drops (not the product)"},
+    {"id": "s02", "kind": "image", "src": "src/store/zorev-nimbus-charcoal-studio.jpg", "to": 2.35, "zoom": [1.7, 1.58], "focus": [50, 60], "grade": "contrast(1.05)",
+     "class": "ANIMATED_STILL", "license": "Store product photo", "note": "real product close-up; push only"},
+    {"id": "s03", "kind": "video", "src": "src/mixkit/video/31413.mp4", "in": 2.0, "cropx": 0.42, "to": 5.05, "zoom": [1.06, 1.12],
+     "grade": "brightness(0.82) saturate(0.8) contrast(1.05)",
+     "class": "LICENSED_HUMAN_MOTION", "license": "Mixkit Stock Video Free License (videoFree) #31413", "note": "ambient actor; narrator speaks over him, he has no lines on camera"},
+    {"id": "s04", "kind": "image", "src": "src/canva/B1_night_bedroom.png", "to": 7.75, "zoom": [1.0, 1.12], "origin": [395, 880], "grade": "brightness(0.9)",
+     "class": "GENERATED_STILL", "license": "Canva AI image (commercial use allowed)", "note": "empty nightstand before the reveal"},
+    {"id": "s05", "kind": "layers", "to": 10.0, "inFx": "fade", "inDur": 0.35,
+     "layers": [{"src": "build/comp/nimbus_c1_bedroom_bg.jpg", "z": [1.12, 1.24], "origin": [395, 880]}, {"src": "build/comp/nimbus_c1_bedroom_fg.png", "z": [1.12, 1.27], "origin": [395, 880]}],
+     "class": "COMPOSITED_STILL", "license": "Store product photo + Canva AI scene", "note": "real Nimbus cutout on the same nightstand"},
+    {"id": "s06", "kind": "image", "src": "src/store/zorev-nimbus-charcoal-studio.jpg", "to": 12.9, "zoom": [1.22, 1.38], "focus": [50, 56], "grade": "contrast(1.05) brightness(0.96)", "inFx": "fade", "inDur": 0.4,
+     "class": "ANIMATED_STILL", "license": "Store product photo", "note": "ASMR segment: slow push on the real product photo; no water motion added"},
+    {"id": "s07", "kind": "video", "src": "src/mixkit/video/106.mp4", "in": 4.6, "cropx": 0.5, "to": 14.7, "rate": 0.5, "zoom": [1.12, 1.18], "inFx": "fade", "inDur": 0.4,
+     "grade": "sepia(0.35) hue-rotate(175deg) saturate(1.4) brightness(0.7) contrast(1.15)",
+     "class": "LICENSED_HUMAN_MOTION", "license": "Mixkit Stock Video Free License (videoFree) #106", "note": "generic macro water (not the product)"},
+    {"id": "s08", "kind": "layers", "to": 17.1, "inFx": "fade", "inDur": 0.4,
+     "layers": [{"src": "build/comp/nimbus_c3_hero_bg.jpg", "z": [1.0, 1.07], "origin": [540, 1400]}, {"src": "build/comp/nimbus_c3_hero_fg.png", "z": [1.0, 1.09], "origin": [540, 1400]}],
+     "class": "COMPOSITED_STILL", "license": "Store product photo + code-made backdrop (GRAPHIC_ASSET)"},
+    {"id": "s09", "kind": "layers", "to": 19.3,
+     "layers": [{"src": "build/comp/nimbus_c1_bedroom_bg.jpg", "z": [1.0, 1.06], "origin": [395, 880]}, {"src": "build/comp/nimbus_c1_bedroom_fg.png", "z": [1.0, 1.07], "origin": [395, 880]}],
+     "class": "COMPOSITED_STILL", "license": "Store product photo + Canva AI scene"},
+    {"id": "s10", "kind": "layers", "to": "end.from",
+     "layers": [{"src": "build/comp/nimbus_c2_cloud_bg.jpg", "z": [1.06, 1.0], "origin": [540, 1400]}, {"src": "build/comp/nimbus_c2_cloud_fg.png", "z": [1.05, 1.0], "origin": [540, 1400]}],
+     "class": "COMPOSITED_STILL", "license": "Store product photo + code-made backdrop (GRAPHIC_ASSET)"}
+  ],
+  "hooks": [{"from": 0, "to": 2.3, "text": "WHY IS IT RAINING INSIDE? 🌧️"}],
+  "chips": [
+    {"from": 8.2, "to": 9.95, "text": "Rain cloud diffuser · humidifier + aroma"},
+    {"from": 19.5, "to": 22.1, "text": "7-color LED · USB powered"}
+  ],
+  "flashes": [],
+  "tag": {"from": 2.35, "to": 19.3, "text": "DRAMATIZATION"},
+  "ambience": [
+    {"src": "src/mixkit/sfx/3199.wav", "from": 2.3, "to": 10.0, "gain_db": -32, "fade": 0.4},
+    {"src": "src/mixkit/sfx/2393.wav", "from": 7.75, "to": 10.4, "gain_db": -24, "fade": 0.6, "fade_out": 0.4, "product": true},
+    {"src": "src/mixkit/sfx/2393.wav", "in": 3.0, "from": 10.0, "to": 17.3, "gain_db": -14, "fade": 0.5, "fade_out": 0.6, "product": true},
+    {"src": "src/mixkit/sfx/2393.wav", "in": 11.0, "from": 16.9, "to": 22.4, "gain_db": -23, "fade": 0.5, "fade_out": 0.8, "product": true}
+  ],
+  "sfx": [
+    {"src": "src/mixkit/sfx/3179.wav", "at": 0.12, "gain_db": -12, "dur": 1.6},
+    {"src": "src/mixkit/sfx/1879.wav", "at": 0.9, "gain_db": -14, "dur": 1.4},
+    {"src": "src/mixkit/sfx/1879.wav", "at": 5.05, "gain_db": -15, "dur": 1.3},
+    {"src": "src/mixkit/sfx/1317.wav", "at": 10.6, "gain_db": -22, "dur": 1.2},
+    {"src": "src/mixkit/sfx/1317.wav", "at": 13.0, "gain_db": -23, "dur": 1.2},
+    {"src": "src/mixkit/sfx/1317.wav", "at": 15.3, "gain_db": -23, "dur": 1.2}
+  ],
+  "music": {"src": "src/mixkit/music/122.mp3", "at": 2.3, "offset": 0, "gain_db": -19, "fade_in": 0.8, "duck_db": -8, "fade_out": 1.8,
+            "levels": [[10.0, 17.0, -6, 0.6], ["end.from", 27.0, 4, 0.5]]},
+  "end": {"from": 22.2, "bg": "build/comp/nimbus_end_bg.jpg", "product": "build/comp/nimbus_end_fg.png", "productW": 1080, "full": true, "anchorY": 860,
+          "name": "NIMBUS", "sub": "Rain Cloud Diffuser", "price": "$54.99", "cta": "Shop ZOREV.org",
+          "disclosure": "Dramatization · stock actors · AI-generated voices · sound effects added in edit"},
+  "duration": 27.0
+}

@@ -61,6 +61,8 @@ export type End = {
   product: string;
   productW: number;
   productBottom?: number;
+  full?: boolean; // product is a full-canvas layer (shadow already in bg); scale around anchorY
+  anchorY?: number;
   name: string;
   sub: string;
   price: string;

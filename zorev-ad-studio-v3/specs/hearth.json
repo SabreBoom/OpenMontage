@@ -1,0 +1,69 @@
+{
+  "id": "hearth",
+  "title": "MY ROOM HAD NO PERSONALITY",
+  "theme": {"key": "hearth", "ink": "#FFF4E6", "dim": "#EBD9C3", "accent": "#FFB067", "accent2": "#FF7A3D", "panel": "rgba(26,15,9,0.66)",
+            "display": "'V3 Fraunces', 'V3 Emoji'", "body": "'V3 Fraunces', 'V3 Emoji'", "grain": 0.06, "vignette": 0.4, "scrim": "rgba(16,9,5,0.62)"},
+  "speakers": {"N": "NARRATOR"},
+  "lines": [
+    {"id": "h01", "wav": "h01.wav", "who": "N", "voice": "af_kore:0.65,af_heart:0.35", "text": "Something was seriously missing.", "at": 0.45, "hi": ["missing"]},
+    {"id": "h02", "wav": "h02.wav", "who": "N", "voice": "af_kore:0.65,af_heart:0.35", "text": "Nice furniture.", "after": "h01", "gap": 0.5},
+    {"id": "h03", "wav": "h03.wav", "who": "N", "voice": "af_kore:0.65,af_heart:0.35", "text": "Nice room.", "after": "h02", "gap": 0.28},
+    {"id": "h04", "wav": "h04.wav", "who": "N", "voice": "af_kore:0.65,af_heart:0.35", "text": "Absolutely zero atmosphere.", "after": "h03", "gap": 0.3, "hi": ["zero"]},
+    {"id": "h05", "wav": "h05.wav", "who": "N", "voice": "af_kore:0.65,af_heart:0.35", "text": "Then I found this little thing.", "at": 6.55, "hi": ["little", "thing"]},
+    {"id": "h06", "wav": "h06.wav", "who": "N", "voice": "af_kore:0.65,af_heart:0.35", "text": "Fireplace vibes.", "at": 10.45, "hi": ["fireplace"]},
+    {"id": "h07", "wav": "h07.wav", "who": "N", "voice": "af_kore:0.65,af_heart:0.35", "text": "Except it's literally mist.", "after": "h06", "gap": 0.35, "hi": ["mist"]},
+    {"id": "h08", "wav": "h08.wav", "who": "N", "voice": "af_kore:0.65,af_heart:0.35", "text": "Okay.", "at": 16.35},
+    {"id": "h09", "wav": "h09.wav", "who": "N", "voice": "af_kore:0.65,af_heart:0.35", "text": "Way less dentist office.", "after": "h08", "gap": 0.28, "hi": ["dentist"]}
+  ],
+  "shots": [
+    {"id": "s01", "kind": "image", "src": "src/store/zorev-hearth-charcoal-studio.jpg", "from": 0, "to": 0.95, "zoom": [1.42, 1.3], "focus": [50, 40], "grade": "saturate(1.08) contrast(1.06)",
+     "class": "ANIMATED_STILL", "license": "Store product photo (Shopify, read-only)", "note": "real lit cool-mist flame effect; push-in only"},
+    {"id": "s02", "kind": "video", "src": "src/mixkit/video/4548.mp4", "in": 3.0, "cropx": 0.62, "to": 2.35, "zoom": [1.06, 1.12],
+     "grade": "saturate(0.55) contrast(0.93) brightness(1.04) hue-rotate(-8deg)", "class": "LICENSED_HUMAN_MOTION", "license": "Mixkit Stock Video Free License (videoFree) #4548", "note": "ambient actor, no lines on camera"},
+    {"id": "s03", "kind": "image", "src": "src/canva/H1_plain_apartment.png", "to": 3.55, "zoom": [1.32, 1.24], "focus": [28, 52],
+     "grade": "saturate(0.6) brightness(1.03) contrast(0.94)", "class": "GENERATED_STILL", "license": "Canva AI image (commercial use allowed)"},
+    {"id": "s04", "kind": "image", "src": "src/canva/H1_plain_apartment.png", "to": 4.55, "zoom": [1.0, 1.05], "focus": [50, 50],
+     "grade": "saturate(0.6) brightness(1.03) contrast(0.94)", "class": "GENERATED_STILL", "license": "Canva AI image (commercial use allowed)"},
+    {"id": "s05", "kind": "video", "src": "src/mixkit/video/4517.mp4", "in": 1.0, "cropx": 0.46, "to": 6.3, "zoom": [1.08, 1.14],
+     "grade": "saturate(0.55) contrast(0.93) brightness(1.03) hue-rotate(-8deg)", "class": "LICENSED_HUMAN_MOTION", "license": "Mixkit Stock Video Free License (videoFree) #4517", "note": "same actor as s02; no lines on camera"},
+    {"id": "s06", "kind": "layers", "to": 8.55, "inFx": "zoom", "inDur": 0.45, "grade": "saturate(1.06) contrast(1.04)",
+     "layers": [{"src": "build/comp/hearth_c1_wood_bg.jpg", "z": [1.03, 1.08], "origin": [540, 1360]}, {"src": "build/comp/hearth_c1_wood_fg.png", "z": [1.0, 1.11], "origin": [540, 1360]}],
+     "class": "COMPOSITED_STILL", "license": "Store product photo + Canva AI scene", "note": "real product cutout on generated wood tabletop; parallax push"},
+    {"id": "s07", "kind": "image", "src": "src/store/zorev-hearth-charcoal-studio.jpg", "to": 10.35, "zoom": [1.05, 1.16], "focus": [50, 42], "grade": "saturate(1.1) contrast(1.06)",
+     "class": "ANIMATED_STILL", "license": "Store product photo", "note": "real cool-mist flame effect photo; push-in only"},
+    {"id": "s08", "kind": "layers", "to": 12.35, "inFx": "fade", "inDur": 0.2,
+     "layers": [{"src": "build/comp/hearth_c2_room_bg.jpg", "z": [1.0, 1.07], "origin": [590, 1214]}, {"src": "build/comp/hearth_c2_room_fg.png", "z": [1.0, 1.1], "origin": [590, 1214]}],
+     "class": "COMPOSITED_STILL", "license": "Store product photo + Canva AI scene"},
+    {"id": "s09", "kind": "image", "src": "src/store/hearth-flame-diffuser-living-room.jpg", "to": 14.35, "zoom": [1.2, 1.08], "focus": [52, 50], "grade": "saturate(1.05)",
+     "class": "ANIMATED_STILL", "license": "Store product photo", "note": "real product photo in a living room; pull-back only"},
+    {"id": "s10", "kind": "layers", "to": 16.25,
+     "layers": [{"src": "build/comp/hearth_c3_hero_bg.jpg", "z": [1.06, 1.0], "origin": [540, 1400]}, {"src": "build/comp/hearth_c3_hero_fg.png", "z": [1.04, 1.0], "origin": [540, 1400]}],
+     "class": "COMPOSITED_STILL", "license": "Store product photo + Canva AI backdrop"},
+    {"id": "s11", "kind": "video", "src": "src/mixkit/video/4950.mp4", "in": 2.2, "to": 17.45, "zoom": [1.04, 1.1],
+     "grade": "sepia(0.22) saturate(1.15) brightness(0.9) contrast(1.05)", "class": "LICENSED_HUMAN_MOTION", "license": "Mixkit Stock Video Free License (videoFree) #4950", "note": "hands only; no face"},
+    {"id": "s12", "kind": "layers", "to": "end.from",
+     "layers": [{"src": "build/comp/hearth_c2_room_bg.jpg", "z": [1.12, 1.22], "origin": [590, 1214]}, {"src": "build/comp/hearth_c2_room_fg.png", "z": [1.13, 1.27], "origin": [590, 1214]}],
+     "class": "COMPOSITED_STILL", "license": "Store product photo + Canva AI scene"}
+  ],
+  "hooks": [{"from": 0, "to": 2.3, "text": "MY ROOM LOOKED LIKE A WAITING ROOM 💀", "hi": ["waiting", "room"]}],
+  "chips": [
+    {"from": 8.8, "to": 10.3, "text": "Cool-mist flame effect · no real fire"},
+    {"from": 14.5, "to": 16.2, "text": "Timer · remote · auto shut-off"}
+  ],
+  "flashes": [{"at": 6.3, "color": "#ffb067", "amt": 0.35, "dur": 0.4}],
+  "tag": {"from": 0.95, "to": "end.from", "text": "DRAMATIZATION"},
+  "ambience": [
+    {"src": "src/mixkit/sfx/3199.wav", "from": 0, "to": 6.4, "gain_db": -31, "fade": 0.2},
+    {"src": "src/mixkit/sfx/1060.wav", "from": 0.15, "to": 6.3, "gain_db": -20, "fade": 0.05, "fade_out": 0.25}
+  ],
+  "sfx": [
+    {"src": "src/mixkit/sfx/1489.wav", "at": 6.05, "gain_db": -15, "dur": 1.0},
+    {"src": "src/mixkit/sfx/2585.wav", "at": 6.32, "gain_db": -17, "dur": 0.6}
+  ],
+  "music": {"src": "src/mixkit/music/234.mp3", "at": 6.25, "sync": [10.0, 6.3], "gain_db": -15, "fade_in": 0.35, "duck_db": -9, "fade_out": 1.6,
+            "levels": [["end.from", 24.0, 3, 0.4]]},
+  "end": {"from": 19.6, "bg": "build/comp/hearth_end_bg.jpg", "product": "build/comp/hearth_end_fg.png", "productW": 1080, "full": true, "anchorY": 860,
+          "name": "HEARTH", "sub": "Flame Mist Diffuser", "price": "$59.99", "cta": "Shop ZOREV.org",
+          "disclosure": "Dramatization · stock actors · AI-generated voices"},
+  "duration": 24.0
+}

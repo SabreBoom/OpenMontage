@@ -1,0 +1,61 @@
+{
+  "id": "medusa",
+  "title": "I GOT A DESK PET",
+  "theme": {"key": "medusa", "ink": "#F2F0FF", "dim": "#BDB6DA", "accent": "#5DE2E7", "accent2": "#9B7BFF", "panel": "rgba(12,11,20,0.74)",
+            "display": "'V3 Sora', 'V3 Emoji'", "body": "'V3 Sora', 'V3 Emoji'", "mono": "'V3 JetBrains'", "grain": 0.04, "vignette": 0.36, "scrim": "rgba(6,6,12,0.62)"},
+  "speakers": {"A": "ME (off camera)", "B": "FRIEND (off camera)", "N": "NARRATOR"},
+  "lines": [
+    {"id": "d01", "wav": "d01.wav", "who": "A", "voice": "bf_emma", "text": "Meet Medusa.", "at": 0.4},
+    {"id": "d02", "wav": "d02.wav", "who": "B", "voice": "bm_fable", "text": "Wait. You named your lamp?", "captext": "Wait… you named your lamp?", "at": 2.25},
+    {"id": "d03", "wav": "d03.wav", "who": "A", "voice": "bf_emma", "text": "Obviously.", "after": "d02", "gap": 0.38},
+    {"id": "d04", "wav": "d04.wav", "who": "B", "voice": "bm_fable", "text": "Okay, that's weirdly satisfying.", "at": 6.95},
+    {"id": "d05", "wav": "d05.wav", "who": "N", "voice": "bm_george", "text": "A little personality for your setup.", "at": 12.45}
+  ],
+  "shots": [
+    {"id": "s01", "kind": "image", "src": "src/store/medusa-jellyfish-lamp-tentacles.jpg", "from": 0, "to": 1.8, "zoom": [1.28, 1.12], "focus": [58, 55], "grade": "contrast(1.05)",
+     "class": "ANIMATED_STILL", "license": "Store product image", "note": "tentacle close-up; camera move only, no tentacle motion added"},
+    {"id": "s02", "kind": "video", "src": "src/mixkit/video/51620.mp4", "in": 6.0, "cropx": 0.56, "to": 4.05, "zoom": [1.05, 1.1],
+     "grade": "saturate(0.78) contrast(1.06) hue-rotate(12deg)",
+     "class": "LICENSED_HUMAN_MOTION", "license": "Mixkit Stock Video Free License (videoFree) #51620", "note": "ambient actor; the off-camera friend speaks, she has no lines on camera"},
+    {"id": "s03", "kind": "video", "src": "src/mixkit/video/51609.mp4", "in": 3.0, "cropx": 0.55, "to": 5.45, "zoom": [1.04, 1.1],
+     "grade": "saturate(0.85) contrast(1.08)",
+     "class": "LICENSED_HUMAN_MOTION", "license": "Mixkit Stock Video Free License (videoFree) #51609", "note": "hands on keyboard only"},
+    {"id": "s04", "kind": "layers", "to": 6.95, "inFx": "rise", "inDur": 0.35,
+     "layers": [{"src": "build/comp/medusa_c2_setup_bg.jpg", "z": [1.0, 1.1], "origin": [560, 1330]}, {"src": "build/comp/medusa_c2_setup_fg.png", "z": [1.0, 1.14], "origin": [560, 1330]}],
+     "class": "COMPOSITED_STILL", "license": "Store product photo + code-made backdrop (GRAPHIC_ASSET)"},
+    {"id": "s05", "kind": "image", "src": "src/store/medusa-jellyfish-lamp-desk.jpg", "to": 9.25, "zoom": [1.1, 1.22], "focus": [50, 42],
+     "class": "ANIMATED_STILL", "license": "Store product photo", "note": "real lamp photo (cyan setting)"},
+    {"id": "s06", "kind": "image", "src": "src/store/medusa-jellyfish-lamp-colors.jpg", "to": 10.95, "zoom": [1.0, 1.0], "focus": [8, 50, 92, 50],
+     "class": "ANIMATED_STILL", "license": "Store product photo", "note": "real colour options; pan only"},
+    {"id": "s07", "kind": "video", "src": "src/mixkit/video/51619.mp4", "in": 1.8, "cropx": 0.55, "to": 12.35, "zoom": [1.04, 1.08],
+     "grade": "saturate(0.78) contrast(1.06) hue-rotate(12deg)",
+     "class": "LICENSED_HUMAN_MOTION", "license": "Mixkit Stock Video Free License (videoFree) #51619", "note": "same ambient actor; no lines"},
+    {"id": "s08", "kind": "layers", "to": 15.25,
+     "layers": [{"src": "build/comp/medusa_c1_desk_bg.jpg", "z": [1.0, 1.08], "origin": [540, 1380]}, {"src": "build/comp/medusa_c1_desk_fg.png", "z": [1.0, 1.11], "origin": [540, 1380]}],
+     "class": "COMPOSITED_STILL", "license": "Store product photo + code-made backdrop (GRAPHIC_ASSET)"},
+    {"id": "s09", "kind": "layers", "to": "end.from",
+     "layers": [{"src": "build/comp/medusa_c3_hero_bg.jpg", "z": [1.07, 1.0], "origin": [540, 1440]}, {"src": "build/comp/medusa_c3_hero_fg.png", "z": [1.05, 1.0], "origin": [540, 1440]}],
+     "class": "COMPOSITED_STILL", "license": "Store product photo + code-made backdrop (GRAPHIC_ASSET)"}
+  ],
+  "hooks": [{"from": 0, "to": 1.95, "text": "I GOT A DESK PET 🪼", "hi": ["desk", "pet"], "sub": "(it's a lamp)"}],
+  "chips": [
+    {"from": 9.4, "to": 10.85, "text": "color-shifting light"},
+    {"from": 12.6, "to": 15.15, "text": "rotating tentacles · touch + sound modes"},
+    {"from": 15.45, "to": 18.2, "text": "rechargeable · acrylic stand"}
+  ],
+  "flashes": [{"at": 5.45, "color": "#5de2e7", "amt": 0.25, "dur": 0.3}],
+  "tag": {"from": 1.8, "to": 12.35, "text": "DRAMATIZATION"},
+  "ambience": [{"src": "src/mixkit/sfx/3199.wav", "from": 0, "to": 12.5, "gain_db": -32, "fade": 0.3}],
+  "sfx": [
+    {"src": "src/mixkit/sfx/2568.wav", "at": 0.18, "gain_db": -17, "dur": 0.8},
+    {"src": "src/mixkit/sfx/2531.wav", "at": 4.05, "gain_db": -22, "dur": 1.35, "fade": 0.2},
+    {"src": "src/mixkit/sfx/3005.wav", "at": 5.3, "gain_db": -17, "dur": 1.0},
+    {"src": "src/mixkit/sfx/2364.wav", "at": 9.25, "gain_db": -20, "dur": 0.5}
+  ],
+  "music": {"src": "src/mixkit/music/159.mp3", "at": 0, "sync": [17.0, 6.95], "gain_db": -17, "fade_in": 0.2, "duck_db": -9, "fade_out": 1.6,
+            "levels": [["end.from", 23.3, 3, 0.4]]},
+  "end": {"from": 18.3, "bg": "build/comp/medusa_end_bg.jpg", "product": "build/comp/medusa_end_fg.png", "productW": 1080, "full": true, "anchorY": 860,
+          "name": "MEDUSA", "sub": "Jellyfish Mood Lamp", "price": "$34.99", "cta": "Shop ZOREV.org",
+          "disclosure": "Dramatization · stock actors · AI-generated voices"},
+  "duration": 23.3
+}

@@ -534,22 +534,38 @@ const EndCard: React.FC<{ e: End; theme: Theme; dur: number }> = ({ e, theme, du
         >
           ZOREV
         </div>
-        <Img
-          src={staticFile(e.product)}
-          style={{
-            position: "absolute",
-            left: 540 - e.productW / 2,
-            width: e.productW,
-            bottom: 1920 - bottom,
-            transformOrigin: "50% 100%",
-            transform: `translateY(${(1 - pk) * 60}px) scale(${0.92 + 0.08 * pk})`,
-            opacity: Math.min(1, pk * 1.4),
-          }}
-        />
+        {e.full ? (
+          <Img
+            src={staticFile(e.product)}
+            style={{
+              position: "absolute",
+              left: 0,
+              top: 0,
+              width: 1080,
+              height: 1920,
+              transformOrigin: `540px ${e.anchorY ?? bottom}px`,
+              transform: `scale(${0.94 + 0.06 * pk})`,
+              opacity: Math.min(1, pk * 1.4),
+            }}
+          />
+        ) : (
+          <Img
+            src={staticFile(e.product)}
+            style={{
+              position: "absolute",
+              left: 540 - e.productW / 2,
+              width: e.productW,
+              bottom: 1920 - bottom,
+              transformOrigin: "50% 100%",
+              transform: `translateY(${(1 - pk) * 60}px) scale(${0.92 + 0.08 * pk})`,
+              opacity: Math.min(1, pk * 1.4),
+            }}
+          />
+        )}
         <div
           style={{
             position: "absolute",
-            top: 880,
+            top: 872,
             left: 120,
             right: 120,
             textAlign: "center",
@@ -561,7 +577,7 @@ const EndCard: React.FC<{ e: End; theme: Theme; dur: number }> = ({ e, theme, du
             style={{
               fontFamily: theme.display,
               fontWeight: theme.key === "nimbus" ? 900 : 800,
-              fontSize: 116,
+              fontSize: 104,
               lineHeight: 1,
               letterSpacing: theme.key === "hearth" ? "0.02em" : "0.06em",
               color: theme.ink,
@@ -570,18 +586,21 @@ const EndCard: React.FC<{ e: End; theme: Theme; dur: number }> = ({ e, theme, du
           >
             {e.name}
           </div>
-          <div style={{ marginTop: 14, fontFamily: theme.body, fontWeight: 600, fontSize: 42, color: theme.dim }}>{e.sub}</div>
+          <div style={{ marginTop: 10, fontFamily: theme.body, fontWeight: 600, fontSize: 40, lineHeight: 1.2, color: theme.dim }}>
+            {e.sub}
+          </div>
         </div>
         <div
           style={{
             position: "absolute",
-            top: 1058,
+            top: 1046,
             left: 120,
             right: 120,
             textAlign: "center",
             fontFamily: theme.display,
             fontWeight: 800,
-            fontSize: 62,
+            fontSize: 56,
+            lineHeight: 1.15,
             color: theme.accent,
             opacity: Math.min(1, rise(10) * 1.3),
             transform: `translateY(${(1 - rise(10)) * 30}px)`,
@@ -593,7 +612,7 @@ const EndCard: React.FC<{ e: End; theme: Theme; dur: number }> = ({ e, theme, du
         <div
           style={{
             position: "absolute",
-            top: 1142,
+            top: 1124,
             left: 0,
             right: 0,
             display: "flex",
@@ -604,16 +623,16 @@ const EndCard: React.FC<{ e: End; theme: Theme; dur: number }> = ({ e, theme, du
         >
           <div
             style={{
-              height: 74,
-              padding: "0 46px",
-              borderRadius: 37,
+              height: 68,
+              padding: "0 44px",
+              borderRadius: 34,
               display: "flex",
               alignItems: "center",
               background: theme.accent,
               color: "#101014",
               fontFamily: "'V3 Sora'",
               fontWeight: 700,
-              fontSize: 36,
+              fontSize: 34,
               letterSpacing: "0.01em",
               boxShadow: `0 12px 40px ${theme.accent}66`,
             }}
@@ -625,13 +644,14 @@ const EndCard: React.FC<{ e: End; theme: Theme; dur: number }> = ({ e, theme, du
           <div
             style={{
               position: "absolute",
-              top: 1228,
+              top: 1206,
               left: 120,
               right: 120,
               textAlign: "center",
               fontFamily: "'V3 DMSans'",
               fontWeight: 500,
-              fontSize: 23,
+              fontSize: 22,
+              lineHeight: 1.2,
               color: theme.ink,
               opacity: 0.78 * interpolate(f, [12, 20], [0, 1], clamp),
             }}
