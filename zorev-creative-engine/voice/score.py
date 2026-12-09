@@ -8,6 +8,7 @@ lines.json: {"<file stem>": "<intended text>", ...}
 """
 import json, os, re, sys, glob
 import numpy as np, librosa, torch
+torch.set_num_threads(int(os.environ.get('SCORE_THREADS', '2')))
 from faster_whisper import WhisperModel
 
 d, lines, outp = sys.argv[1], json.load(open(sys.argv[2])), sys.argv[3]
@@ -22,7 +23,7 @@ for f in sorted(glob.glob(os.path.join(d, '*.wav'))):
     stem = os.path.basename(f)[:-4]
     text = lines.get(stem) or lines.get(stem.split('__')[-1]) or ''
     y, sr = librosa.load(f, sr=16000)
-    segs, _ = asr.transcribe(f, language='en', beam_size=5)
+    segs, _ = asr.transcribe(y.astype(np.float32), language='en', beam_size=5)   # array input: avoids PyAV version issues
     heard = ' '.join(s.text.strip() for s in segs)
     want = norm(re.sub(r'\[[a-z ]+\]', ' ', text)); got = norm(heard)
     recall = sum(1 for w in want if w in got) / max(1, len(want))

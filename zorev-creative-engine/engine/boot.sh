@@ -13,7 +13,7 @@ for want in "$@"; do case $want in
     python3 -m pip download -q -d $WH/vq torch torchaudio --index-url $CPU
     python3 -m pip download -q -d $WH/vq qwen-tts soundfile --extra-index-url $CPU
     python3 -m pip download -q -d $WH/vk torch torchaudio --index-url $CPU
-    python3 -m pip download -q -d $WH/vk kokoro soundfile faster-whisper librosa onnxruntime opencv-contrib-python-headless --extra-index-url $CPU
+    python3 -m pip download -q -d $WH/vk kokoro soundfile faster-whisper librosa onnxruntime opencv-contrib-python-headless pillow --extra-index-url $CPU
     echo prep-done ;;
   blender)
     [ -x /tmp/blender/blender ] || { mkdir -p /tmp/blender && tar -xJf $C/$BL -C /tmp/blender --strip-components=1; } ;;
@@ -27,9 +27,9 @@ for want in "$@"; do case $want in
     mkdir -p /tmp/edit/public && for d in $CE/edit/public/*; do ln -sfn $d /tmp/edit/public/$(basename $d); done ;;
   vq|vk)
     [ -x /tmp/$want/bin/python ] || { python3 -m venv /tmp/$want && /tmp/$want/bin/pip install -q --no-index --find-links $WH/$want \
-      $( [ $want = vq ] && echo "torch torchaudio qwen-tts soundfile" || echo "torch torchaudio kokoro soundfile faster-whisper librosa onnxruntime opencv-contrib-python-headless" ) \
+      $( [ $want = vq ] && echo "torch torchaudio qwen-tts soundfile" || echo "torch torchaudio kokoro soundfile faster-whisper librosa onnxruntime opencv-contrib-python-headless pillow" ) \
       || /tmp/$want/bin/pip install -q --find-links $WH/$want --extra-index-url $CPU \
-      $( [ $want = vq ] && echo "torch torchaudio qwen-tts soundfile" || echo "torch torchaudio kokoro soundfile faster-whisper librosa onnxruntime opencv-contrib-python-headless" ); } ;;
+      $( [ $want = vq ] && echo "torch torchaudio qwen-tts soundfile" || echo "torch torchaudio kokoro soundfile faster-whisper librosa onnxruntime opencv-contrib-python-headless pillow" ); } ;;
   vc)
     [ -x /tmp/vc/bin/python ] || bash $CE/voice/setup_voice.sh vc ;;
 esac; done
