@@ -21,6 +21,13 @@ if eng == 'kokoro':
                 audio = np.concatenate([np.asarray(a, np.float32) for _, _, a in pipe(text, voice=voice, speed=speed)])
                 sf.write(path, audio, 24000); print(os.path.basename(path), round(len(audio) / 24000, 2), flush=True)
 elif eng == 'kitten':
+    try:   # KittenTTS phonemizes with espeak-ng; use the library bundled by espeakng-loader (no system install needed)
+        import espeakng_loader
+        from phonemizer.backend.espeak.wrapper import EspeakWrapper
+        EspeakWrapper.set_library(espeakng_loader.get_library_path())
+        os.environ['ESPEAK_DATA_PATH'] = espeakng_loader.get_data_path()
+    except Exception as e:
+        print('espeak-ng loader not available:', e)
     from kittentts import KittenTTS
     m = KittenTTS(os.environ.get('KITTEN_MODEL', 'KittenML/kitten-tts-nano-0.2'))
     for voice in ['expr-voice-2-f', 'expr-voice-3-m', 'expr-voice-4-f', 'expr-voice-5-m']:
