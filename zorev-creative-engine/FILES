@@ -49,5 +49,7 @@ voice/pick.py
 voice/run_qwen.sh
 voice/score.py
 voice/setup_voice.sh
+voice/stitch.py
 voice/tts_chatterbox.py
+voice/tts_light.py
 voice/tts_qwen.py

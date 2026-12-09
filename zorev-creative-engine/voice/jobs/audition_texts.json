@@ -44,5 +44,8 @@
  "cb__kai__natural__a1": "Wait... that's actually a lamp?",
  "cb__kai__amused__a1": "Wait... [chuckle] that's actually a lamp?",
  "cb__kai__natural__a2": "Okay, that's pretty cool.",
- "cb__kai__amused__a2": "[laugh] Okay, that's pretty cool."
+ "cb__kai__amused__a2": "[laugh] Okay, that's pretty cool.",
+ "a1": "Wait... that's actually a lamp?",
+ "a2": "Okay, that's pretty cool.",
+ "a3": "Yeah."
 }
