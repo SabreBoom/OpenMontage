@@ -120,12 +120,16 @@ def relight(img, depth, mode):
     h, w = depth.shape
     yy = np.linspace(0, 1, h)[:, None]
     lum = img.mean(-1, keepdims=True)
-    if mode == 'harsh':      # flat cold overhead fluorescent: lifted, desaturated, top-weighted, blue-white
-        top = (1.25 - 0.55 * yy) ** 1.2
-        out = img * 1.45 * top[..., None]
-        g = out.mean(-1, keepdims=True); out = g + (out - g) * 0.55
-        out = out * np.array([0.93, 0.98, 1.10], np.float32)
-        out = 0.12 + out * 0.9
+    if mode == 'harsh':      # flat cold overhead "big light": lifted, washed out, top-weighted, blue-white, flattened shadows
+        top = (1.35 - 0.6 * yy) ** 1.3
+        lum = img.mean(-1, keepdims=True)
+        flat = img / np.maximum(lum, 0.05) * (0.35 + 0.65 * np.sqrt(np.clip(lum, 0, 1)))   # fill the shadows: overhead light kills mood
+        out = flat * 1.5 * top[..., None]
+        g = out.mean(-1, keepdims=True); out = g + (out - g) * 0.3
+        out = out * np.array([0.88, 0.97, 1.16], np.float32)
+        out = 0.16 + out * 0.86
+        bloom = np.exp(-(((np.linspace(0, 1, w)[None, :] - 0.5) / 0.35) ** 2 + (yy / 0.28) ** 2))   # glare from the ceiling fixture
+        out = out + bloom[..., None] * np.array([0.22, 0.24, 0.27], np.float32)
         return np.clip(out, 0, 1)
     if mode == 'night':      # lamps off: dark, blue, near objects slightly brighter from window spill
         out = img * (0.22 + 0.10 * depth[..., None])
