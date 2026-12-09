@@ -40,9 +40,10 @@ def run(job, model, out_dir, threads):
     if job.get('negative'):
         cmd += ['-n', job['negative']]
     t0 = time.time()
-    r = subprocess.run(cmd, capture_output=True, text=True)
-    if r.returncode or not os.path.exists(raw):
-        print('FAIL', job['name'], r.stderr[-1500:], flush=True); return None
+    if not os.path.exists(raw) or job.get('force'):
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        if r.returncode or not os.path.exists(raw):
+            print('FAIL', job['name'], r.stderr[-1500:], flush=True); return None
     t1 = time.time()
     src = raw
     if job.get('upscale', True):
@@ -66,8 +67,17 @@ def run(job, model, out_dir, threads):
 if __name__ == '__main__':
     spec = json.load(open(sys.argv[1]))
     out_dir = spec['out_dir']; os.makedirs(out_dir, exist_ok=True)
-    only = set(sys.argv[2:])
+    args = sys.argv[2:]
+    budget = float(args.pop(args.index('--budget') + 1)) if '--budget' in args else 1e9
+    if '--budget' in args:
+        args.remove('--budget')
+    only = set(args)
+    start = time.time()
     for job in spec['jobs']:
         if only and job['name'] not in only:
             continue
+        if os.path.exists(os.path.join(out_dir, f"{job['name']}.png")) and not job.get('force'):
+            continue
+        if time.time() - start > budget:
+            print('budget reached; stopping before', job['name'], flush=True); break
         run(job, job.get('model', spec.get('model', 'klein')), out_dir, spec.get('threads', os.cpu_count() or 4))

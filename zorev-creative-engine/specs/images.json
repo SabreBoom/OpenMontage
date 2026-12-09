@@ -1,0 +1,31 @@
+{
+ "out_dir": "/home/user/ce/build/img",
+ "model": "klein",
+ "notes": "FLUX.2 [klein] 4B (Apache-2.0) on CPU. All people are fictional adults. Scenes leave an empty surface where the real product photo is composited later.",
+ "jobs": [
+  {"name": "hearth_woman_squint", "seed": 101, "w": 432, "h": 768,
+   "prompt": "Candid photograph of a woman in her late twenties with curly dark hair in a messy bun, oversized grey hoodie, sitting on a light grey sofa, squinting and grimacing up at a harsh bright ceiling light, cold white overhead light, flat harsh lighting, small apartment living room, realistic skin texture, 35mm film photo"},
+  {"name": "hearth_woman_cozy", "seed": 2207, "w": 432, "h": 768, "ref": "/home/user/ce/build/img/hearth_woman_squint_raw.png",
+   "prompt": "The same woman on the same sofa, now relaxed and smiling softly with her eyes half closed, wrapped in a cream knit blanket, the ceiling light is off, warm amber glow from a small lamp in front of her lights her face, cozy evening mood, realistic, vertical"},
+  {"name": "hearth_room_warm", "seed": 3311, "w": 432, "h": 768,
+   "prompt": "A cozy small apartment living room at night, photographed on a phone from sofa height, warm amber lamp light, a low walnut coffee table across the lower third of the frame with a clear empty tabletop, a light grey fabric sofa with a cream knit blanket behind it, a potted plant and a framed print on the wall, soft shadows, realistic, vertical composition, no people, no text"},
+  {"name": "hearth_hand_switch", "seed": 4421, "w": 432, "h": 768,
+   "prompt": "Close-up phone photo of an adult hand pressing a white rocker light switch on a plain off-white wall at night, the hallway is dim and warm, realistic skin texture, shallow depth of field, vertical composition"},
+  {"name": "nova_bedroom_day", "seed": 5101, "w": 432, "h": 768,
+   "prompt": "A small modern bedroom photographed on a phone in late afternoon daylight, white walls and a plain white ceiling taking the top third of the frame, a bed with grey linen bedding, a light wood nightstand beside the bed with an empty top, sheer curtains on a window, calm, realistic, vertical composition, no people, no text"},
+  {"name": "nova_man_lookup", "seed": 5207, "w": 432, "h": 768,
+   "prompt": "Candid phone photo of a man in his late twenties with short dark hair and light stubble lying on his back in bed at night, looking up at the ceiling in quiet amazement, soft blue and violet light falling on his face from above, dark bedroom, realistic natural skin, vertical composition"},
+  {"name": "nimbus_bedroom_night", "seed": 6301, "w": 432, "h": 768,
+   "prompt": "A cozy bedroom at night photographed on a phone, a light wood nightstand in the lower foreground with an empty top, white bedding, a window behind with rain drops on the glass and soft city bokeh outside, dim warm reading light, calm, realistic, vertical composition, no people, no text"},
+  {"name": "nimbus_woman_rest", "seed": 6407, "w": 432, "h": 768,
+   "prompt": "Candid phone photo of a woman in her early thirties with straight black hair lying in bed on her side with her eyes closed and a small peaceful smile, white pillow, dim cool blue night light on her face, realistic natural skin, vertical composition"},
+  {"name": "medusa_desk_gaming", "seed": 7101, "w": 432, "h": 768,
+   "prompt": "A gaming desk setup at night photographed on a phone, a mechanical keyboard with purple and cyan backlight, a monitor glowing with soft abstract colours and no text, LED strip lights on the wall, a headset on a stand, an empty space on the desk in the lower right foreground, dark room, realistic, vertical composition, no people"},
+  {"name": "medusa_lamp_boring1", "seed": 7203, "w": 432, "h": 768,
+   "prompt": "A plain black metal desk lamp on a bare white office desk, flat fluorescent office lighting, boring and ordinary, realistic phone photo, vertical composition, no people, no text"},
+  {"name": "medusa_lamp_boring2", "seed": 7209, "w": 432, "h": 768,
+   "prompt": "A beige plastic desk lamp next to a stack of papers and a stapler on a wooden desk, dull overcast daylight, ordinary and dull, realistic phone photo, vertical composition, no people, no text"},
+  {"name": "medusa_gamer_glance", "seed": 7307, "w": 432, "h": 768,
+   "prompt": "Candid phone photo of a man in his early twenties wearing over-ear headphones, sitting at a gaming desk at night, turning his head to look down at something glowing on his desk with an amused half smile, purple and cyan light on his face, realistic natural skin, vertical composition"}
+ ]
+}
