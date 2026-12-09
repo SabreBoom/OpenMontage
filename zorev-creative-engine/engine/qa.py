@@ -58,8 +58,10 @@ def clipped_samples(f):
 
 def transcript(f):
     from faster_whisper import WhisperModel
-    m = WhisperModel('base.en', device='cpu', compute_type='int8')
-    segs, _ = m.transcribe(f, language='en', word_timestamps=False)
+    m = WhisperModel('small.en', device='cpu', compute_type='int8', cpu_threads=2)
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout
+    audio = np.frombuffer(raw, np.float32).copy()          # decode with ffmpeg: avoids PyAV version issues
+    segs, _ = m.transcribe(audio, language='en', word_timestamps=False)
     return [(round(s.start, 2), round(s.end, 2), s.text.strip()) for s in segs]
 
 
