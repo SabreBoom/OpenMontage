@@ -18,13 +18,14 @@ for want in "$@"; do case $want in
   blender)
     [ -x /tmp/blender/blender ] || { mkdir -p /tmp/blender && tar -xJf $C/$BL -C /tmp/blender --strip-components=1; } ;;
   edit)
-    if [ ! -d /tmp/edit/node_modules ]; then
-      mkdir -p /tmp/edit && cp -r $CE/edit/package.json $CE/edit/tsconfig.json $CE/edit/remotion.config.ts /tmp/edit/
-      if [ -f $C/edit_node_modules.tar ]; then tar -xf $C/edit_node_modules.tar -C /tmp/edit
-      else (cd /tmp/edit && npm install --silent --no-audit --no-fund >/dev/null 2>&1 && tar -cf $C/edit_node_modules.tar node_modules); fi
+    E=${CE_EDIT:-/tmp/edit}
+    if [ ! -d $E/node_modules ]; then
+      mkdir -p $E && cp -r $CE/edit/package.json $CE/edit/tsconfig.json $CE/edit/remotion.config.ts $E/
+      if [ -f $C/edit_node_modules.tar ]; then tar -xf $C/edit_node_modules.tar -C $E
+      else (cd $E && npm install --silent --no-audit --no-fund >/dev/null 2>&1 && tar -cf $C/edit_node_modules.tar node_modules); fi
     fi
-    rm -rf /tmp/edit/src && cp -r $CE/edit/src /tmp/edit/src
-    mkdir -p /tmp/edit/public && for d in $CE/edit/public/*; do ln -sfn $d /tmp/edit/public/$(basename $d); done ;;
+    rm -rf $E/src.new && cp -r $CE/edit/src $E/src.new && rm -rf $E/src && mv $E/src.new $E/src
+    mkdir -p $E/public && for d in $CE/edit/public/*; do ln -sfn $d $E/public/$(basename $d); done ;;
   vq|vk)
     [ -x /tmp/$want/bin/python ] || { python3 -m venv /tmp/$want && /tmp/$want/bin/pip install -q --no-index --find-links $WH/$want \
       $( [ $want = vq ] && echo "torch torchaudio qwen-tts soundfile" || echo "torch torchaudio kokoro soundfile faster-whisper librosa onnxruntime opencv-contrib-python-headless pillow" ) \

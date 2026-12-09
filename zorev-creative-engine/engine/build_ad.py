@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.join(CE, 'engine'))
 import parallax  # noqa: E402
 import mix as mixer  # noqa: E402
 
-EDIT = '/tmp/edit'
+EDIT = os.environ.get('CE_EDIT', '/tmp/edit')   # separate dirs let several renders run side by side
 
 
 def sh(cmd, **kw):
