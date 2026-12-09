@@ -11,6 +11,7 @@ edit/src/fonts.ts
 edit/src/index.ts
 edit/src/types.ts
 edit/tsconfig.json
+engine/analyze_ads.py
 engine/boot.sh
 engine/build_ad.py
 engine/composite.py
