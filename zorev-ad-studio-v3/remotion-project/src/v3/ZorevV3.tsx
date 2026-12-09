@@ -649,11 +649,12 @@ const EndCard: React.FC<{ e: End; theme: Theme; dur: number }> = ({ e, theme, du
               right: 120,
               textAlign: "center",
               fontFamily: "'V3 DMSans'",
-              fontWeight: 500,
-              fontSize: 22,
+              fontWeight: 600,
+              fontSize: 26,
               lineHeight: 1.2,
               color: theme.ink,
-              opacity: 0.78 * interpolate(f, [12, 20], [0, 1], clamp),
+              textShadow: "0 1px 8px rgba(0,0,0,0.7)",
+              opacity: 0.92 * interpolate(f, [12, 20], [0, 1], clamp),
             }}
           >
             {e.disclosure}

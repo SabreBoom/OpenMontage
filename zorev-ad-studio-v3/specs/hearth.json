@@ -45,7 +45,7 @@
      "layers": [{"src": "build/comp/hearth_c2_room_bg.jpg", "z": [1.12, 1.22], "origin": [590, 1214]}, {"src": "build/comp/hearth_c2_room_fg.png", "z": [1.13, 1.27], "origin": [590, 1214]}],
      "class": "COMPOSITED_STILL", "license": "Store product photo + Canva AI scene"}
   ],
-  "hooks": [{"from": 0, "to": 2.3, "text": "MY ROOM LOOKED LIKE A WAITING ROOM 💀", "hi": ["waiting", "room"]}],
+  "hooks": [{"from": 0, "to": 2.3, "text": "MY ROOM LOOKED LIKE A WAITING ROOM 💀", "hi": ["waiting"]}],
   "chips": [
     {"from": 8.8, "to": 10.3, "text": "Cool-mist flame effect · no real fire"},
     {"from": 14.5, "to": 16.2, "text": "Timer · remote · auto shut-off"}

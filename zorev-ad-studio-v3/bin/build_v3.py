@@ -317,8 +317,8 @@ class Spec:
         voice = (st['narration'] + st['dialogue'])[:D]
         vl = np.abs(voice).max(1) > db(-40)
         rms = lambda a: 20 * np.log10(np.sqrt(np.mean(a ** 2)) + 1e-9)
-        self.vm = {'voice_rms_db': round(rms(voice[vl]), 1) if vl.any() else None,
-                   'music_under_voice_db': round(rms(st['music'][:D][vl]), 1) if vl.any() else None}
+        self.vm = {'voice_rms_db': round(float(rms(voice[vl])), 1) if vl.any() else None,
+                   'music_under_voice_db': round(float(rms(st['music'][:D][vl])), 1) if vl.any() else None}
         return f"v3/{self.id}/mix.wav"
 
     # ------------------------------------------------------------ props, SRT, manifest
