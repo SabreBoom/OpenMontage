@@ -1,0 +1,25 @@
+{
+ "title": "WE NEVER EVEN STARTED THE MOVIE.",
+ "hi": [
+  "never"
+ ],
+ "name": "NOVA",
+ "sub": "Home Planetarium Projector",
+ "price": "$59.99",
+ "theme": {
+  "key": "nova",
+  "ink": "#F4F2FF",
+  "dim": "#C9C3F0",
+  "accent": "#7B5CFF",
+  "accent2": "#3FA7FF",
+  "panel": "rgba(14,12,40,0.68)",
+  "display": "'V3 SpaceGrotesk', 'V3 Emoji'",
+  "body": "'V3 DMSans', 'V3 Emoji'",
+  "grain": 0.05,
+  "vignette": 0.38,
+  "scrim": "rgba(6,5,24,0.66)",
+  "price": "#B9CCFF",
+  "ctaInk": "#FFFFFF"
+ },
+ "bg": "v3/thumbs/nova_thumb_bg.jpg"
+}

@@ -1,0 +1,23 @@
+{
+ "title": "WHY IS IT RAINING INSIDE? 🌧️",
+ "name": "NIMBUS",
+ "sub": "Rain Cloud Diffuser",
+ "price": "$54.99",
+ "hook": {
+  "panel": true
+ },
+ "theme": {
+  "key": "nimbus",
+  "ink": "#F3F8FF",
+  "dim": "#CFE0F5",
+  "accent": "#8EC5FF",
+  "accent2": "#FFE2B8",
+  "panel": "rgba(10,22,40,0.62)",
+  "display": "'V3 Nunito', 'V3 Emoji'",
+  "body": "'V3 Nunito', 'V3 Emoji'",
+  "grain": 0.045,
+  "vignette": 0.42,
+  "scrim": "rgba(4,12,26,0.62)"
+ },
+ "bg": "v3/thumbs/nimbus_thumb_bg.jpg"
+}

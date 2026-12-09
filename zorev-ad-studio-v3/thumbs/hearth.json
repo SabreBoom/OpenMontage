@@ -1,0 +1,23 @@
+{
+ "title": "MY ROOM LOOKED LIKE A WAITING ROOM 💀",
+ "hi": [
+  "waiting"
+ ],
+ "name": "HEARTH",
+ "sub": "Flame Mist Diffuser",
+ "price": "$59.99",
+ "theme": {
+  "key": "hearth",
+  "ink": "#FFF4E6",
+  "dim": "#EBD9C3",
+  "accent": "#FFB067",
+  "accent2": "#FF7A3D",
+  "panel": "rgba(26,15,9,0.66)",
+  "display": "'V3 Fraunces', 'V3 Emoji'",
+  "body": "'V3 Fraunces', 'V3 Emoji'",
+  "grain": 0.06,
+  "vignette": 0.4,
+  "scrim": "rgba(16,9,5,0.62)"
+ },
+ "bg": "v3/thumbs/hearth_thumb_bg.jpg"
+}

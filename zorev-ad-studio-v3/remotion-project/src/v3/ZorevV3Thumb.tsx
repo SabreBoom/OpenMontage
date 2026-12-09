@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { HookView } from "./ZorevV3";
-import { Theme } from "./types";
+import { Hook, Theme } from "./types";
 import "./fontsV3";
 
 export type ThumbV3 = {
@@ -12,6 +12,7 @@ export type ThumbV3 = {
   name: string;
   sub: string;
   price: string;
+  hook?: Partial<Hook>;
 };
 
 export const ZorevV3Thumb: React.FC<ThumbV3> = (p) => {
@@ -21,7 +22,7 @@ export const ZorevV3Thumb: React.FC<ThumbV3> = (p) => {
       <Img src={staticFile(p.bg)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
       <AbsoluteFill style={{ background: `linear-gradient(180deg, ${th.scrim} 0%, rgba(0,0,0,0) 40%)` }} />
       <AbsoluteFill style={{ background: `linear-gradient(0deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0) 45%)` }} />
-      <HookView h={{ from: 0, to: 99, text: p.title, hi: p.hi }} theme={th} t={1} />
+      <HookView h={{ from: 0, to: 99, text: p.title, hi: p.hi, ...(p.hook ?? {}) }} theme={th} t={1} />
       <div style={{ position: "absolute", top: 1040, left: 120, right: 120, textAlign: "center" }}>
         <div
           style={{
