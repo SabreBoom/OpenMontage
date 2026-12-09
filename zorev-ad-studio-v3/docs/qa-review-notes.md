@@ -1,3 +1,6 @@
+Transcript note: Hearth scores 96% only because Whisper wrote the homophone "missed" for "mist"; every other word in all
+four ads was heard as written.
+
 ## Visual and compliance review
 
 Done by Claude by looking at rendered frames: dense frame strips of every preview, then the safe-zone frame sheets of the
