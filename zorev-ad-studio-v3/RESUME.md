@@ -18,6 +18,17 @@ Shopify was used read-only. $0 spent.
 | Editable thumbnail + end-card layouts | Figma file https://www.figma.com/design/6d7TiGcJzml5sJQaxCtcYS (section "ZOREV V3", thumbnail frames 1:2–1:5, end-card frames 1:6–1:9) |
 | Delivery folder | `/home/user/zorev-ad-studio-v3-final/` and `/home/user/zorev-ad-studio-v3-final.zip` (built by `bin/package_v3.py`) |
 
+## Delivered 2026-12-09 (Higgsfield file links)
+
+| File | Link |
+|---|---|
+| ZOREV-HEARTH-V3-FINAL.mp4 | https://d2ol7oe51mr4n9.cloudfront.net/user_3J9tFOQyyNvq01OChF8uTGvwlWw/08432cdd-e8c8-40f0-8c05-3dd69e996751.mp4 |
+| ZOREV-NOVA-V3-FINAL.mp4 | https://d2ol7oe51mr4n9.cloudfront.net/user_3J9tFOQyyNvq01OChF8uTGvwlWw/40adaf66-4e34-4ecf-be37-f3c5aedc66f8.mp4 |
+| ZOREV-NIMBUS-V3-FINAL.mp4 | https://d2ol7oe51mr4n9.cloudfront.net/user_3J9tFOQyyNvq01OChF8uTGvwlWw/5ac7a4c7-edae-48db-86aa-28358efc22fb.mp4 |
+| ZOREV-MEDUSA-V3-FINAL.mp4 | https://d2ol7oe51mr4n9.cloudfront.net/user_3J9tFOQyyNvq01OChF8uTGvwlWw/aa99b471-980a-430f-a428-160eb1b6d5a8.mp4 |
+| Thumbnails (Hearth, Nova, Nimbus, Medusa) | …/8f9b8db9-f875-4e96-9cff-06f1e8ccb7de.png, …/d0d7e807-7f98-4133-a58e-46edb8d24ec0.png, …/b9a6b1d1-809a-455a-b67c-357c199c99cf.png, …/21f97a77-6044-42e1-ad13-f761042d1e02.png (same host and folder as above) |
+| zorev-ad-studio-v3-final.zip (204 MB, everything) | https://d2ol7oe51mr4n9.cloudfront.net/user_3J9tFOQyyNvq01OChF8uTGvwlWw/05f64816-12b4-4cb1-87d8-aa9f005a0c0b.zip |
+
 ## Rebuild
 
 ```
