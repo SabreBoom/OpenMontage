@@ -9,8 +9,8 @@ want="${*:-qwen light chatterbox score}"
 for step in $want; do case $step in
   qwen)  bash engine/boot.sh vq && /tmp/vq/bin/python voice/tts_qwen.py voice/jobs/run2_qwen_design_audition.json $A ;;
   light) bash engine/boot.sh vk
-         /tmp/vk/bin/python -c "import kittentts" 2>/dev/null || /tmp/vk/bin/pip -q --disable-pip-version-check install kittentts 2>&1 | tail -1 \
-           || /tmp/vk/bin/pip -q install https://github.com/KittenML/KittenTTS/releases/download/0.1/kittentts-0.1.0-py3-none-any.whl
+         /tmp/vk/bin/pip -q --disable-pip-version-check uninstall -y kittentts >/dev/null 2>&1   # only the official GitHub release, never a PyPI look-alike
+         /tmp/vk/bin/pip -q --disable-pip-version-check install https://github.com/KittenML/KittenTTS/releases/download/0.8.1/kittentts-0.8.1-py3-none-any.whl 2>&1 | tail -1
          /tmp/vk/bin/python voice/tts_light.py kokoro $A 2>&1 | grep -v Warn | tail -3
          /tmp/vk/bin/python voice/tts_light.py kitten $A 2>&1 | grep -v Warn | tail -3 ;;
   chatterbox) for v in jess dev mira kai narr; do [ -f $A/ref__$v.wav ] || cp build/voice/takes/ref__$v.wav $A/ref__$v.wav; done

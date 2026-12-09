@@ -11,8 +11,8 @@ from chatterbox.tts_turbo import ChatterboxTurboTTS
 torch.set_num_threads(os.cpu_count() or 4)
 job = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
 t0 = time.time()
-model = ChatterboxTurboTTS.from_pretrained(device='cpu', nano=bool(job.get('nano')))
-print('loaded', 'nano' if job.get('nano') else 'turbo', round(time.time() - t0, 1), 's', flush=True)
+model = ChatterboxTurboTTS.from_pretrained(device='cpu')   # chatterbox-tts ships Turbo, original and multilingual; no 'Nano' build
+print('loaded turbo', round(time.time() - t0, 1), 's', flush=True)
 for L in job['lines']:
     path = os.path.join(out, f"{L['id']}.wav")
     if os.path.exists(path) and not job.get('overwrite'):

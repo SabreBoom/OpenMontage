@@ -29,8 +29,18 @@ elif eng == 'kitten':
     except Exception as e:
         print('espeak-ng loader not available:', e)
     from kittentts import KittenTTS
-    m = KittenTTS(os.environ.get('KITTEN_MODEL', 'KittenML/kitten-tts-nano-0.2'))
-    for voice in ['expr-voice-2-f', 'expr-voice-3-m', 'expr-voice-4-f', 'expr-voice-5-m']:
+    m = None
+    for name in [os.environ.get('KITTEN_MODEL'), 'KittenML/kitten-tts-mini-0.8', 'KittenML/kitten-tts-micro-0.8', 'KittenML/kitten-tts-nano-0.8',
+                 'KittenML/kitten-tts-nano-0.2']:
+        if not name:
+            continue
+        try:
+            m = KittenTTS(name); print('kitten model', name, flush=True); break
+        except Exception as e:
+            print('kitten model not loaded:', name, str(e)[:120], flush=True)
+    voices = list(getattr(m, 'available_voices', []) or ['expr-voice-2-f', 'expr-voice-3-m', 'expr-voice-4-f', 'expr-voice-5-m'])
+    print('kitten voices', voices, flush=True)
+    for voice in voices[:4]:
         for style, speed in STYLES.items():
             for k, text in LINES.items():
                 path = f'{out}/kt__{voice}__{style}__{k}.wav'
