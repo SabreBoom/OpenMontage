@@ -111,8 +111,29 @@ def finalize(spec, raw, master, name):
     return out
 
 
-def build(spec_path, mode=None, name=None, only_shots=False):
+def apply_variant(spec, vname):
+    """Alternate openings: a variant replaces listed keys; for 'shots' and 'lines' it replaces items by id
+    (or adds them) and can drop ids listed in 'drop'."""
+    v = spec.get('variants', {}).get(vname)
+    if v is None:
+        raise SystemExit(f'unknown variant {vname}')
+    out = json.loads(json.dumps(spec))
+    for k, val in v.items():
+        if k in ('shots', 'lines'):
+            items = {x['id']: x for x in out[k]}
+            for x in val:
+                items[x['id']] = x
+            out[k] = sorted([x for x in items.values() if x['id'] not in v.get('drop', [])], key=lambda x: (x.get('from', x.get('at', 0))))
+        elif k != 'drop':
+            out[k] = val
+    out['id'] = f"{spec['id']}_{vname}"
+    return out
+
+
+def build(spec_path, mode=None, name=None, only_shots=False, variant=None):
     spec = json.load(open(spec_path))
+    if variant:
+        spec = apply_variant(spec, variant)
     work = os.path.join(CE, 'build', spec['id']); os.makedirs(work, exist_ok=True)
     t0 = time.time()
     shots(spec)
@@ -149,4 +170,5 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     mode = a[a.index('--render') + 1] if '--render' in a else None
     name = a[a.index('--name') + 1] if '--name' in a else None
-    build(a[0], mode, name, '--only-shots' in a)
+    variant = a[a.index('--variant') + 1] if '--variant' in a else None
+    build(a[0], mode, name, '--only-shots' in a, variant)
