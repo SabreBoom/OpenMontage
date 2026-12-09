@@ -34,6 +34,12 @@ def gblur(a, r):
     except Exception:
         return np.asarray(Image.fromarray((np.clip(a, 0, 1) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(r))).astype(np.float32) / 255
 
+
+def place(cfg):
+    """cfg: bg (path or array), cut (RGBA cut-out of the real store photo), w (px), cx, by (bottom-centre), focus,
+    gain/tint/emis_lo/emis_white (exposure match, emissive parts keep their own light), shadow, refl, glow, glass, wrap."""
+    bg = cover(cfg['bg'], tuple(cfg.get('focus', (0.5, 0.5)))) if isinstance(cfg['bg'], str) else cfg['bg']
+    cut = Image.open(cfg['cut']).convert('RGBA')
     w = cfg['w']; h = round(cut.height * w / cut.width)
     cut = cut.resize((w, h), Image.LANCZOS)
     c = np.asarray(cut).astype(np.float32) / 255
