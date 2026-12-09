@@ -101,7 +101,7 @@ def render(spec, props, mode):
     pj = os.path.join(CE, 'build', spec['id'], f'props_{mode}.json')
     json.dump(props, open(pj, 'w'), indent=1)
     raw = os.path.join(CE, 'renders', f"{spec['id']}_{mode}_raw.mp4"); os.makedirs(os.path.dirname(raw), exist_ok=True)
-    conc = os.environ.get('CE_CONCURRENCY', str(min(4, os.cpu_count() or 1)))
+    conc = os.environ.get('CE_CONCURRENCY', str(max(1, min(4, len(os.sched_getaffinity(0)), int(subprocess.run(['nproc'], capture_output=True, text=True).stdout or 1)))))
     cmd = ['npx', 'remotion', 'render', 'src/index.ts', 'ZorevOriginal', raw, f'--props={pj}', '--codec=h264', '--audio-codec=aac',
            '--pixel-format=yuv420p', f'--concurrency={conc}', '--timeout=240000', '--log=error']
     cmd += ['--scale=0.5', '--crf=24'] if mode == 'preview' else ['--crf=12']

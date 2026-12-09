@@ -370,8 +370,8 @@
  "music": {
   "src": "build/music/hearth.wav",
   "at": 1.95,
-  "gain": -15,
-  "duck": -9,
+  "gain": -11,
+  "duck": -4,
   "fade_in": 0.12,
   "fade_out": 0.6,
   "levels": [
@@ -602,8 +602,8 @@
    "music": {
     "src": "build/music/hearth.wav",
     "at": 1.0,
-    "gain": -15,
-    "duck": -9,
+    "gain": -11,
+    "duck": -4,
     "fade_in": 0.12,
     "fade_out": 0.6,
     "levels": [
