@@ -45,8 +45,12 @@ def run(job, model, out_dir, threads):
         if r.returncode or not os.path.exists(raw):
             print('FAIL', job['name'], r.stderr[-1500:], flush=True); return None
     t1 = time.time()
+    mode = job.get('upscale', 'compact')
+    if mode == 'compact':   # upscaled later in one pass by upscale.py (fast SRVGG model)
+        print('done', job['name'], f'gen {t1 - t0:.0f}s (raw)', flush=True)
+        return raw
     src = raw
-    if job.get('upscale', True):
+    if mode == 'rrdb':
         up = os.path.join(out_dir, f"{job['name']}_x4.png")
         u = subprocess.run([SD, '-M', 'upscale', '--upscale-model', f'{M}/RealESRGAN_x4plus.pth', '-i', raw, '-o', up, '-t', str(threads)],
                            capture_output=True, text=True)
@@ -76,7 +80,8 @@ if __name__ == '__main__':
     for job in spec['jobs']:
         if only and job['name'] not in only:
             continue
-        if os.path.exists(os.path.join(out_dir, f"{job['name']}.png")) and not job.get('force'):
+        if not job.get('force') and (os.path.exists(os.path.join(out_dir, f"{job['name']}.png")) or
+                                     os.path.exists(os.path.join(out_dir, f"{job['name']}_raw.png"))):
             continue
         if time.time() - start > budget:
             print('budget reached; stopping before', job['name'], flush=True); break
