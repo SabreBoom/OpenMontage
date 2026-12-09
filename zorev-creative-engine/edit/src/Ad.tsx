@@ -277,7 +277,8 @@ const EndFade: React.FC<{e: End; children: React.ReactNode}> = ({e, children}) =
   const f = useCurrentFrame();
   const n = e.to ? fr(e.to - e.from) : 0;
   const o = e.to ? interpolate(f, [n - 8, n], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 1;
-  return <AbsoluteFill style={{opacity: o}}>{children}</AbsoluteFill>;
+  // a slow push-in keeps the CTA hold alive (no frozen frames) without pulling focus
+  return <AbsoluteFill style={{opacity: o, transform: `scale(${1 + 0.0004 * f})`, transformOrigin: '50% 44%'}}>{children}</AbsoluteFill>;
 };
 
 // ------------------------------------------------------------------ the ad
