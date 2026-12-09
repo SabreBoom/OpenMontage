@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""Frame strip: 6 frames per clip across its duration, labelled with clip id and timestamp.
-usage: strip3.py out.jpg clip1.mp4 [clip2.mp4 ...]"""
+# frame strip: N frames per clip across its duration, labelled with clip id and timestamp
 import subprocess, sys, json, os
 from PIL import Image, ImageDraw, ImageFont
 out=sys.argv[1]; clips=sys.argv[2:]; N=6; W=200

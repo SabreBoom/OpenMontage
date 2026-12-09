@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""V3 Mixkit fetch: verify the licence on the item page, download only Free-licence items.
+"""V3 Mixkit fetch: verify license on the item page, download only Free-license clips.
 usage: mk_get.py kind id:slug [id:slug ...]   kind = video|music|sfx
 Writes/merges /home/user/v3/src/mixkit/licenses.json"""
 import json, os, re, subprocess, sys, time
@@ -23,7 +23,7 @@ for arg in sys.argv[2:]:
     title=re.search(r'<title>(.*?)</title>',h,re.S)
     title=title.group(1).strip() if title else ''
     rec={'id':vid,'kind':kind,'page':page,'title':title,'license_attr':lic,'checked':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
-    ok_lic = lic in ('videoFree','musicFree','sfxFree')
+    ok_lic = lic in ('videoFree','musicFree','sfxFree','free','soundEffectsFree') or (lic and 'Free' in lic and 'Restricted' not in lic)
     if not ok_lic:
         rec['status']='REJECTED_LICENSE'; db[key]=rec; print(vid,'REJECT',lic,title[:60]); continue
     os.makedirs(f'{ROOT}/{kind}',exist_ok=True)
