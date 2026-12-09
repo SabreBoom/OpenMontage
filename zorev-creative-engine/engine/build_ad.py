@@ -58,8 +58,17 @@ def captions(spec, lines):
         if not L.get('cap', True):
             continue
         d = next(x['dur'] for x in lines if x['id'] == L['id'])
+        extra = {**({'y': L['capy']} if 'capy' in L else {}), **({'size': L['capsize']} if 'capsize' in L else {})}
+        if L.get('split'):   # one caption per phrase: [{"text", "t"}], t = seconds into the take (before any rate change)
+            r = L.get('rate', 1.0); parts = L['split']
+            for i, ph in enumerate(parts):
+                t0 = L['at'] + ph['t'] / r - 0.05
+                t1 = L['at'] + parts[i + 1]['t'] / r - 0.12 if i + 1 < len(parts) else L['at'] + d + L.get('hold', 0.25)
+                caps.append({'from': round(t0, 3), 'to': round(t1, 3), 'text': ph['text'], 'who': L.get('who'),
+                             'hi': [h for h in L.get('hi', []) if h.lower() in ph['text'].lower()], **extra})
+            continue
         caps.append({'from': round(L['at'] - 0.05, 3), 'to': round(L['at'] + d + L.get('hold', 0.25), 3), 'text': L.get('captext', L.get('text', '')),
-                     'who': L.get('who'), 'hi': L.get('hi', []), **({'y': L['capy']} if 'capy' in L else {}), **({'size': L['capsize']} if 'capsize' in L else {})})
+                     'who': L.get('who'), 'hi': L.get('hi', []), **extra})
     return sorted(caps, key=lambda c: c['from'])
 
 

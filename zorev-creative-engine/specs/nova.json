@@ -256,6 +256,16 @@
    "capy": 420,
    "hi": [
     "thirteen"
+   ],
+   "split": [
+    {
+     "text": "Thirteen different skies.",
+     "t": 0.0
+    },
+    {
+     "text": "I've only tried four.",
+     "t": 2.55
+    }
    ]
   }
  ],
@@ -349,8 +359,8 @@
  "music": {
   "src": "build/music/nova.wav",
   "at": 0.0,
-  "gain": -17,
-  "duck": -10,
+  "gain": -13,
+  "duck": -8,
   "fade_in": 0.3,
   "fade_out": 0.7,
   "levels": [

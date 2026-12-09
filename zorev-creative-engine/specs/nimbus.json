@@ -214,7 +214,17 @@
    "text": "It's a rain cloud. On my nightstand.",
    "who": "HER",
    "space": "whisper",
-   "capy": 900
+   "capy": 900,
+   "split": [
+    {
+     "text": "It's a rain cloud.",
+     "t": 0.0
+    },
+    {
+     "text": "On my nightstand.",
+     "t": 1.0
+    }
+   ]
   }
  ],
  "chips": [

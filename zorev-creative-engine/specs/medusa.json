@@ -256,7 +256,17 @@
    "space": "room",
    "distance": "mid",
    "capy": 1040,
-   "rate": 1.06
+   "rate": 1.06,
+   "split": [
+    {
+     "text": "The rare desk jellyfish.",
+     "t": 0.0
+    },
+    {
+     "text": "Observed here in its natural habitat.",
+     "t": 2.6
+    }
+   ]
   },
   {
    "id": "d4",
@@ -269,6 +279,16 @@
    "hi": [
     "color",
     "move"
+   ],
+   "split": [
+    {
+     "text": "Yes, it changes color.",
+     "t": 0.0
+    },
+    {
+     "text": "Yes, the tentacles move.",
+     "t": 1.5
+    }
    ]
   }
  ],
@@ -347,8 +367,8 @@
  "music": {
   "src": "build/music/medusa.wav",
   "at": 2.15,
-  "gain": -15,
-  "duck": -10,
+  "gain": -11,
+  "duck": -8,
   "fade_in": 0.02,
   "fade_out": 0.6
  },
