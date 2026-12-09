@@ -15,7 +15,7 @@ import json, os, subprocess, sys, time
 from PIL import Image
 
 CE = '/home/user/ce'
-M = f'{CE}/models'
+M = os.environ.get('CE_MODELS', f'{CE}/models')   # set CE_MODELS=/tmp/models to read a local copy (faster than network storage)
 SD = f'{CE}/bin/sd-cli'
 MODELS = {
     'klein': ['--diffusion-model', f'{M}/flux-2-klein-4b-Q8_0.gguf', '--llm', f'{M}/Qwen3-4B-Q8_0.gguf', '--vae', f'{M}/flux2-vae.safetensors',
