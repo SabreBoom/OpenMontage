@@ -1,0 +1,209 @@
+{
+ "mode": "design",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+ "lines": [
+  {
+   "id": "ref__jess",
+   "text": "So I finally fixed the lighting in my room. It used to feel so flat, you know? Now it actually feels like mine, and honestly it took like two minutes.",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 5
+  },
+  {
+   "id": "ref__dev",
+   "text": "So I finally fixed the lighting in my room. It used to feel so flat, you know? Now it actually feels like mine, and honestly it took like two minutes.",
+   "voice": "A man in his late twenties with a soft, slightly husky American voice, speaking quietly at night in his bedroom. Natural, conversational and intimate, not an announcer.",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 5
+  },
+  {
+   "id": "ref__mira",
+   "text": "So I finally fixed the lighting in my room. It used to feel so flat, you know? Now it actually feels like mine, and honestly it took like two minutes.",
+   "voice": "A woman in her early thirties with a soft, breathy, calm American voice, whispering close to the microphone, gentle and natural.",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 5
+  },
+  {
+   "id": "ref__kai",
+   "text": "So I finally fixed the lighting in my room. It used to feel so flat, you know? Now it actually feels like mine, and honestly it took like two minutes.",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 5
+  },
+  {
+   "id": "ref__narr",
+   "text": "Here, in the quiet of the night, something small begins to glow. It does not hurry. It simply drifts, and waits, and glows.",
+   "voice": "A middle-aged British man with a hushed, warm documentary narration voice, speaking softly as if not to disturb a wild animal, slightly amused.",
+   "style": "Natural conversational delivery, like a real person talking at home, not performing.",
+   "seed": 5
+  },
+  {
+   "id": "h1__qd__s11",
+   "text": "No. Absolutely not.",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Deadpan and annoyed, flat and firm, short pauses between the words, squinting at a light that is too bright.",
+   "seed": 11
+  },
+  {
+   "id": "h1__qd__s23",
+   "text": "No. Absolutely not.",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Deadpan and annoyed, flat and firm, short pauses between the words, squinting at a light that is too bright.",
+   "seed": 23
+  },
+  {
+   "id": "h2__qd__s11",
+   "text": "Much better.",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Relieved and soft, slightly smug, exhaling as she relaxes.",
+   "seed": 11
+  },
+  {
+   "id": "h2__qd__s23",
+   "text": "Much better.",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Relieved and soft, slightly smug, exhaling as she relaxes.",
+   "seed": 23
+  },
+  {
+   "id": "h3__qd__s11",
+   "text": "The big light is banned.",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Playful and matter-of-fact, a small smile in the voice, like stating a house rule.",
+   "seed": 11
+  },
+  {
+   "id": "h3__qd__s23",
+   "text": "The big light is banned.",
+   "voice": "A woman in her late twenties with a warm, slightly low, relaxed American voice. Natural and conversational, like talking to a friend while filming on her phone. Not an announcer, no radio voice.",
+   "style": "Playful and matter-of-fact, a small smile in the voice, like stating a house rule.",
+   "seed": 23
+  },
+  {
+   "id": "n1__qd__s11",
+   "text": "Why does my room look like this at midnight?",
+   "voice": "A man in his late twenties with a soft, slightly husky American voice, speaking quietly at night in his bedroom. Natural, conversational and intimate, not an announcer.",
+   "style": "Quiet amazement, almost whispering, slightly amused, looking up at the ceiling in the dark.",
+   "seed": 11
+  },
+  {
+   "id": "n1__qd__s23",
+   "text": "Why does my room look like this at midnight?",
+   "voice": "A man in his late twenties with a soft, slightly husky American voice, speaking quietly at night in his bedroom. Natural, conversational and intimate, not an announcer.",
+   "style": "Quiet amazement, almost whispering, slightly amused, looking up at the ceiling in the dark.",
+   "seed": 23
+  },
+  {
+   "id": "n2__qd__s11",
+   "text": "Wait... it's moving.",
+   "voice": "A man in his late twenties with a soft, slightly husky American voice, speaking quietly at night in his bedroom. Natural, conversational and intimate, not an announcer.",
+   "style": "Quiet genuine surprise, whispering, a little delighted.",
+   "seed": 11
+  },
+  {
+   "id": "n2__qd__s23",
+   "text": "Wait... it's moving.",
+   "voice": "A man in his late twenties with a soft, slightly husky American voice, speaking quietly at night in his bedroom. Natural, conversational and intimate, not an announcer.",
+   "style": "Quiet genuine surprise, whispering, a little delighted.",
+   "seed": 23
+  },
+  {
+   "id": "n3__qd__s11",
+   "text": "Thirteen different skies. I've only tried four.",
+   "voice": "A man in his late twenties with a soft, slightly husky American voice, speaking quietly at night in his bedroom. Natural, conversational and intimate, not an announcer.",
+   "style": "Relaxed and playful, a smile in the voice, quiet because it is late.",
+   "seed": 11
+  },
+  {
+   "id": "n3__qd__s23",
+   "text": "Thirteen different skies. I've only tried four.",
+   "voice": "A man in his late twenties with a soft, slightly husky American voice, speaking quietly at night in his bedroom. Natural, conversational and intimate, not an announcer.",
+   "style": "Relaxed and playful, a smile in the voice, quiet because it is late.",
+   "seed": 23
+  },
+  {
+   "id": "b1__qd__s11",
+   "text": "Turn your sound up for this.",
+   "voice": "A woman in her early thirties with a soft, breathy, calm American voice, whispering close to the microphone, gentle and natural.",
+   "style": "Soft whisper close to the microphone, calm and intimate, slow.",
+   "seed": 11
+  },
+  {
+   "id": "b1__qd__s23",
+   "text": "Turn your sound up for this.",
+   "voice": "A woman in her early thirties with a soft, breathy, calm American voice, whispering close to the microphone, gentle and natural.",
+   "style": "Soft whisper close to the microphone, calm and intimate, slow.",
+   "seed": 23
+  },
+  {
+   "id": "b2__qd__s11",
+   "text": "It's a rain cloud. On my nightstand.",
+   "voice": "A woman in her early thirties with a soft, breathy, calm American voice, whispering close to the microphone, gentle and natural.",
+   "style": "Soft whisper, gently amused, slow and calm.",
+   "seed": 11
+  },
+  {
+   "id": "b2__qd__s23",
+   "text": "It's a rain cloud. On my nightstand.",
+   "voice": "A woman in her early thirties with a soft, breathy, calm American voice, whispering close to the microphone, gentle and natural.",
+   "style": "Soft whisper, gently amused, slow and calm.",
+   "seed": 23
+  },
+  {
+   "id": "d1__qd__s11",
+   "text": "Everyone else has a normal desk lamp.",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Dry and casual, a bit unimpressed, like a setup line.",
+   "seed": 11
+  },
+  {
+   "id": "d1__qd__s23",
+   "text": "Everyone else has a normal desk lamp.",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Dry and casual, a bit unimpressed, like a setup line.",
+   "seed": 23
+  },
+  {
+   "id": "d2__qd__s11",
+   "text": "Then there's mine.",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Proud and playful, a grin in the voice, slight pause before 'mine'.",
+   "seed": 11
+  },
+  {
+   "id": "d2__qd__s23",
+   "text": "Then there's mine.",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Proud and playful, a grin in the voice, slight pause before 'mine'.",
+   "seed": 23
+  },
+  {
+   "id": "d3__qd__s11",
+   "text": "The rare desk jellyfish. Observed here in its natural habitat.",
+   "voice": "A middle-aged British man with a hushed, warm documentary narration voice, speaking softly as if not to disturb a wild animal, slightly amused.",
+   "style": "Hushed nature-documentary narration, warm and slow, slightly amused, as if not to disturb the animal.",
+   "seed": 11
+  },
+  {
+   "id": "d3__qd__s23",
+   "text": "The rare desk jellyfish. Observed here in its natural habitat.",
+   "voice": "A middle-aged British man with a hushed, warm documentary narration voice, speaking softly as if not to disturb a wild animal, slightly amused.",
+   "style": "Hushed nature-documentary narration, warm and slow, slightly amused, as if not to disturb the animal.",
+   "seed": 23
+  },
+  {
+   "id": "d4__qd__s11",
+   "text": "Yes, it changes color. Yes, the tentacles move.",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Casual and a little proud, answering a question he gets all the time.",
+   "seed": 11
+  },
+  {
+   "id": "d4__qd__s23",
+   "text": "Yes, it changes color. Yes, the tentacles move.",
+   "voice": "A man in his early twenties with a bright, playful American voice, talking casually to friends while gaming. Natural, dry humor, not an announcer.",
+   "style": "Casual and a little proud, answering a question he gets all the time.",
+   "seed": 23
+  }
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "id": "hearth",
+ "duration": 13.4,
+ "theme": {
+  "key": "hearth",
+  "ink": "#FFFFFF",
+  "accent": "#FFB347",
+  "accent2": "#E8742A",
+  "display": "'Z Bricolage'",
+  "body": "'Z Bricolage'",
+  "grain": 0.05,
+  "vignette": 0.35
+ },
+ "shots": [
+  {
+   "id": "s00",
+   "from": 0.0,
+   "to": 0.14,
+   "kind": "image",
+   "src": "build/img/hearth_woman_squint.png",
+   "grade": "brightness(0.16) sepia(0.5)",
+   "class": "GENERATED_STILL",
+   "license": "FLUX.2 klein 4B output (Apache-2.0 model)",
+   "note": "lights-off beat before the switch"
+  },
+  {
+   "id": "s01",
+   "from": 0.14,
+   "to": 1.4,
+   "inFx": "blowout",
+   "inDur": 0.3,
+   "parallax": {
+    "image": "build/img/hearth_woman_squint.png",
+    "depth": "build/img/hearth_woman_squint_depth.png",
+    "cam": {
+     "zoom": [
+      1.04,
+      1.13
+     ],
+     "push": [
+      0.0,
+      0.1
+     ],
+     "dx": [
+      0.0,
+      0.008
+     ],
+     "focus": 0.55,
+     "ease": "out",
+     "shake": 0.0015
+    }
+   },
+   "class": "GENERATED_STILL+2.5D",
+   "license": "FLUX.2 klein 4B output (Apache-2.0 model)",
+   "note": "fictional adult; harsh overhead light reaction"
+  },
+  {
+   "id": "s02",
+   "from": 1.4,
+   "to": 2.5,
+   "inFx": "punch",
+   "inDur": 0.25,
+   "parallax": {
+    "image": "src/store/zorev-hearth-charcoal-studio.jpg",
+    "depth": "src/store/zorev-hearth-charcoal-studio_depth.png",
+    "cam": {
+     "zoom": [
+      1.1,
+      1.22
+     ],
+     "push": [
+      0.0,
+      0.1
+     ],
+     "dx": [
+      0.0,
+      -0.01
+     ],
+     "focus": 0.6,
+     "ease": "out"
+    },
+    "crop": [
+     0.5,
+     0.45
+    ]
+   },
+   "class": "ANIMATED_STILL (real product photo)",
+   "license": "Shopify product media",
+   "note": "real lit mist photo, camera move only"
+  },
+  {
+   "id": "s03",
+   "from": 2.5,
+   "to": 4.7,
+   "inFx": "fade",
+   "inDur": 0.12,
+   "parallax": {
+    "image": "build/comp/hearth_room_flat.png",
+    "depth": "build/comp/hearth_room_flat_depth.png",
+    "cam": {
+     "zoom": [
+      1.06,
+      1.14
+     ],
+     "push": [
+      0.0,
+      0.16
+     ],
+     "dx": [
+      0.012,
+      -0.004
+     ],
+     "focus": 0.5,
+     "ease": "inout"
+    },
+    "particles": {
+     "n": 60,
+     "color": [
+      255,
+      196,
+      140
+     ],
+     "size": [
+      1.2,
+      3.6
+     ],
+     "speed": 0.015,
+     "alpha": 0.35,
+     "seed": 4
+    }
+   },
+   "class": "COMPOSITED_STILL+2.5D",
+   "license": "AI room (FLUX.2 klein) + Shopify product cut-out",
+   "note": "real Hearth cut-out on generated coffee table"
+  },
+  {
+   "id": "s04",
+   "from": 4.7,
+   "to": 6.3,
+   "inFx": "whip",
+   "inDur": 0.18,
+   "kind": "image",
+   "src": "src/store/hearth-flame-diffuser-light-colors.jpg",
+   "kb": {
+    "s": [
+     1.18,
+     1.08
+    ],
+    "y": [
+     -40,
+     40
+    ]
+   },
+   "objectPosition": "22% 50%",
+   "class": "ANIMATED_STILL (real product photo)",
+   "license": "Shopify product media"
+  },
+  {
+   "id": "s05",
+   "from": 6.3,
+   "to": 8.2,
+   "inFx": "fade",
+   "inDur": 0.15,
+   "parallax": {
+    "image": "build/img/hearth_woman_cozy.png",
+    "depth": "build/img/hearth_woman_cozy_depth.png",
+    "cam": {
+     "zoom": [
+      1.05,
+      1.12
+     ],
+     "push": [
+      0.0,
+      0.1
+     ],
+     "dx": [
+      -0.006,
+      0.006
+     ],
+     "focus": 0.55,
+     "ease": "inout"
+    },
+    "particles": {
+     "n": 40,
+     "color": [
+      255,
+      190,
+      130
+     ],
+     "size": [
+      1.2,
+      3.0
+     ],
+     "speed": 0.012,
+     "alpha": 0.3,
+     "seed": 9
+    }
+   },
+   "class": "GENERATED_STILL+2.5D",
+   "license": "FLUX.2 klein 4B reference edit of s01 (same fictional adult)"
+  },
+  {
+   "id": "s06",
+   "from": 8.2,
+   "to": 10.8,
+   "inFx": "fade",
+   "inDur": 0.15,
+   "parallax": {
+    "image": "build/comp/hearth_room_flat.png",
+    "depth": "build/comp/hearth_room_flat_depth.png",
+    "cam": {
+     "zoom": [
+      1.3,
+      1.42
+     ],
+     "push": [
+      0.05,
+      0.12
+     ],
+     "dx": [
+      -0.006,
+      0.006
+     ],
+     "focus": 0.62,
+     "ease": "inout"
+    },
+    "crop": [
+     0.5,
+     0.62
+    ]
+   },
+   "class": "COMPOSITED_STILL+2.5D",
+   "license": "AI room + Shopify product cut-out"
+  }
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "wav": "build/voice/final/h1.wav",
+   "at": 0.36,
+   "text": "No. Absolutely not.",
+   "who": "HER",
+   "space": "room",
+   "capy": 1080,
+   "hi": [
+    "absolutely"
+   ]
+  },
+  {
+   "id": "h2",
+   "wav": "build/voice/final/h2.wav",
+   "at": 2.62,
+   "text": "Much better.",
+   "who": "HER",
+   "space": "room",
+   "capy": 1080,
+   "hi": [
+    "better"
+   ]
+  },
+  {
+   "id": "h3",
+   "wav": "build/voice/final/h3.wav",
+   "at": 6.5,
+   "text": "The big light is banned.",
+   "who": "HER",
+   "space": "room",
+   "capy": 1080,
+   "hi": [
+    "banned"
+   ]
+  }
+ ],
+ "hooks": [
+  {
+   "from": 0.14,
+   "to": 1.4,
+   "text": "someone turned on the big light",
+   "y": 300,
+   "size": 64
+  }
+ ],
+ "chips": [
+  {
+   "from": 3.2,
+   "to": 4.6,
+   "text": "Cool mist + warm light · no real flame"
+  },
+  {
+   "from": 4.8,
+   "to": 6.2,
+   "text": "Flame orange → blue & purple"
+  },
+  {
+   "from": 8.4,
+   "to": 10.7,
+   "text": "Timer 2–8 h · remote · auto shut-off"
+  }
+ ],
+ "flashes": [
+  {
+   "at": 1.38,
+   "dur": 0.2,
+   "color": "#FF9A3C",
+   "peak": 0.35
+  }
+ ],
+ "tags": [
+  {
+   "from": 0.14,
+   "to": 1.4,
+   "text": "AI-generated person"
+  },
+  {
+   "from": 6.3,
+   "to": 8.2,
+   "text": "AI-generated person"
+  }
+ ],
+ "sfx": [
+  {
+   "src": "build/sfx/switch_on.wav",
+   "at": 0.1,
+   "gain": -2
+  },
+  {
+   "src": "build/sfx/hum.wav",
+   "at": 0.14,
+   "gain": -16,
+   "dur": 1.24,
+   "fade_out": 0.05
+  },
+  {
+   "src": "build/sfx/switch_off.wav",
+   "at": 1.34,
+   "gain": -3
+  },
+  {
+   "src": "build/sfx/impact.wav",
+   "at": 1.4,
+   "gain": -14
+  },
+  {
+   "src": "build/sfx/whoosh_up.wav",
+   "at": 4.55,
+   "gain": -16
+  }
+ ],
+ "ambience": [
+  {
+   "src": "build/sfx/room_warm.wav",
+   "from": 0,
+   "to": 13.4,
+   "gain": -14
+  }
+ ],
+ "music": {
+  "src": "build/music/hearth.wav",
+  "at": 1.4,
+  "gain": -15,
+  "duck": -9,
+  "fade_in": 0.12,
+  "fade_out": 0.6,
+  "levels": [
+   [
+    10.8,
+    13.4,
+    2,
+    0.4
+   ]
+  ]
+ },
+ "end": {
+  "from": 10.8,
+  "name": "Hearth",
+  "sub": "Flame Mist Diffuser",
+  "price": "$59.99",
+  "cta": "Shop zorev.org",
+  "offer": "Free US shipping on orders $50+",
+  "product": "build/comp/hearth_end_fg.png",
+  "bg": "build/comp/hearth_end_bg.png",
+  "disclosure": "AI-generated people & voices · real product photos"
+ },
+ "thumb": {
+  "src": "build/img/hearth_woman_squint.png",
+  "title": "the big light is banned",
+  "hi": [
+   "banned"
+  ]
+ }
+}

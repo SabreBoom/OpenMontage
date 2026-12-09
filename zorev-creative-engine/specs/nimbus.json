@@ -1,0 +1,266 @@
+{
+ "id": "nimbus",
+ "duration": 13.0,
+ "theme": {
+  "key": "nimbus",
+  "ink": "#EAF4FF",
+  "accent": "#9CC9FF",
+  "accent2": "#FFFFFF",
+  "display": "'Z Quicksand'",
+  "body": "'Z Quicksand'",
+  "grain": 0.03,
+  "vignette": 0.3
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "from": 0.0,
+   "to": 1.9,
+   "kind": "video",
+   "src": "build/shots/nimbus_water.mp4",
+   "start": 0.0,
+   "class": "GENERATED_MOTION (Blender, own procedural scene)",
+   "license": "Own work (blender/water_macro.py, Blender GPL tool, output owned)",
+   "note": "abstract macro water, not the product"
+  },
+  {
+   "id": "s02",
+   "from": 1.9,
+   "to": 3.7,
+   "inFx": "fade",
+   "inDur": 0.12,
+   "parallax": {
+    "image": "src/store/zorev-nimbus-charcoal-studio.jpg",
+    "depth": "src/store/zorev-nimbus-charcoal-studio_depth.png",
+    "cam": {
+     "zoom": [
+      1.12,
+      1.24
+     ],
+     "push": [
+      0.0,
+      0.1
+     ],
+     "dx": [
+      0.0,
+      0.006
+     ],
+     "focus": 0.6,
+     "ease": "out"
+    },
+    "crop": [
+     0.5,
+     0.4
+    ]
+   },
+   "class": "ANIMATED_STILL (real product photo)",
+   "license": "Shopify product media"
+  },
+  {
+   "id": "s03",
+   "from": 3.7,
+   "to": 6.3,
+   "inFx": "fade",
+   "inDur": 0.2,
+   "parallax": {
+    "image": "build/comp/nimbus_room_flat.png",
+    "depth": "build/comp/nimbus_room_flat_depth.png",
+    "cam": {
+     "zoom": [
+      1.05,
+      1.13
+     ],
+     "push": [
+      0.0,
+      0.14
+     ],
+     "dx": [
+      0.01,
+      -0.004
+     ],
+     "focus": 0.55,
+     "ease": "inout"
+    },
+    "particles": {
+     "n": 30,
+     "color": [
+      180,
+      210,
+      255
+     ],
+     "size": [
+      1.0,
+      2.6
+     ],
+     "speed": 0.01,
+     "alpha": 0.25,
+     "seed": 21
+    }
+   },
+   "class": "COMPOSITED_STILL+2.5D",
+   "license": "AI room + Shopify product cut-out"
+  },
+  {
+   "id": "s04",
+   "from": 6.3,
+   "to": 8.1,
+   "inFx": "fade",
+   "inDur": 0.2,
+   "parallax": {
+    "image": "build/img/nimbus_woman_rest.png",
+    "depth": "build/img/nimbus_woman_rest_depth.png",
+    "cam": {
+     "zoom": [
+      1.05,
+      1.1
+     ],
+     "push": [
+      0.0,
+      0.08
+     ],
+     "dx": [
+      0.004,
+      -0.004
+     ],
+     "focus": 0.55
+    }
+   },
+   "class": "GENERATED_STILL+2.5D",
+   "license": "FLUX.2 klein 4B output",
+   "note": "fictional adult, eyes closed, no speech"
+  },
+  {
+   "id": "s05",
+   "from": 8.1,
+   "to": 9.7,
+   "inFx": "fade",
+   "inDur": 0.15,
+   "kind": "image",
+   "src": "src/store/nimbus-rain-cloud-diffuser-studio.jpg",
+   "kb": {
+    "s": [
+     1.1,
+     1.18
+    ]
+   },
+   "objectPosition": "72% 50%",
+   "class": "ANIMATED_STILL (real product photo)",
+   "license": "Shopify product media"
+  },
+  {
+   "id": "s07",
+   "from": 11.5,
+   "to": 13.0,
+   "inFx": "fade",
+   "inDur": 0.2,
+   "kind": "video",
+   "src": "build/shots/nimbus_water.mp4",
+   "start": 0.5,
+   "class": "GENERATED_MOTION (Blender)",
+   "license": "Own work",
+   "note": "ends on the opening frame so the video loops cleanly"
+  }
+ ],
+ "lines": [
+  {
+   "id": "b1",
+   "wav": "build/voice/final/b1.wav",
+   "at": 0.25,
+   "text": "Turn your sound up for this.",
+   "who": "HER",
+   "space": "whisper",
+   "capy": 900
+  },
+  {
+   "id": "b2",
+   "wav": "build/voice/final/b2.wav",
+   "at": 4.0,
+   "text": "It's a rain cloud. On my nightstand.",
+   "who": "HER",
+   "space": "whisper",
+   "capy": 900
+  }
+ ],
+ "chips": [
+  {
+   "from": 8.2,
+   "to": 9.6,
+   "text": "rain effect · 7 colors · humidifier + aroma"
+  }
+ ],
+ "tags": [
+  {
+   "from": 6.3,
+   "to": 8.1,
+   "text": "AI-generated person"
+  }
+ ],
+ "sfx": [
+  {
+   "src": "build/sfx/drop_single.wav",
+   "at": 0.17,
+   "gain": -6
+  },
+  {
+   "src": "build/sfx/drop_single.wav",
+   "at": 0.84,
+   "gain": -9
+  },
+  {
+   "src": "build/sfx/drop_single.wav",
+   "at": 1.5,
+   "gain": -8
+  },
+  {
+   "src": "build/sfx/drop_single.wav",
+   "at": 11.87,
+   "gain": -9
+  },
+  {
+   "src": "build/sfx/drop_single.wav",
+   "at": 12.53,
+   "gain": -8
+  }
+ ],
+ "ambience": [
+  {
+   "src": "build/sfx/drip_bed.wav",
+   "from": 1.6,
+   "to": 11.6,
+   "gain": -9,
+   "fade_in": 0.4,
+   "fade_out": 0.6
+  },
+  {
+   "src": "build/sfx/room_cool.wav",
+   "from": 0,
+   "to": 13.0,
+   "gain": -20
+  }
+ ],
+ "music": {
+  "src": "build/music/nimbus.wav",
+  "at": 1.9,
+  "gain": -21,
+  "duck": -6,
+  "fade_in": 1.0,
+  "fade_out": 1.2,
+  "to": 11.6
+ },
+ "end": {
+  "from": 9.7,
+  "name": "nimbus",
+  "sub": "rain cloud diffuser",
+  "price": "$54.99",
+  "cta": "zorev.org",
+  "offer": "Free US shipping on orders $50+",
+  "product": "build/comp/nimbus_end_fg.png",
+  "bg": "build/comp/nimbus_end_bg.png",
+  "disclosure": "AI-generated person & voice · sound design added"
+ },
+ "thumb": {
+  "src": "src/store/zorev-nimbus-charcoal-studio.jpg",
+  "title": "turn your sound up",
+  "hi": []
+ }
+}

@@ -1,0 +1,383 @@
+{
+ "id": "nova",
+ "duration": 14.4,
+ "theme": {
+  "key": "nova",
+  "ink": "#F3EEDF",
+  "accent": "#E9C46A",
+  "accent2": "#8FA8FF",
+  "display": "'Z InstrumentSerif'",
+  "body": "'Z InstrumentSerif'",
+  "mono": "'Z DMMono'",
+  "grain": 0.06,
+  "vignette": 0.4
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "from": 0.0,
+   "to": 1.8,
+   "kind": "image",
+   "src": "src/store/nova-planetarium-projector-galaxy-room.jpg",
+   "kb": {
+    "s": [
+     1.16,
+     1.22
+    ],
+    "r": [
+     -1.5,
+     1.0
+    ],
+    "ease": "linear"
+   },
+   "objectPosition": "45% 50%",
+   "class": "ANIMATED_STILL (real product photo)",
+   "license": "Shopify product media",
+   "note": "store projection example; slow rotation mirrors the stated rotating projection"
+  },
+  {
+   "id": "s02",
+   "from": 1.8,
+   "to": 3.0,
+   "inFx": "whip",
+   "inDur": 0.15,
+   "parallax": {
+    "image": "build/img/nova_bedroom_day.png",
+    "depth": "build/img/nova_bedroom_day_depth.png",
+    "cam": {
+     "zoom": [
+      1.06,
+      1.1
+     ],
+     "push": [
+      0.0,
+      0.06
+     ],
+     "dx": [
+      0.0,
+      0.01
+     ],
+     "focus": 0.5,
+     "ease": "linear"
+    },
+    "grade": [
+     {
+      "t": 0,
+      "exposure": 0.1,
+      "temp": 0.1
+     },
+     {
+      "t": 0.45,
+      "exposure": -0.3,
+      "temp": 0.9,
+      "sat": 1.1
+     },
+     {
+      "t": 1.0,
+      "exposure": -2.4,
+      "temp": -1.2,
+      "sat": 0.7
+     }
+    ]
+   },
+   "class": "GENERATED_STILL+2.5D",
+   "license": "FLUX.2 klein 4B output",
+   "note": "day-to-midnight time-lapse by relighting the same room"
+  },
+  {
+   "id": "s03",
+   "from": 3.0,
+   "to": 3.45,
+   "parallax": {
+    "image": "build/comp/nova_room_flat.png",
+    "depth": "build/comp/nova_room_flat_depth.png",
+    "cam": {
+     "zoom": [
+      1.1,
+      1.14
+     ],
+     "push": [
+      0.0,
+      0.04
+     ],
+     "focus": 0.6
+    }
+   },
+   "class": "COMPOSITED_STILL+2.5D",
+   "license": "AI room + Shopify product cut-out",
+   "note": "real Nova on the nightstand; ceiling left dark (no fake projection)"
+  },
+  {
+   "id": "s04",
+   "from": 3.45,
+   "to": 5.8,
+   "inFx": "flash",
+   "kind": "image",
+   "src": "src/store/nova-planetarium-projector-galaxy-room.jpg",
+   "kb": {
+    "s": [
+     1.3,
+     1.4
+    ],
+    "r": [
+     2.0,
+     6.0
+    ],
+    "ease": "linear"
+   },
+   "objectPosition": "60% 40%",
+   "class": "ANIMATED_STILL (real product photo)",
+   "license": "Shopify product media"
+  },
+  {
+   "id": "s05",
+   "from": 5.8,
+   "to": 8.3,
+   "inFx": "fade",
+   "inDur": 0.15,
+   "parallax": {
+    "image": "build/img/nova_man_lookup.png",
+    "depth": "build/img/nova_man_lookup_depth.png",
+    "cam": {
+     "zoom": [
+      1.05,
+      1.13
+     ],
+     "push": [
+      0.0,
+      0.12
+     ],
+     "dy": [
+      0.0,
+      -0.006
+     ],
+     "focus": 0.55,
+     "ease": "inout"
+    },
+    "particles": {
+     "n": 50,
+     "color": [
+      200,
+      210,
+      255
+     ],
+     "size": [
+      1.0,
+      2.6
+     ],
+     "speed": 0.008,
+     "alpha": 0.35,
+     "seed": 13
+    }
+   },
+   "class": "GENERATED_STILL+2.5D",
+   "license": "FLUX.2 klein 4B output",
+   "note": "fictional adult reaction; no lip movement shown"
+  },
+  {
+   "id": "s06",
+   "from": 8.3,
+   "to": 10.0,
+   "inFx": "whipUp",
+   "inDur": 0.16,
+   "kind": "image",
+   "src": "src/store/9fb8d246-3934-4409-853e-f0afcddc4f4e.jpg",
+   "kb": {
+    "s": [
+     1.05,
+     1.12
+    ]
+   },
+   "objectPosition": "62% 50%",
+   "class": "ANIMATED_STILL (real product photo)",
+   "license": "Shopify product media"
+  },
+  {
+   "id": "s07",
+   "from": 10.0,
+   "to": 11.8,
+   "inFx": "fade",
+   "inDur": 0.12,
+   "parallax": {
+    "image": "src/store/zorev-nova-black-charcoal-studio.jpg",
+    "depth": "src/store/zorev-nova-black-charcoal-studio_depth.png",
+    "cam": {
+     "zoom": [
+      1.08,
+      1.16
+     ],
+     "push": [
+      0.0,
+      0.08
+     ],
+     "dx": [
+      0.01,
+      -0.01
+     ],
+     "focus": 0.6
+    }
+   },
+   "class": "ANIMATED_STILL (real product photo)",
+   "license": "Shopify product media"
+  }
+ ],
+ "lines": [
+  {
+   "id": "n1",
+   "wav": "build/voice/final/n1.wav",
+   "at": 0.15,
+   "text": "Why does my room look like this at midnight?",
+   "who": "HIM",
+   "space": "bedroom",
+   "capy": 420,
+   "hi": [
+    "midnight"
+   ]
+  },
+  {
+   "id": "n2",
+   "wav": "build/voice/final/n2.wav",
+   "at": 3.95,
+   "text": "Wait... it's moving.",
+   "who": "HIM",
+   "space": "bedroom",
+   "capy": 420,
+   "hi": [
+    "moving"
+   ]
+  },
+  {
+   "id": "n3",
+   "wav": "build/voice/final/n3.wav",
+   "at": 6.05,
+   "text": "Thirteen different skies. I've only tried four.",
+   "who": "HIM",
+   "space": "bedroom",
+   "capy": 420,
+   "hi": [
+    "thirteen"
+   ]
+  }
+ ],
+ "stamps": [
+  {
+   "from": 0.0,
+   "to": 1.8,
+   "times": [
+    "11:59 PM"
+   ]
+  },
+  {
+   "from": 1.8,
+   "to": 3.0,
+   "times": [
+    "6:02 PM",
+    "7:41 PM",
+    "9:16 PM",
+    "10:47 PM",
+    "11:58 PM"
+   ]
+  }
+ ],
+ "chips": [
+  {
+   "from": 4.3,
+   "to": 5.7,
+   "text": "rotating projection"
+  },
+  {
+   "from": 8.5,
+   "to": 9.9,
+   "text": "13 projection discs"
+  },
+  {
+   "from": 10.2,
+   "to": 11.7,
+   "text": "adjustable focus"
+  }
+ ],
+ "flashes": [
+  {
+   "at": 3.44,
+   "dur": 0.25,
+   "color": "#C9D4FF",
+   "peak": 0.45
+  }
+ ],
+ "tags": [
+  {
+   "from": 5.8,
+   "to": 8.3,
+   "text": "AI-generated person"
+  }
+ ],
+ "sfx": [
+  {
+   "src": "build/sfx/whoosh_down.wav",
+   "at": 1.7,
+   "gain": -14
+  },
+  {
+   "src": "build/sfx/tape_stop.wav",
+   "at": 2.7,
+   "gain": -24
+  },
+  {
+   "src": "build/sfx/switch_on.wav",
+   "at": 3.05,
+   "gain": -6
+  },
+  {
+   "src": "build/sfx/sparkle_low.wav",
+   "at": 3.45,
+   "gain": -14
+  },
+  {
+   "src": "build/sfx/whoosh_up.wav",
+   "at": 8.22,
+   "gain": -18
+  }
+ ],
+ "ambience": [
+  {
+   "src": "build/sfx/room_cool.wav",
+   "from": 0,
+   "to": 14.4,
+   "gain": -16
+  }
+ ],
+ "music": {
+  "src": "build/music/nova.wav",
+  "at": 0.0,
+  "gain": -17,
+  "duck": -10,
+  "fade_in": 0.3,
+  "fade_out": 0.7,
+  "levels": [
+   [
+    1.8,
+    3.0,
+    -8,
+    0.15
+   ]
+  ]
+ },
+ "end": {
+  "from": 11.8,
+  "name": "Nova",
+  "sub": "Home Planetarium Projector",
+  "price": "$59.99",
+  "cta": "zorev.org",
+  "offer": "Free US shipping on orders $50+",
+  "product": "build/comp/nova_end_fg.png",
+  "bg": "build/comp/nova_end_bg.png",
+  "disclosure": "AI-generated people & voices · real product photos"
+ },
+ "thumb": {
+  "src": "src/store/nova-planetarium-projector-galaxy-room.jpg",
+  "title": "my room after midnight",
+  "hi": [
+   "midnight"
+  ]
+ }
+}
