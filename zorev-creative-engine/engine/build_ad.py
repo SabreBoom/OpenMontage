@@ -110,6 +110,17 @@ def render(spec, props, mode):
     return raw
 
 
+def thumb(spec, props, name):
+    """Cover image (first-frame quality) from the spec's 'thumb' block: out/<name>-THUMB.png"""
+    if not props.get('thumb'):
+        return None
+    pj = os.path.join(CE, 'build', spec['id'], 'props_thumb.json'); json.dump(props, open(pj, 'w'))
+    out = os.path.join(CE, 'out', f'{name}-THUMB.png'); os.makedirs(os.path.dirname(out), exist_ok=True)
+    sh(['npx', 'remotion', 'still', 'src/index.ts', 'ZorevThumb', out, f'--props={pj}', '--frame=20', '--log=error'], cwd=EDIT)
+    print('  thumb', out, flush=True)
+    return out
+
+
 def finalize(spec, raw, master, name):
     out = os.path.join(CE, 'out', f'{name}.mp4'); os.makedirs(os.path.dirname(out), exist_ok=True)
     sh(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-i', master, '-map', '0:v:0', '-map', '1:a:0',
@@ -169,6 +180,8 @@ def build(spec_path, mode=None, name=None, only_shots=False, variant=None):
     raw = render(spec, staged, mode)
     if mode == 'final':
         finalize(spec, raw, snd['master'], name or f"ZOREV-{spec['id'].upper()}-ORIGINAL")
+        if os.environ.get('CE_THUMB', '1') == '1' and not variant:
+            thumb(spec, staged, name or f"ZOREV-{spec['id'].upper()}-ORIGINAL")
     else:
         prev = os.path.join(CE, 'previews', f"{spec['id']}_preview.mp4"); os.makedirs(os.path.dirname(prev), exist_ok=True)
         sh(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-i', snd['master'], '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy', '-c:a', 'aac', '-shortest', prev])

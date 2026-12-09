@@ -399,7 +399,8 @@
   "title": "the big light is banned",
   "hi": [
    "banned"
-  ]
+  ],
+  "ai": true
  },
  "variants": {
   "hookA": {

@@ -10,6 +10,6 @@ export const Root: React.FC = () => (
   <>
     <Composition id="ZorevOriginal" component={Ad} fps={30} width={1080} height={1920} durationInFrames={90} defaultProps={empty}
       calculateMetadata={({props}) => ({durationInFrames: Math.round((props as AdProps).duration * 30)})} />
-    <Composition id="ZorevThumb" component={Thumb} fps={30} width={1080} height={1920} durationInFrames={1} defaultProps={empty as any} />
+    <Composition id="ZorevThumb" component={Thumb} fps={30} width={1080} height={1920} durationInFrames={30} defaultProps={empty as any} />
   </>
 );

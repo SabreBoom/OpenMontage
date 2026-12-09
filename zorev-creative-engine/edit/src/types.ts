@@ -15,4 +15,4 @@ export type End = {from: number; to?: number; name: string; sub: string; price: 
 export type Theme = {key: 'hearth' | 'nova' | 'nimbus' | 'medusa'; ink: string; accent: string; accent2: string; display: string; body: string;
   mono?: string; grain: number; vignette: number};
 export type AdProps = {id: string; duration: number; theme: Theme; shots: Shot[]; captions: Caption[]; chips: Chip[]; toasts?: Toast[];
-  stamps?: Stamp[]; flashes?: Flash[]; tags?: Tag[]; hooks?: Hook[]; end: End; audio?: string; thumb?: {src: string; title: string; hi?: string[]}};
+  stamps?: Stamp[]; flashes?: Flash[]; tags?: Tag[]; hooks?: Hook[]; end: End; audio?: string; thumb?: {src: string; title: string; hi?: string[]; ai?: boolean}};
