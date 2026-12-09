@@ -87,7 +87,7 @@
     1.16
    ],
    "grade": "sepia(0.35) hue-rotate(175deg) saturate(1.5) brightness(0.72) contrast(1.15)",
-   "class": "LICENSED_HUMAN_MOTION",
+   "class": "LICENSED_STOCK_MOTION",
    "license": "Mixkit Stock Video Free License (videoFree) #110",
    "note": "generic macro water drops (not the product)"
   },
@@ -212,7 +212,7 @@
    "inFx": "fade",
    "inDur": 0.4,
    "grade": "sepia(0.35) hue-rotate(175deg) saturate(1.4) brightness(0.7) contrast(1.15)",
-   "class": "LICENSED_HUMAN_MOTION",
+   "class": "LICENSED_STOCK_MOTION",
    "license": "Mixkit Stock Video Free License (videoFree) #106",
    "note": "generic macro water (not the product)"
   },

@@ -56,11 +56,13 @@ for ad in ADS:
                 vid = os.path.basename(s).split('.')[0]
                 rec = lic.get(f'video:{vid}', {})
                 stock.setdefault(vid, {'id': vid, 'kind': 'video', 'title': rec.get('title', ''), 'page': rec.get('page'),
-                                       'licence_attr': rec.get('license_attr'), 'checked': rec.get('checked'), 'ads': set()})['ads'].add(ad)
+                                       'licence_attr': rec.get('license_attr'), 'checked': rec.get('checked'),
+                                       'method': rec.get('method', 'checked at download'), 'ads': set()})['ads'].add(ad)
 for kind, i, ad in sorted(seen):
     rec = lic.get(f'{kind}:{i}', {})
     stock.setdefault(f'{kind}:{i}', {'id': i, 'kind': kind, 'title': rec.get('title', ''), 'page': rec.get('page') or rec.get('license_source'),
-                                     'licence_attr': rec.get('license_attr'), 'checked': rec.get('checked'), 'ads': set()})['ads'].add(ad)
+                                     'licence_attr': rec.get('license_attr'), 'checked': rec.get('checked'),
+                                       'method': rec.get('method', 'checked at download'), 'ads': set()})['ads'].add(ad)
 for v in stock.values():
     v['ads'] = sorted(v['ads'])
     v['status'] = 'OK' if v['licence_attr'] and ('Free' in str(v['licence_attr']) or 'sfxFree' in str(v['licence_attr'])) else 'CHECK'
@@ -80,14 +82,18 @@ data = {'generated': '2026-12-09', 'shots': rows, 'stock_mixkit': sorted(stock.v
 json.dump(data, open(f'{OUT}/license-manifest.json', 'w'), indent=1, ensure_ascii=False)
 
 md = ['# ZOREV V3 — asset licence manifest', '', 'Generated 2026-12-09. Every shot is classed as AUTHENTIC_PRODUCT_MOTION, LICENSED_HUMAN_MOTION, GENERATED_STILL, '
-      'GENERATED_MOTION, COMPOSITED_STILL, ANIMATED_STILL or GRAPHIC_ASSET. No AUTHENTIC_PRODUCT_MOTION or GENERATED_MOTION exists: Shopify holds no product video, '
-      'so product motion is camera movement on real stills only.', '',
+      'GENERATED_MOTION, COMPOSITED_STILL, ANIMATED_STILL or GRAPHIC_ASSET, plus LICENSED_STOCK_MOTION for licensed stock footage with no people in it '
+      '(the two Nimbus water close-ups). No AUTHENTIC_PRODUCT_MOTION or GENERATED_MOTION exists: Shopify holds no product video, '
+      'so product motion is camera movement on real stills only. Every Mixkit clip was checked for the Free licence on its item page; '
+      'six clips whose first record was lost from the licence log were re-checked with `bin/mk_verify.py` ("How" column).', '',
       '## Shots', '', '| Ad | Shot | Class | Source | Licence | Note |', '|---|---|---|---|---|---|']
 for r in rows:
     md.append(f"| {r['ad']} | {r['shot']} | {r['class']} | {'<br>'.join(r['sources'])} | {r['licence']} | {r['note']} |")
-md += ['', '## Mixkit items (licence read on the item page at download)', '', '| Kind | ID | Title | Licence attribute | Checked | Used in | Status |', '|---|---|---|---|---|---|---|']
+md += ['', '## Mixkit items (licence read on Mixkit\'s own pages)', '', '| Kind | ID | Title | Licence attribute | Checked (UTC) | How | Used in | Status |',
+       '|---|---|---|---|---|---|---|---|']
 for v in data['stock_mixkit']:
-    md.append(f"| {v['kind']} | {v['id']} | {v['title'].replace(' - Free Stock Video','')[:60]} | {v['licence_attr']} | {v['checked']} | {', '.join(v['ads'])} | {v['status']} |")
+    md.append(f"| {v['kind']} | {v['id']} | {v['title'].replace(' - Free Stock Video','')[:60]} | {v['licence_attr']} | {v['checked']} | {v['method']} | "
+              f"{', '.join(v['ads'])} | {v['status']} |")
 md += ['', 'Clips that showed the Mixkit *Restricted* licence (48578, 47986, 5398, 14648, 12942, 45984, 45983, 36425) were rejected and not used.', '',
        '## Canva AI images', '', '| File | Canva media id | What | Status |', '|---|---|---|---|']
 for c in canva:
