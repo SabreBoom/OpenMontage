@@ -20,6 +20,7 @@ engine/endcards.py
 engine/imagegen.py
 engine/make_fx.py
 engine/mix.py
+engine/package.py
 engine/parallax.py
 engine/prep_assets.py
 engine/qa.py
