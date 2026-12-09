@@ -6,7 +6,7 @@ import glob, json, os, subprocess, sys
 
 CE = '/home/user/ce'
 IMG = f'{CE}/build/img'
-steps = set(sys.argv[1:]) or {'upscale', 'depth', 'relight', 'comps'}
+steps = set(sys.argv[1:]) or {'upscale', 'crops', 'depth', 'relight', 'comps', 'endcards', 'depth2'}
 sys.path.insert(0, f'{CE}/engine')
 
 if 'upscale' in steps:
@@ -25,6 +25,19 @@ if 'upscale' in steps:
         x0, y0 = (im.width - W) // 2, (im.height - H) // 2
         im.crop((x0, y0, x0 + W, y0 + H)).save(final)
         print('upscaled', os.path.basename(final), flush=True)
+
+if 'crops' in steps or 'upscale' in steps:
+    # reframes of finished images, e.g. keep a stray prop out of frame (specs/crops.json: {"jobs": [{"src", "out", "box": [x0,y0,x1,y1] fractions}]})
+    from PIL import Image
+    jobs = json.load(open(f'{CE}/specs/crops.json'))['jobs'] if os.path.exists(f'{CE}/specs/crops.json') else []
+    for j in jobs:
+        src = f"{CE}/{j['src']}"; out = f"{CE}/{j['out']}"
+        if not os.path.exists(src) or (os.path.exists(out) and os.path.getmtime(out) > os.path.getmtime(src)):
+            continue
+        im = Image.open(src).convert('RGB'); W, H = im.size
+        x0, y0, x1, y1 = j['box']
+        im.crop((round(x0 * W), round(y0 * H), round(x1 * W), round(y1 * H))).resize((W, H), Image.LANCZOS).save(out)
+        print('crop', os.path.basename(out), flush=True)
 
 if 'depth' in steps:
     import depth as dp, onnxruntime as ort, cv2, numpy as np
@@ -51,3 +64,9 @@ if 'relight' in steps:
 
 if 'comps' in steps and os.path.exists(f'{CE}/specs/comps.json'):
     subprocess.run([sys.executable, f'{CE}/engine/composite.py', f'{CE}/specs/comps.json'], check=True)
+
+if 'endcards' in steps:
+    subprocess.run([sys.executable, f'{CE}/engine/endcards.py'], check=True)
+
+if 'depth2' in steps:   # depth for composites made above
+    subprocess.run([sys.executable, __file__, 'depth'], check=True)

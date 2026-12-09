@@ -24,11 +24,14 @@ engine/prep_assets.py
 engine/qa.py
 engine/upscale.py
 engine/water2d.py
+specs/comps.json
+specs/crops.json
 specs/hearth.json
 specs/images.json
 specs/medusa.json
 specs/nimbus.json
 specs/nova.json
+specs/relight.json
 sync.sh
 voice/jobs/audition_chatterbox.json
 voice/jobs/audition_qwen_custom.json

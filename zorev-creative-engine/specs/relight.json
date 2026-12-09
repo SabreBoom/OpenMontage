@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "src": "build/img/nova_bedroom_day.png",
+   "out": "build/img/nova_bedroom_night.png",
+   "mode": "night"
+  },
+  {
+   "src": "build/img/hearth_room_warm.png",
+   "out": "build/img/hearth_room_harsh.png",
+   "mode": "harsh"
+  }
+ ]
+}

@@ -148,4 +148,6 @@ if __name__ == '__main__':
         spec = json.load(open(sys.argv[1]))
         for cfg in spec['comps']:
             cfg = dict(cfg)
+            if isinstance(cfg['bg'], str) and not os.path.exists(cfg['bg']):
+                print('skip (no background yet)', cfg['name']); continue
             save(spec['out_dir'], cfg.pop('name'), *place(cfg))
