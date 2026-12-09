@@ -352,7 +352,7 @@
   ],
   "gain_db": -17,
   "fade_in": 0.2,
-  "duck_db": -9,
+  "duck_db": -11,
   "fade_out": 1.6,
   "levels": [
    [

@@ -15,6 +15,8 @@ Shopify was used read-only. $0 spent.
 | Product cut-outs / composites | `/home/user/v3/src/cut/`, `/home/user/v3/build/comp/` (built by `bin/comp3.py`) |
 | Stock + music + SFX | `/home/user/v3/src/mixkit/{video,music,sfx}` with `licenses.json` (licence read on each item page) |
 | Voices | `/home/user/v3/voice/lines/*.wav` from `voice/lines.json` (`bin/tts3.py`) |
+| Editable thumbnail + end-card layouts | Figma file https://www.figma.com/design/6d7TiGcJzml5sJQaxCtcYS (section "ZOREV V3", thumbnail frames 1:2–1:5, end-card frames 1:6–1:9) |
+| Delivery folder | `/home/user/zorev-ad-studio-v3-final/` and `/home/user/zorev-ad-studio-v3-final.zip` (built by `bin/package_v3.py`) |
 
 ## Rebuild
 
@@ -22,8 +24,10 @@ Shopify was used read-only. $0 spent.
 python3 bin/comp3.py                                   # composites, end cards, thumbnail backgrounds
 python3 bin/build_v3.py specs/<ad>.json --render preview
 python3 bin/build_v3.py specs/<ad>.json --render final   # -> out/ZOREV-<AD>-V3-FINAL.mp4
-python3 bin/qa_v3.py specs/hearth.json out/ZOREV-HEARTH-V3-FINAL.mp4 ...
-python3 bin/manifest_v3.py <final folder>
+python3 bin/build_v3.py specs/<ad>.json --remix          # audio-only change: new mix/stems/props, re-mastered onto the final render
+python3 bin/qa_v3.py specs/hearth.json out/ZOREV-HEARTH-V3-FINAL.mp4 ...   # then: cp build/qa_results.json build/qa_results_<ad>.json
+(cd /tmp/rp3 && npx remotion still src/index.ts ZorevV3Thumb /home/user/v3/out/ZOREV-<AD>-V3-THUMB.png --props=/home/user/v3/thumbs/<ad>.json)
+python3 bin/package_v3.py                                # folder + zip (runs manifest_v3.py and qa_report.py)
 ```
 
 ## Facts used (verified in Shopify 2026-12-08)

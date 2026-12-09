@@ -414,6 +414,12 @@ if __name__ == '__main__':
     if '--remaster' in sys.argv:
         print('final', *finalize(sp, f"{ROOT}/renders/{sp.id}_final_raw.mp4"), flush=True)
         sys.exit(0)
+    if '--remix' in sys.argv:  # audio-only change: rebuild mix, stems, props, SRT and manifest (final clips, cached) and re-master onto the existing final render
+        sp.place_lines(); sp.place_shots()
+        props = sp.props(final=True)
+        print('props', props, 'duration', round(sp.duration, 2), 'voice/music', sp.vm, flush=True)
+        print('final', *finalize(sp, f"{ROOT}/renders/{sp.id}_final_raw.mp4"), flush=True)
+        sys.exit(0)
     sp.place_lines(); sp.place_shots()
     mode = sys.argv[sys.argv.index('--render') + 1] if '--render' in sys.argv else None
     props = sp.props(final=(mode == 'final'), safe='--safe' in sys.argv)

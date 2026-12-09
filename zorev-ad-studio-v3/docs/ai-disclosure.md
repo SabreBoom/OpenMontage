@@ -17,7 +17,7 @@ No AI-generated person, face or body appears in any V3 ad.
 
 - Top-left tag during the skit: **DRAMATIZATION**.
 - End card line (26 px, high contrast): **"Dramatization · stock actors · AI-generated voices"**
-  (Nimbus adds "· sound effects added in edit").
+  (Nimbus: "Dramatization · stock actors · AI voices · sound added in edit").
 
 ## What to do when you post or run them
 
