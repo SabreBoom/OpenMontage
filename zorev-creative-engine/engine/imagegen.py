@@ -75,10 +75,12 @@ if __name__ == '__main__':
     budget = float(args.pop(args.index('--budget') + 1)) if '--budget' in args else 1e9
     if '--budget' in args:
         args.remove('--budget')
-    only = set(args)
+    only = set(a for a in args if not a.startswith('--'))
     start = time.time()
     for job in spec['jobs']:
         if only and job['name'] not in only:
+            continue
+        if job.get('optional') and job['name'] not in only and '--all' not in sys.argv:
             continue
         if not job.get('force') and (os.path.exists(os.path.join(out_dir, f"{job['name']}.png")) or
                                      os.path.exists(os.path.join(out_dir, f"{job['name']}_raw.png"))):
