@@ -11,7 +11,7 @@ export type Stamp = {from: number; to: number; times: string[]};
 export type Flash = {at: number; dur: number; color: string; peak?: number};
 export type Tag = {from: number; to: number; text: string};
 export type Hook = {from: number; to: number; text: string; hi?: string[]; y?: number; size?: number; who?: string};
-export type End = {from: number; name: string; sub: string; price: string; offer?: string; cta: string; product: string; bg?: string; disclosure: string};
+export type End = {from: number; to?: number; name: string; sub: string; price: string; offer?: string; cta: string; product: string; bg?: string; disclosure: string};
 export type Theme = {key: 'hearth' | 'nova' | 'nimbus' | 'medusa'; ink: string; accent: string; accent2: string; display: string; body: string;
   mono?: string; grain: number; vignette: number};
 export type AdProps = {id: string; duration: number; theme: Theme; shots: Shot[]; captions: Caption[]; chips: Chip[]; toasts?: Toast[];

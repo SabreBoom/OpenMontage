@@ -1,3 +1,4 @@
+FILES
 audio/synth.py
 blender/water_macro.py
 edit/.gitignore
@@ -22,6 +23,7 @@ engine/parallax.py
 engine/prep_assets.py
 engine/qa.py
 engine/upscale.py
+engine/water2d.py
 specs/hearth.json
 specs/images.json
 specs/medusa.json
@@ -44,4 +46,3 @@ voice/score.py
 voice/setup_voice.sh
 voice/tts_chatterbox.py
 voice/tts_qwen.py
-FILES

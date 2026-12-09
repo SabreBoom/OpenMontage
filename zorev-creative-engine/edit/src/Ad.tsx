@@ -271,6 +271,14 @@ const EndCard: React.FC<{e: End; theme: Theme}> = ({e, theme}) => {
   );
 };
 
+// an end card with a 'to' hands back to the opening shot (seamless loop): it fades out over its last 8 frames
+const EndFade: React.FC<{e: End; children: React.ReactNode}> = ({e, children}) => {
+  const f = useCurrentFrame();
+  const n = e.to ? fr(e.to - e.from) : 0;
+  const o = e.to ? interpolate(f, [n - 8, n], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 1;
+  return <AbsoluteFill style={{opacity: o}}>{children}</AbsoluteFill>;
+};
+
 // ------------------------------------------------------------------ the ad
 export const Ad: React.FC<AdProps> = (p) => {
   const Cap = CapFor[p.theme.key]; const ChipV = ChipFor[p.theme.key];
@@ -288,7 +296,9 @@ export const Ad: React.FC<AdProps> = (p) => {
       {(p.stamps ?? []).map((s, i) => <Sequence key={`s${i}`} from={fr(s.from)} durationInFrames={fr(s.to - s.from)}><StampView s={s} theme={p.theme} /></Sequence>)}
       {(p.toasts ?? []).map((t, i) => <Sequence key={`t${i}`} from={fr(t.from)} durationInFrames={fr(t.to - t.from)}><ToastView t={t} theme={p.theme} /></Sequence>)}
       {(p.tags ?? []).map((t, i) => <Sequence key={`g${i}`} from={fr(t.from)} durationInFrames={fr(t.to - t.from)}><TagView t={t} theme={p.theme} /></Sequence>)}
-      <Sequence from={fr(p.end.from)}><EndCard e={p.end} theme={p.theme} /></Sequence>
+      <Sequence from={fr(p.end.from)} durationInFrames={p.end.to ? fr(p.end.to - p.end.from) : undefined}>
+        <EndFade e={p.end}><EndCard e={p.end} theme={p.theme} /></EndFade>
+      </Sequence>
       {p.audio ? <Audio src={staticFile(p.audio)} /> : null}
     </AbsoluteFill>
   );

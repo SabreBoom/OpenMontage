@@ -26,6 +26,16 @@ def shots(spec):
     """Render every shot that carries a 'parallax' block (skips unchanged ones)."""
     os.makedirs(f'{CE}/build/shots', exist_ok=True)
     for s in spec['shots']:
+        if s.get('water') is not None:            # procedural macro water (engine/water2d.py), cached by its parameters
+            import water2d
+            w = dict(s['water'])
+            out = os.path.join(CE, 'build/shots', w.pop('name', f"{spec['id']}_{s['id']}") + '.mp4')
+            key = hashlib.md5(json.dumps(w, sort_keys=True).encode()).hexdigest()
+            if not (os.path.exists(out) and os.path.exists(out + '.key') and open(out + '.key').read() == key):
+                t0 = time.time(); water2d.render(out, w, int(os.environ.get('CE_WORKERS', '4'))); open(out + '.key', 'w').write(key)
+                print('  water', s['id'], f'{time.time() - t0:.0f}s', flush=True)
+            s['kind'] = 'video'; s['src'] = os.path.relpath(out, CE)
+            continue
         p = s.get('parallax')
         if not p:
             continue
@@ -145,7 +155,7 @@ def build(spec_path, mode=None, name=None, only_shots=False, variant=None):
     srt(caps, os.path.join(work, f"{spec['id']}.srt"))
     keep = ('id', 'duration', 'theme', 'chips', 'toasts', 'stamps', 'flashes', 'tags', 'hooks', 'end', 'thumb')
     props = {k: json.loads(json.dumps(spec[k])) for k in keep if k in spec}
-    props['shots'] = [{k: v for k, v in s.items() if k not in ('parallax', 'pad', 'note', 'class', 'license')} for s in spec['shots']]
+    props['shots'] = [{k: v for k, v in s.items() if k not in ('parallax', 'water', 'pad', 'note', 'class', 'license')} for s in spec['shots']]
     props['captions'] = caps
     props['audio'] = os.path.relpath(snd['mix'], CE)
     props.setdefault('chips', [])

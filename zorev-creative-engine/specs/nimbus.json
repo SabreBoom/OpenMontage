@@ -16,12 +16,31 @@
    "id": "s01",
    "from": 0.0,
    "to": 1.9,
-   "kind": "video",
-   "src": "build/shots/nimbus_water.mp4",
    "start": 0.0,
-   "class": "GENERATED_MOTION (Blender, own procedural scene)",
-   "license": "Own work (blender/water_macro.py, Blender GPL tool, output owned)",
-   "note": "abstract macro water, not the product"
+   "class": "GENERATED_MOTION (procedural, engine/water2d.py)",
+   "license": "Own work (procedural numpy renderer)",
+   "note": "abstract slow-motion macro water, not the product; loops exactly every 2.0 s",
+   "water": {
+    "name": "nimbus_water",
+    "dur": 2.0,
+    "impacts": [
+     {
+      "t": 0.2,
+      "x": -1.0,
+      "z": 62.0
+     },
+     {
+      "t": 0.86,
+      "x": 6.0,
+      "z": 74.0
+     },
+     {
+      "t": 1.52,
+      "x": -7.5,
+      "z": 56.0
+     }
+    ]
+   }
   },
   {
    "id": "s02",
@@ -149,16 +168,33 @@
   },
   {
    "id": "s07",
-   "from": 11.5,
+   "from": 11.2,
    "to": 13.0,
-   "inFx": "fade",
-   "inDur": 0.2,
-   "kind": "video",
-   "src": "build/shots/nimbus_water.mp4",
-   "start": 0.5,
-   "class": "GENERATED_MOTION (Blender)",
-   "license": "Own work",
-   "note": "ends on the opening frame so the video loops cleanly"
+   "start": 0.2,
+   "class": "GENERATED_MOTION (procedural, engine/water2d.py)",
+   "license": "Own work (procedural numpy renderer)",
+   "note": "plays clip 0.2-2.0 s so the last frame hands over to the first frame: the video loops cleanly",
+   "water": {
+    "name": "nimbus_water",
+    "dur": 2.0,
+    "impacts": [
+     {
+      "t": 0.2,
+      "x": -1.0,
+      "z": 62.0
+     },
+     {
+      "t": 0.86,
+      "x": 6.0,
+      "z": 74.0
+     },
+     {
+      "t": 1.52,
+      "x": -7.5,
+      "z": 56.0
+     }
+    ]
+   }
   }
  ],
  "lines": [
@@ -185,7 +221,7 @@
   {
    "from": 8.2,
    "to": 9.6,
-   "text": "rain effect · 7 colors · humidifier + aroma"
+   "text": "rain effect \u00b7 7 colors \u00b7 humidifier + aroma"
   }
  ],
  "tags": [
@@ -220,6 +256,11 @@
    "src": "build/sfx/drop_single.wav",
    "at": 12.53,
    "gain": -8
+  },
+  {
+   "src": "build/sfx/drop_single.wav",
+   "at": 11.21,
+   "gain": -14
   }
  ],
  "ambience": [
@@ -256,7 +297,8 @@
   "offer": "Free US shipping on orders $50+",
   "product": "build/comp/nimbus_end_fg.png",
   "bg": "build/comp/nimbus_end_bg.png",
-  "disclosure": "AI-generated person & voice · sound design added"
+  "disclosure": "AI-generated person & voice \u00b7 sound design added",
+  "to": 11.5
  },
  "thumb": {
   "src": "src/store/zorev-nimbus-charcoal-studio.jpg",
