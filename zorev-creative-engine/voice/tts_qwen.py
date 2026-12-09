@@ -3,7 +3,7 @@
 Modes:
   design  : Qwen3-TTS-12Hz-1.7B-VoiceDesign, voice described in words + delivery instruction per line
   custom  : Qwen3-TTS-12Hz-{0.6B,1.7B}-CustomVoice, built-in speaker + optional instruction
-usage: python3 qwen_tts.py jobs.json OUT_DIR
+usage: python3 tts_qwen.py jobs.json OUT_DIR
 jobs.json: {"mode": "design", "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
             "lines": [{"id": "a1", "text": "...", "voice": "<voice description>", "style": "<delivery>", "seed": 7}]}
 For custom mode each line has "speaker" (e.g. "Aiden") and optional "style".

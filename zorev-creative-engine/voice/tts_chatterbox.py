@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """ZOREV creative engine — Chatterbox Turbo / Nano on CPU (MIT). Every output keeps Resemble's Perth watermark.
 Voices come only from reference clips we have rights to (our own Qwen3-TTS designed voices, or CC0 donations).
-usage: python3 chatterbox_tts.py jobs.json OUT_DIR
+usage: python3 tts_chatterbox.py jobs.json OUT_DIR
 jobs.json: {"nano": false, "lines": [{"id": "a1", "text": "Wait... [chuckle] that's a lamp?", "ref": "ref_maya.wav", "seed": 3}]}
 """
 import json, os, sys, time
