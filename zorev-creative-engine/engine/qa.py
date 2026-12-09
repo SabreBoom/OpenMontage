@@ -88,7 +88,15 @@ def sheet(f, out, ts, W=270):
 
 
 def qa(spec_path, f):
+    variant = None
+    if '#' in spec_path:
+        spec_path, variant = spec_path.split('#', 1)
     spec = json.load(open(spec_path))
+    if variant:
+        sys.path.insert(0, os.path.join(ROOT, 'engine'))
+        from build_ad import apply_variant
+        spec = apply_variant(spec, variant)
+    spec['id'] = os.path.splitext(os.path.basename(f))[0]
     j, v, a = probe(f)
     dur = float(j['format']['duration'])
     res = {'id': spec['id'], 'file': os.path.basename(f), 'size_mb': round(os.path.getsize(f) / 1e6, 2), 'duration_s': round(dur, 3)}
