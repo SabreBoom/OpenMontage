@@ -1,0 +1,149 @@
+{
+ "nano": false,
+ "lines": [
+  {
+   "id": "h1__cb__s3",
+   "text": "No. [sigh] Absolutely not.",
+   "ref": "/home/user/ce/build/voice/audition/ref__jess.wav",
+   "seed": 3
+  },
+  {
+   "id": "h1__cb__s9",
+   "text": "No. [sigh] Absolutely not.",
+   "ref": "/home/user/ce/build/voice/audition/ref__jess.wav",
+   "seed": 9
+  },
+  {
+   "id": "h2__cb__s3",
+   "text": "[sigh] Much better.",
+   "ref": "/home/user/ce/build/voice/audition/ref__jess.wav",
+   "seed": 3
+  },
+  {
+   "id": "h2__cb__s9",
+   "text": "[sigh] Much better.",
+   "ref": "/home/user/ce/build/voice/audition/ref__jess.wav",
+   "seed": 9
+  },
+  {
+   "id": "h3__cb__s3",
+   "text": "The big light is banned. [chuckle]",
+   "ref": "/home/user/ce/build/voice/audition/ref__jess.wav",
+   "seed": 3
+  },
+  {
+   "id": "h3__cb__s9",
+   "text": "The big light is banned. [chuckle]",
+   "ref": "/home/user/ce/build/voice/audition/ref__jess.wav",
+   "seed": 9
+  },
+  {
+   "id": "n1__cb__s3",
+   "text": "Why does my room look like this... at midnight?",
+   "ref": "/home/user/ce/build/voice/audition/ref__dev.wav",
+   "seed": 3
+  },
+  {
+   "id": "n1__cb__s9",
+   "text": "Why does my room look like this... at midnight?",
+   "ref": "/home/user/ce/build/voice/audition/ref__dev.wav",
+   "seed": 9
+  },
+  {
+   "id": "n2__cb__s3",
+   "text": "Wait... [chuckle] it's moving.",
+   "ref": "/home/user/ce/build/voice/audition/ref__dev.wav",
+   "seed": 3
+  },
+  {
+   "id": "n2__cb__s9",
+   "text": "Wait... [chuckle] it's moving.",
+   "ref": "/home/user/ce/build/voice/audition/ref__dev.wav",
+   "seed": 9
+  },
+  {
+   "id": "n3__cb__s3",
+   "text": "Thirteen different skies. [chuckle] I've only tried four.",
+   "ref": "/home/user/ce/build/voice/audition/ref__dev.wav",
+   "seed": 3
+  },
+  {
+   "id": "n3__cb__s9",
+   "text": "Thirteen different skies. [chuckle] I've only tried four.",
+   "ref": "/home/user/ce/build/voice/audition/ref__dev.wav",
+   "seed": 9
+  },
+  {
+   "id": "b1__cb__s3",
+   "text": "Turn your sound up for this.",
+   "ref": "/home/user/ce/build/voice/audition/ref__mira.wav",
+   "seed": 3
+  },
+  {
+   "id": "b1__cb__s9",
+   "text": "Turn your sound up for this.",
+   "ref": "/home/user/ce/build/voice/audition/ref__mira.wav",
+   "seed": 9
+  },
+  {
+   "id": "b2__cb__s3",
+   "text": "It's a rain cloud. [chuckle] On my nightstand.",
+   "ref": "/home/user/ce/build/voice/audition/ref__mira.wav",
+   "seed": 3
+  },
+  {
+   "id": "b2__cb__s9",
+   "text": "It's a rain cloud. [chuckle] On my nightstand.",
+   "ref": "/home/user/ce/build/voice/audition/ref__mira.wav",
+   "seed": 9
+  },
+  {
+   "id": "d1__cb__s3",
+   "text": "Everyone else has a normal desk lamp.",
+   "ref": "/home/user/ce/build/voice/audition/ref__kai.wav",
+   "seed": 3
+  },
+  {
+   "id": "d1__cb__s9",
+   "text": "Everyone else has a normal desk lamp.",
+   "ref": "/home/user/ce/build/voice/audition/ref__kai.wav",
+   "seed": 9
+  },
+  {
+   "id": "d2__cb__s3",
+   "text": "Then there's... mine. [chuckle]",
+   "ref": "/home/user/ce/build/voice/audition/ref__kai.wav",
+   "seed": 3
+  },
+  {
+   "id": "d2__cb__s9",
+   "text": "Then there's... mine. [chuckle]",
+   "ref": "/home/user/ce/build/voice/audition/ref__kai.wav",
+   "seed": 9
+  },
+  {
+   "id": "d3__cb__s3",
+   "text": "The rare desk jellyfish. Observed here... in its natural habitat.",
+   "ref": "/home/user/ce/build/voice/audition/ref__narr.wav",
+   "seed": 3
+  },
+  {
+   "id": "d3__cb__s9",
+   "text": "The rare desk jellyfish. Observed here... in its natural habitat.",
+   "ref": "/home/user/ce/build/voice/audition/ref__narr.wav",
+   "seed": 9
+  },
+  {
+   "id": "d4__cb__s3",
+   "text": "Yes, it changes color. [chuckle] Yes, the tentacles move.",
+   "ref": "/home/user/ce/build/voice/audition/ref__kai.wav",
+   "seed": 3
+  },
+  {
+   "id": "d4__cb__s9",
+   "text": "Yes, it changes color. [chuckle] Yes, the tentacles move.",
+   "ref": "/home/user/ce/build/voice/audition/ref__kai.wav",
+   "seed": 9
+  }
+ ]
+}
