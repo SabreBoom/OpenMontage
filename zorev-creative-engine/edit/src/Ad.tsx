@@ -122,7 +122,7 @@ const NovaChip: React.FC<{c: Chip; theme: Theme}> = ({c, theme}) => {
   return (
     <div style={{position: 'absolute', left: 0, right: 0, top: c.y ?? 1110, textAlign: 'center', opacity: k * out}}>
       <span style={{fontFamily: theme.mono, fontSize: 30, letterSpacing: '0.22em', textTransform: 'uppercase', color: theme.accent,
-        borderTop: `1px solid ${theme.accent}`, borderBottom: `1px solid ${theme.accent}`, padding: '10px 18px'}}>{c.text}</span>
+        borderTop: `1px solid ${theme.accent}`, borderBottom: `1px solid ${theme.accent}`, padding: '10px 18px', background: 'rgba(4,6,22,0.55)'}}>{c.text}</span>
     </div>
   );
 };
@@ -147,8 +147,9 @@ const NimbusCap: React.FC<{c: Caption | Hook; theme: Theme}> = ({c, theme}) => {
 const NimbusChip: React.FC<{c: Chip; theme: Theme}> = ({c, theme}) => {
   const f = useCurrentFrame(); const n = fr(c.to - c.from);
   const o = interpolate(f, [0, 8, n - 8, n], [0, 1, 1, 0], clamp);
-  return <div style={{position: 'absolute', left: 0, right: 0, top: c.y ?? 1150, textAlign: 'center', opacity: o, fontFamily: theme.body,
-    fontWeight: 600, fontSize: 32, letterSpacing: '0.16em', color: theme.accent, textTransform: 'lowercase'}}>{c.text}</div>;
+  return <div style={{position: 'absolute', left: 0, right: 0, top: c.y ?? 1150, textAlign: 'center', opacity: o}}>
+    <span style={{fontFamily: theme.body, fontWeight: 600, fontSize: 32, letterSpacing: '0.12em', color: '#F2F8FF', textTransform: 'lowercase',
+      background: 'rgba(18,42,72,0.62)', padding: '12px 26px', borderRadius: 999, boxShadow: '0 8px 30px rgba(0,20,50,0.25)'}}>{c.text}</span></div>;
 };
 
 // ------------------------------------------------------------------ MEDUSA: game HUD + documentary subtitles

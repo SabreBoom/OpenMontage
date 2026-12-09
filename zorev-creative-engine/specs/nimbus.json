@@ -53,8 +53,8 @@
     "depth": "src/store/zorev-nimbus-charcoal-studio_depth.png",
     "cam": {
      "zoom": [
-      1.12,
-      1.24
+      1.0,
+      1.08
      ],
      "push": [
       0.0,
@@ -292,8 +292,8 @@
  "music": {
   "src": "build/music/nimbus.wav",
   "at": 1.9,
-  "gain": -21,
-  "duck": -6,
+  "gain": -17,
+  "duck": -5,
   "fade_in": 1.0,
   "fade_out": 1.2,
   "to": 11.6
