@@ -88,7 +88,10 @@ class Shot:
         t = i / self.s.get('fps', 30)
         jx = sh * (np.sin(t * 7.1) * 0.6 + np.sin(t * 13.7 + 1.3) * 0.4)
         jy = sh * (np.sin(t * 6.3 + 2.1) * 0.6 + np.sin(t * 11.9) * 0.4)
-        return dict(dx=lerp(c.get('dx', 0), k) + jx, dy=lerp(c.get('dy', 0), k) + jy, zoom=lerp(c.get('zoom', 1.08), k),
+        z = lerp(c.get('zoom', 1.08), k)
+        lim = lambda v: float(np.clip(v, 0.5 / max(z, 1.0), 1 - 0.5 / max(z, 1.0)))
+        return dict(ax=lim(lerp(c.get('cx', 0.5), k)), ay=lim(lerp(c.get('cy', 0.5), k)),
+                    dx=lerp(c.get('dx', 0), k) + jx, dy=lerp(c.get('dy', 0), k) + jy, zoom=z,
                     push=lerp(c.get('push', 0), k), focus=c.get('focus', 0.5),
                     dof_focus=lerp(self.s.get('dof', {}).get('focus', 0.8), k))
 
@@ -105,7 +108,7 @@ class Shot:
 
         def q(hh):
             s = 1.0 / (p['zoom'] * (1.0 + p['push'] * (hh - p['focus'])))
-            return cx + (xx - cx) * s + Dx * (hh - p['focus']), cy + (yy - cy) * s + Dy * (hh - p['focus'])
+            return p['ax'] * (w - 1) + (xx - cx) * s + Dx * (hh - p['focus']), p['ay'] * (h - 1) + (yy - cy) * s + Dy * (hh - p['focus'])
 
         for k in range(STEPS + 1):
             hh = 1.0 - k / STEPS

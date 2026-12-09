@@ -111,7 +111,15 @@
       -0.004
      ],
      "focus": 0.5,
-     "ease": "inout"
+     "ease": "inout",
+     "cx": [
+      0.53,
+      0.55
+     ],
+     "cy": [
+      0.55,
+      0.58
+     ]
     },
     "particles": {
      "n": 60,
@@ -223,12 +231,16 @@
       0.006
      ],
      "focus": 0.62,
-     "ease": "inout"
-    },
-    "crop": [
-     0.5,
-     0.62
-    ]
+     "ease": "inout",
+     "cx": [
+      0.55,
+      0.556
+     ],
+     "cy": [
+      0.6,
+      0.63
+     ]
+    }
    },
    "class": "COMPOSITED_STILL+2.5D",
    "license": "AI room + Shopify product cut-out"

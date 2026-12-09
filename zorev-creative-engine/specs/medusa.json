@@ -82,19 +82,27 @@
     "depth": "build/comp/medusa_desk_flat_depth.png",
     "cam": {
      "zoom": [
-      1.06,
-      1.14
+      1.25,
+      1.38
      ],
      "push": [
       0.0,
       0.18
      ],
      "dx": [
-      -0.01,
-      0.006
+      -0.006,
+      0.004
      ],
      "focus": 0.6,
-     "ease": "out"
+     "ease": "out",
+     "cx": [
+      0.36,
+      0.3
+     ],
+     "cy": [
+      0.62,
+      0.66
+     ]
     },
     "particles": {
      "n": 40,
@@ -202,27 +210,16 @@
    "to": 11.75,
    "inFx": "whipUp",
    "inDur": 0.16,
-   "parallax": {
-    "image": "build/comp/medusa_desk_flat.png",
-    "depth": "build/comp/medusa_desk_flat_depth.png",
-    "cam": {
-     "zoom": [
-      1.3,
-      1.38
-     ],
-     "push": [
-      0.0,
-      0.06
-     ],
-     "focus": 0.62
-    },
-    "crop": [
-     0.62,
-     0.66
+   "kind": "image",
+   "src": "src/store/medusa-jellyfish-lamp-packshot.jpg",
+   "kb": {
+    "s": [
+     1.08,
+     1.16
     ]
    },
-   "class": "COMPOSITED_STILL+2.5D",
-   "license": "AI desk + Shopify product cut-out"
+   "class": "ANIMATED_STILL (real product photo)",
+   "license": "Shopify product media"
   }
  ],
  "lines": [
@@ -455,16 +452,20 @@
       "depth": "build/comp/medusa_desk_flat_depth.png",
       "cam": {
        "zoom": [
-        1.35,
-        1.25
+        1.6,
+        1.5
+       ],
+       "cx": [
+        0.3,
+        0.32
+       ],
+       "cy": [
+        0.66,
+        0.66
        ],
        "push": [
         0.06,
         0.0
-       ],
-       "dx": [
-        0.03,
-        0.03
        ],
        "focus": 0.62,
        "ease": "out"
