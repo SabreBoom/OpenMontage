@@ -4,7 +4,7 @@ export type Shot = {
   kb?: {s?: [number, number]; x?: [number, number]; y?: [number, number]; r?: [number, number]; ease?: 'inout' | 'out' | 'in' | 'linear'};
   inFx?: Fx; inDur?: number; shake?: number; grade?: string; objectPosition?: string; mirror?: boolean;
 };
-export type Caption = {from: number; to: number; text: string; who?: string; hi?: string[]; y?: number; size?: number};
+export type Caption = {from: number; to: number; text: string; who?: string; hi?: string[]; y?: number; size?: number; bg?: boolean};
 export type Chip = {from: number; to: number; text: string; y?: number};
 export type Toast = {from: number; to: number; title: string; sub: string};
 export type Stamp = {from: number; to: number; times: string[]};

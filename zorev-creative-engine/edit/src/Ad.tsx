@@ -140,7 +140,8 @@ const NimbusCap: React.FC<{c: Caption | Hook; theme: Theme}> = ({c, theme}) => {
   return (
     <AbsoluteFill style={{alignItems: 'center', paddingTop: c.y ?? 880, opacity: o}}>
       <div style={{width: 800, textAlign: 'center', fontFamily: `${theme.display}, ${EMO}`, fontWeight: 500, fontSize: c.size ?? 54, letterSpacing: '0.05em',
-        color: theme.ink, textShadow: '0 2px 22px rgba(0,10,30,0.75)', textTransform: 'lowercase'}}>{c.text}</div>
+        color: theme.ink, textShadow: '0 2px 22px rgba(0,10,30,0.75)', textTransform: 'lowercase',
+        ...('bg' in c && c.bg ? {background: 'rgba(10,26,48,0.5)', borderRadius: 40, padding: '18px 30px'} : {})}}>{c.text}</div>
     </AbsoluteFill>
   );
 };

@@ -58,7 +58,7 @@ def captions(spec, lines):
         if not L.get('cap', True):
             continue
         d = next(x['dur'] for x in lines if x['id'] == L['id'])
-        extra = {**({'y': L['capy']} if 'capy' in L else {}), **({'size': L['capsize']} if 'capsize' in L else {})}
+        extra = {**({'y': L['capy']} if 'capy' in L else {}), **({'size': L['capsize']} if 'capsize' in L else {}), **({'bg': True} if L.get('capbg') else {})}
         if L.get('split'):   # one caption per phrase: [{"text", "t"}], t = seconds into the take (before any rate change)
             r = L.get('rate', 1.0); parts = L['split']
             for i, ph in enumerate(parts):

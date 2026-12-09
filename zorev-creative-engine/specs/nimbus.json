@@ -452,6 +452,18 @@
      "class": "GENERATED_MOTION (procedural, engine/water2d.py)",
      "license": "Own work"
     }
+   ],
+   "lines": [
+    {
+     "id": "b1",
+     "wav": "build/voice/final/b1.wav",
+     "at": 0.25,
+     "text": "Turn your sound up for this.",
+     "who": "HER",
+     "space": "whisper",
+     "capy": 900,
+     "capbg": true
+    }
    ]
   }
  }
