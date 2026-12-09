@@ -12,6 +12,9 @@ Fixes made after the first review pass:
   so it fits on one line.
 - Medusa: captions moved to y 1040 so they clear the performers; opening shot replaced with a crop of the store desk photo
   that leaves out the supplier's arrow graphics.
+- Medusa, after final QA: music ducked 2 dB deeper under speech (voice-over-music gap 7.1 → 9.2 dB) and dipped another 5 dB
+  under "You named your lamp?", because a Whisper check of the mix heard "lap"; the clean dialogue stem was always heard as
+  "lamp". Re-mastered onto the same final picture; both Whisper models now hear "lamp".
 
 What the final frame sheets show:
 
