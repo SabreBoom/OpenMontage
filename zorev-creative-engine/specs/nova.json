@@ -89,8 +89,8 @@
    "from": 3.0,
    "to": 3.45,
    "parallax": {
-    "image": "build/comp/nova_room_flat.png",
-    "depth": "build/comp/nova_room_flat_depth.png",
+    "image": "build/img/nova_bedroom_night.png",
+    "depth": "build/img/nova_bedroom_night_depth.png",
     "cam": {
      "zoom": [
       1.1,
@@ -103,9 +103,9 @@
      "focus": 0.6
     }
    },
-   "class": "COMPOSITED_STILL+2.5D",
-   "license": "AI room + Shopify product cut-out",
-   "note": "real Nova on the nightstand; ceiling left dark (no fake projection)"
+   "class": "GENERATED_STILL+RELIGHT+2.5D",
+   "license": "FLUX.2 klein 4B output",
+   "note": "same generated room relit to midnight from its depth map (nothing added); the real projection follows"
   },
   {
    "id": "s04",
@@ -379,5 +379,181 @@
   "hi": [
    "midnight"
   ]
+ },
+ "variants": {
+  "hookA": {
+   "note": "reaction first: the viewer sees a face lit by the projection before the room",
+   "shots": [
+    {
+     "id": "s01",
+     "from": 0.0,
+     "to": 1.8,
+     "parallax": {
+      "image": "build/img/nova_man_lookup.png",
+      "depth": "build/img/nova_man_lookup_depth.png",
+      "cam": {
+       "zoom": [
+        1.12,
+        1.04
+       ],
+       "push": [
+        0.1,
+        0.0
+       ],
+       "focus": 0.55,
+       "ease": "out"
+      },
+      "particles": {
+       "n": 50,
+       "color": [
+        200,
+        210,
+        255
+       ],
+       "size": [
+        1.0,
+        2.6
+       ],
+       "speed": 0.008,
+       "alpha": 0.35,
+       "seed": 13
+      }
+     },
+     "class": "GENERATED_STILL+2.5D",
+     "license": "FLUX.2 klein 4B output",
+     "note": "fictional adult"
+    },
+    {
+     "id": "s05",
+     "from": 5.8,
+     "to": 8.3,
+     "inFx": "fade",
+     "inDur": 0.15,
+     "kind": "image",
+     "src": "src/store/nova-planetarium-projector-galaxy-room.jpg",
+     "kb": {
+      "s": [
+       1.5,
+       1.6
+      ],
+      "r": [
+       -2.0,
+       2.0
+      ],
+      "ease": "linear"
+     },
+     "objectPosition": "30% 30%",
+     "class": "ANIMATED_STILL (real product photo)",
+     "license": "Shopify product media"
+    }
+   ],
+   "tags": [
+    {
+     "from": 0.0,
+     "to": 1.8,
+     "text": "AI-generated person"
+    }
+   ]
+  },
+  "hookB": {
+   "note": "lights-off room, click, the real projection",
+   "shots": [
+    {
+     "id": "s01",
+     "from": 0.0,
+     "to": 0.85,
+     "parallax": {
+      "image": "build/img/nova_bedroom_night.png",
+      "depth": "build/img/nova_bedroom_night_depth.png",
+      "cam": {
+       "zoom": [
+        1.04,
+        1.08
+       ],
+       "push": [
+        0.0,
+        0.05
+       ],
+       "focus": 0.5
+      }
+     },
+     "class": "GENERATED_STILL+RELIGHT+2.5D",
+     "license": "FLUX.2 klein 4B output"
+    },
+    {
+     "id": "s01b",
+     "from": 0.85,
+     "to": 1.8,
+     "inFx": "flash",
+     "kind": "image",
+     "src": "src/store/nova-planetarium-projector-galaxy-room.jpg",
+     "kb": {
+      "s": [
+       1.16,
+       1.22
+      ],
+      "r": [
+       -1.5,
+       0.0
+      ],
+      "ease": "linear"
+     },
+     "objectPosition": "45% 50%",
+     "class": "ANIMATED_STILL (real product photo)",
+     "license": "Shopify product media"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "build/sfx/whoosh_down.wav",
+     "at": 1.7,
+     "gain": -14
+    },
+    {
+     "src": "build/sfx/tape_stop.wav",
+     "at": 2.7,
+     "gain": -24
+    },
+    {
+     "src": "build/sfx/switch_on.wav",
+     "at": 3.05,
+     "gain": -6
+    },
+    {
+     "src": "build/sfx/sparkle_low.wav",
+     "at": 3.45,
+     "gain": -14
+    },
+    {
+     "src": "build/sfx/whoosh_up.wav",
+     "at": 8.22,
+     "gain": -18
+    },
+    {
+     "src": "build/sfx/switch_on.wav",
+     "at": 0.8,
+     "gain": -4
+    },
+    {
+     "src": "build/sfx/sparkle_low.wav",
+     "at": 0.86,
+     "gain": -15
+    }
+   ],
+   "flashes": [
+    {
+     "at": 3.44,
+     "dur": 0.25,
+     "color": "#C9D4FF",
+     "peak": 0.45
+    },
+    {
+     "at": 0.84,
+     "dur": 0.25,
+     "color": "#C9D4FF",
+     "peak": 0.45
+    }
+   ]
+  }
  }
 }

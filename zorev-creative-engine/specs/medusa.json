@@ -372,5 +372,154 @@
   "hi": [
    "resident"
   ]
+ },
+ "variants": {
+  "hookA": {
+   "note": "extreme close-up of the real tentacles first, then the normal lamps",
+   "shots": [
+    {
+     "id": "s01",
+     "from": 0.0,
+     "to": 0.9,
+     "inFx": "punch",
+     "inDur": 0.2,
+     "kind": "image",
+     "src": "src/store/medusa-jellyfish-lamp-tentacles.jpg",
+     "kb": {
+      "s": [
+       2.1,
+       1.75
+      ]
+     },
+     "objectPosition": "50% 40%",
+     "class": "ANIMATED_STILL (real product photo)",
+     "license": "Shopify product media"
+    },
+    {
+     "id": "s02",
+     "from": 0.9,
+     "to": 1.5,
+     "kind": "image",
+     "src": "build/img/medusa_lamp_boring1.png",
+     "kb": {
+      "s": [
+       1.04,
+       1.0
+      ]
+     },
+     "grade": "saturate(0.7)",
+     "class": "GENERATED_STILL",
+     "license": "FLUX.2 klein 4B output",
+     "note": "generic ordinary lamp, no brand"
+    },
+    {
+     "id": "s03",
+     "from": 1.5,
+     "to": 2.15,
+     "kind": "image",
+     "src": "build/img/medusa_lamp_boring1.png",
+     "mirror": true,
+     "kb": {
+      "s": [
+       1.35,
+       1.28
+      ]
+     },
+     "objectPosition": "40% 35%",
+     "grade": "saturate(0.6) brightness(0.95)",
+     "class": "GENERATED_STILL",
+     "license": "FLUX.2 klein 4B output"
+    }
+   ],
+   "hooks": [
+    {
+     "from": 0.0,
+     "to": 0.9,
+     "text": "what is THIS on my desk",
+     "hi": [
+      "THIS"
+     ],
+     "y": 330
+    }
+   ]
+  },
+  "hookB": {
+   "note": "title-card hook on the desk shot",
+   "shots": [
+    {
+     "id": "s01",
+     "from": 0.0,
+     "to": 0.9,
+     "parallax": {
+      "image": "build/comp/medusa_desk_flat.png",
+      "depth": "build/comp/medusa_desk_flat_depth.png",
+      "cam": {
+       "zoom": [
+        1.35,
+        1.25
+       ],
+       "push": [
+        0.06,
+        0.0
+       ],
+       "dx": [
+        0.03,
+        0.03
+       ],
+       "focus": 0.62,
+       "ease": "out"
+      }
+     },
+     "class": "COMPOSITED_STILL+2.5D",
+     "license": "AI room + Shopify product cut-out"
+    },
+    {
+     "id": "s02",
+     "from": 0.9,
+     "to": 1.5,
+     "kind": "image",
+     "src": "build/img/medusa_lamp_boring1.png",
+     "kb": {
+      "s": [
+       1.04,
+       1.0
+      ]
+     },
+     "grade": "saturate(0.7)",
+     "class": "GENERATED_STILL",
+     "license": "FLUX.2 klein 4B output",
+     "note": "generic ordinary lamp, no brand"
+    },
+    {
+     "id": "s03",
+     "from": 1.5,
+     "to": 2.15,
+     "kind": "image",
+     "src": "build/img/medusa_lamp_boring1.png",
+     "mirror": true,
+     "kb": {
+      "s": [
+       1.35,
+       1.28
+      ]
+     },
+     "objectPosition": "40% 35%",
+     "grade": "saturate(0.6) brightness(0.95)",
+     "class": "GENERATED_STILL",
+     "license": "FLUX.2 klein 4B output"
+    }
+   ],
+   "hooks": [
+    {
+     "from": 0.0,
+     "to": 0.9,
+     "text": "my desk has a new resident",
+     "hi": [
+      "resident"
+     ],
+     "y": 330
+    }
+   ]
+  }
  }
 }

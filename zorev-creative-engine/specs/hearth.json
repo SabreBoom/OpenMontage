@@ -388,5 +388,221 @@
   "hi": [
    "banned"
   ]
+ },
+ "variants": {
+  "hookA": {
+   "note": "no person in the hook: the empty room under the big light",
+   "shots": [
+    {
+     "id": "s00",
+     "from": 0.0,
+     "to": 0.14,
+     "kind": "image",
+     "src": "build/img/hearth_room_harsh.png",
+     "grade": "brightness(0.16) sepia(0.5)",
+     "class": "GENERATED_STILL+RELIGHT",
+     "license": "FLUX.2 klein 4B output"
+    },
+    {
+     "id": "s01",
+     "from": 0.14,
+     "to": 1.95,
+     "inFx": "blowout",
+     "inDur": 0.3,
+     "parallax": {
+      "image": "build/img/hearth_room_harsh.png",
+      "depth": "build/img/hearth_room_harsh_depth.png",
+      "cam": {
+       "zoom": [
+        1.04,
+        1.12
+       ],
+       "push": [
+        0.0,
+        0.1
+       ],
+       "dx": [
+        0.0,
+        0.006
+       ],
+       "focus": 0.5,
+       "ease": "out",
+       "shake": 0.0015
+      }
+     },
+     "class": "GENERATED_STILL+RELIGHT+2.5D",
+     "license": "FLUX.2 klein 4B output",
+     "note": "same room relit to harsh overhead light from its depth map"
+    }
+   ],
+   "hooks": [
+    {
+     "from": 0.14,
+     "to": 1.95,
+     "text": "POV: someone turned on the big light",
+     "y": 300,
+     "size": 60
+    }
+   ],
+   "tags": [
+    {
+     "from": 6.3,
+     "to": 8.2,
+     "text": "AI-generated person"
+    }
+   ]
+  },
+  "hookB": {
+   "note": "rating format: the big light 0/10, the Hearth 11/10",
+   "shots": [
+    {
+     "id": "s00",
+     "from": 0.0,
+     "to": 0.14,
+     "kind": "image",
+     "src": "build/img/hearth_room_harsh.png",
+     "grade": "brightness(0.16) sepia(0.5)",
+     "class": "GENERATED_STILL+RELIGHT",
+     "license": "FLUX.2 klein 4B output"
+    },
+    {
+     "id": "s01",
+     "from": 0.14,
+     "to": 1.0,
+     "inFx": "blowout",
+     "inDur": 0.25,
+     "parallax": {
+      "image": "build/img/hearth_room_harsh.png",
+      "depth": "build/img/hearth_room_harsh_depth.png",
+      "cam": {
+       "zoom": [
+        1.04,
+        1.1
+       ],
+       "push": [
+        0.0,
+        0.08
+       ],
+       "focus": 0.5,
+       "ease": "out",
+       "shake": 0.002
+      }
+     },
+     "class": "GENERATED_STILL+RELIGHT+2.5D",
+     "license": "FLUX.2 klein 4B output"
+    },
+    {
+     "id": "s01b",
+     "from": 1.0,
+     "to": 1.95,
+     "inFx": "punch",
+     "inDur": 0.2,
+     "kind": "image",
+     "src": "build/comp/hearth_room_flat.png",
+     "kb": {
+      "s": [
+       1.9,
+       2.05
+      ],
+      "x": [
+       -114,
+       -123
+      ],
+      "y": [
+       -511,
+       -554
+      ]
+     },
+     "class": "COMPOSITED_STILL",
+     "license": "AI room + Shopify product cut-out"
+    }
+   ],
+   "hooks": [
+    {
+     "from": 0.14,
+     "to": 1.0,
+     "text": "the big light: 0/10",
+     "hi": [
+      "0/10"
+     ],
+     "y": 300,
+     "size": 70
+    },
+    {
+     "from": 1.0,
+     "to": 1.95,
+     "text": "this one: 11/10",
+     "hi": [
+      "11/10"
+     ],
+     "y": 300,
+     "size": 70
+    }
+   ],
+   "drop": [
+    "h1"
+   ],
+   "lines": [],
+   "tags": [
+    {
+     "from": 6.3,
+     "to": 8.2,
+     "text": "AI-generated person"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "build/sfx/switch_on.wav",
+     "at": 0.1,
+     "gain": -2
+    },
+    {
+     "src": "build/sfx/hum.wav",
+     "at": 0.14,
+     "gain": -16,
+     "dur": 0.86,
+     "fade_out": 0.05
+    },
+    {
+     "src": "build/sfx/switch_off.wav",
+     "at": 0.95,
+     "gain": -3
+    },
+    {
+     "src": "build/sfx/impact.wav",
+     "at": 1.0,
+     "gain": -14
+    },
+    {
+     "src": "build/sfx/whoosh_up.wav",
+     "at": 4.75,
+     "gain": -16
+    }
+   ],
+   "flashes": [
+    {
+     "at": 0.98,
+     "dur": 0.2,
+     "color": "#FF9A3C",
+     "peak": 0.35
+    }
+   ],
+   "music": {
+    "src": "build/music/hearth.wav",
+    "at": 1.0,
+    "gain": -15,
+    "duck": -9,
+    "fade_in": 0.12,
+    "fade_out": 0.6,
+    "levels": [
+     [
+      10.8,
+      13.4,
+      2,
+      0.4
+     ]
+    ]
+   }
+  }
  }
 }

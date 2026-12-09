@@ -304,5 +304,126 @@
   "src": "src/store/zorev-nimbus-charcoal-studio.jpg",
   "title": "turn your sound up",
   "hi": []
+ },
+ "variants": {
+  "hookA": {
+   "note": "opens on her falling asleep to the sound; the water returns mid-ad",
+   "shots": [
+    {
+     "id": "s01",
+     "from": 0.0,
+     "to": 1.9,
+     "parallax": {
+      "image": "build/img/nimbus_woman_rest.png",
+      "depth": "build/img/nimbus_woman_rest_depth.png",
+      "cam": {
+       "zoom": [
+        1.1,
+        1.04
+       ],
+       "push": [
+        0.08,
+        0.0
+       ],
+       "focus": 0.55,
+       "ease": "out"
+      }
+     },
+     "class": "GENERATED_STILL+2.5D",
+     "license": "FLUX.2 klein 4B output",
+     "note": "fictional adult, eyes closed"
+    },
+    {
+     "id": "s04",
+     "from": 6.3,
+     "to": 8.1,
+     "inFx": "fade",
+     "inDur": 0.2,
+     "water": {
+      "name": "nimbus_water",
+      "dur": 2.0,
+      "impacts": [
+       {
+        "t": 0.2,
+        "x": -1.0,
+        "z": 62.0
+       },
+       {
+        "t": 0.86,
+        "x": 6.0,
+        "z": 74.0
+       },
+       {
+        "t": 1.52,
+        "x": -7.5,
+        "z": 56.0
+       }
+      ]
+     },
+     "start": 0.0,
+     "class": "GENERATED_MOTION (procedural, engine/water2d.py)",
+     "license": "Own work"
+    }
+   ],
+   "tags": [
+    {
+     "from": 0.0,
+     "to": 1.9,
+     "text": "AI-generated person"
+    }
+   ]
+  },
+  "hookB": {
+   "note": "product first: the real Nimbus, then the sound",
+   "shots": [
+    {
+     "id": "s01",
+     "from": 0.0,
+     "to": 1.9,
+     "kind": "image",
+     "src": "src/store/nimbus-rain-cloud-diffuser-studio.jpg",
+     "kb": {
+      "s": [
+       1.32,
+       1.2
+      ]
+     },
+     "objectPosition": "72% 50%",
+     "class": "ANIMATED_STILL (real product photo)",
+     "license": "Shopify product media"
+    },
+    {
+     "id": "s05",
+     "from": 8.1,
+     "to": 9.7,
+     "inFx": "fade",
+     "inDur": 0.15,
+     "water": {
+      "name": "nimbus_water",
+      "dur": 2.0,
+      "impacts": [
+       {
+        "t": 0.2,
+        "x": -1.0,
+        "z": 62.0
+       },
+       {
+        "t": 0.86,
+        "x": 6.0,
+        "z": 74.0
+       },
+       {
+        "t": 1.52,
+        "x": -7.5,
+        "z": 56.0
+       }
+      ]
+     },
+     "start": 0.3,
+     "class": "GENERATED_MOTION (procedural, engine/water2d.py)",
+     "license": "Own work"
+    }
+   ]
+  }
  }
 }
