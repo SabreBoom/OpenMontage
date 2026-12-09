@@ -106,27 +106,29 @@ base = np.zeros(len(water.data.vertices) * 3, np.float32)
 water.data.vertices.foreach_get('co', base)
 base = base.reshape(-1, 3)
 
-bpy.ops.mesh.primitive_plane_add(size=S * 1.4, location=(0, 0, -0.012))
+# flat water beyond the rippling patch, so the backdrop reflects all the way to the horizon (4 slabs around the hole)
+BIG = 3.0
+slabs = [((0, (S / 2 + BIG / 2) / 2), (BIG, BIG / 2 - S / 2)), ((0, -(S / 2 + BIG / 2) / 2), (BIG, BIG / 2 - S / 2)),
+         (((S / 2 + BIG / 2) / 2, 0), (BIG / 2 - S / 2, S)), ((-(S / 2 + BIG / 2) / 2, 0), (BIG / 2 - S / 2, S))]
+for (px, py), (sx_, sy_) in slabs:
+    bpy.ops.mesh.primitive_plane_add(size=1.0, location=(px, py, 0))
+    sl = bpy.context.active_object; sl.scale = (sx_, sy_, 1); sl.data.materials.append(water.data.materials[0])
+bpy.ops.mesh.primitive_plane_add(size=BIG, location=(0, 0, -0.02))
 basin = bpy.context.active_object; basin.data.materials.append(mat_dark())
 
-bpy.ops.mesh.primitive_plane_add(size=1.0, location=(0, 0.95, 0.16), rotation=(math.radians(90), 0, 0))
-back = bpy.context.active_object; back.scale = (1.5, 0.6, 1.0)
-back.data.materials.append(mat_emit_image(tex_path, 1.4))
-
-bpy.ops.object.light_add(type='AREA', location=(0.0, 0.25, 0.35))
-key = bpy.context.active_object; key.data.energy = 2.2; key.data.size = 0.12
-key.location = (0.0, 0.32, 0.16); key.rotation_euler = (math.radians(-70), 0, 0)
-key.data.color = (0.85, 0.93, 1.0) if PAL == 'cool' else (1.0, 0.85, 0.7)
+bpy.ops.mesh.primitive_plane_add(size=1.0, location=(0, 1.25, 0.30), rotation=(math.radians(90), 0, 0))
+back = bpy.context.active_object; back.scale = (2.4, 0.9, 1.0)
+back.data.materials.append(mat_emit_image(tex_path, 3.5))
 
 world = bpy.data.worlds.new('w'); sc.world = world; world.use_nodes = True
 world.node_tree.nodes['Background'].inputs['Color'].default_value = (0.0, 0.0, 0.0, 1)
 sc.view_settings.exposure = -0.3
 
 # camera: macro, shallow depth of field
-bpy.ops.object.camera_add(location=(0.0, -0.11, 0.026))
+bpy.ops.object.camera_add(location=(0.0, -0.105, 0.03))
 cam = bpy.context.active_object; sc.camera = cam
 cam.data.lens = 100; cam.data.sensor_width = 36
-tgt = bpy.data.objects.new('tgt', None); sc.collection.objects.link(tgt); tgt.location = (0.0, 0.012, 0.0)
+tgt = bpy.data.objects.new('tgt', None); sc.collection.objects.link(tgt); tgt.location = (0.0, 0.015, 0.0)
 c = cam.constraints.new('TRACK_TO'); c.target = tgt; c.track_axis = 'TRACK_NEGATIVE_Z'; c.up_axis = 'UP_Y'
 cam.data.dof.use_dof = True; cam.data.dof.focus_object = tgt; cam.data.dof.aperture_fstop = 2.2
 
