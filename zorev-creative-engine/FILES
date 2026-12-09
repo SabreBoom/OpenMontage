@@ -47,6 +47,7 @@ voice/jobs/run2_qwen_design_audition.json
 voice/jobs/slots.json
 voice/jobs/voices.json
 voice/pick.py
+voice/run_auditions.sh
 voice/run_qwen.sh
 voice/score.py
 voice/setup_voice.sh

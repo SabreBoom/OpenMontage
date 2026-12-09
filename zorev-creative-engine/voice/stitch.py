@@ -2,7 +2,7 @@
 """Stitch audition takes into the test conversation:  A "Wait... that's actually a lamp?" / B "Yeah." / A "Okay, that's pretty cool."
 Writes <dir>/conversations/<A>__x__<B>.wav (48 kHz mono, -20 dBFS RMS per line) for every A/B pair found.
 usage: python3 stitch.py AUDITION_DIR"""
-import glob, itertools, os, subprocess, sys
+import glob, os, subprocess, sys
 import numpy as np
 
 d = sys.argv[1]; out = os.path.join(d, 'conversations'); os.makedirs(out, exist_ok=True)
