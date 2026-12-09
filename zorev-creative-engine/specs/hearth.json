@@ -26,7 +26,7 @@
   {
    "id": "s01",
    "from": 0.14,
-   "to": 1.4,
+   "to": 1.95,
    "inFx": "blowout",
    "inDur": 0.3,
    "parallax": {
@@ -56,8 +56,8 @@
   },
   {
    "id": "s02",
-   "from": 1.4,
-   "to": 2.5,
+   "from": 1.95,
+   "to": 2.9,
    "inFx": "punch",
    "inDur": 0.25,
    "parallax": {
@@ -90,8 +90,8 @@
   },
   {
    "id": "s03",
-   "from": 2.5,
-   "to": 4.7,
+   "from": 2.9,
+   "to": 4.9,
    "inFx": "fade",
    "inDur": 0.12,
    "parallax": {
@@ -135,7 +135,7 @@
   },
   {
    "id": "s04",
-   "from": 4.7,
+   "from": 4.9,
    "to": 6.3,
    "inFx": "whip",
    "inDur": 0.18,
@@ -162,8 +162,8 @@
    "inFx": "fade",
    "inDur": 0.15,
    "parallax": {
-    "image": "build/img/hearth_woman_cozy.png",
-    "depth": "build/img/hearth_woman_cozy_depth.png",
+    "image": "build/img/hearth_woman_cozy_crop.png",
+    "depth": "build/img/hearth_woman_cozy_crop_depth.png",
     "cam": {
      "zoom": [
       1.05,
@@ -197,7 +197,8 @@
     }
    },
    "class": "GENERATED_STILL+2.5D",
-   "license": "FLUX.2 klein 4B reference edit of s01 (same fictional adult)"
+   "license": "FLUX.2 klein 4B reference edit of s01 (same fictional adult)",
+   "note": "reframed (specs/crops.json) so the glowing prop in her hands stays out of frame"
   },
   {
    "id": "s06",
@@ -237,7 +238,7 @@
   {
    "id": "h1",
    "wav": "build/voice/final/h1.wav",
-   "at": 0.36,
+   "at": 0.3,
    "text": "No. Absolutely not.",
    "who": "HER",
    "space": "room",
@@ -249,7 +250,7 @@
   {
    "id": "h2",
    "wav": "build/voice/final/h2.wav",
-   "at": 2.62,
+   "at": 2.75,
    "text": "Much better.",
    "who": "HER",
    "space": "room",
@@ -265,7 +266,7 @@
    "text": "The big light is banned.",
    "who": "HER",
    "space": "room",
-   "capy": 1080,
+   "capy": 600,
    "hi": [
     "banned"
    ]
@@ -274,7 +275,7 @@
  "hooks": [
   {
    "from": 0.14,
-   "to": 1.4,
+   "to": 1.95,
    "text": "someone turned on the big light",
    "y": 300,
    "size": 64
@@ -282,24 +283,24 @@
  ],
  "chips": [
   {
-   "from": 3.2,
-   "to": 4.6,
-   "text": "Cool mist + warm light · no real flame"
+   "from": 3.55,
+   "to": 4.8,
+   "text": "Cool mist + warm light \u00b7 no real flame"
   },
   {
-   "from": 4.8,
+   "from": 5.0,
    "to": 6.2,
-   "text": "Flame orange → blue & purple"
+   "text": "Flame orange \u2192 blue & purple"
   },
   {
    "from": 8.4,
    "to": 10.7,
-   "text": "Timer 2–8 h · remote · auto shut-off"
+   "text": "Timer 2\u20138 h \u00b7 remote \u00b7 auto shut-off"
   }
  ],
  "flashes": [
   {
-   "at": 1.38,
+   "at": 1.93,
    "dur": 0.2,
    "color": "#FF9A3C",
    "peak": 0.35
@@ -308,7 +309,7 @@
  "tags": [
   {
    "from": 0.14,
-   "to": 1.4,
+   "to": 1.95,
    "text": "AI-generated person"
   },
   {
@@ -327,22 +328,22 @@
    "src": "build/sfx/hum.wav",
    "at": 0.14,
    "gain": -16,
-   "dur": 1.24,
+   "dur": 1.78,
    "fade_out": 0.05
   },
   {
    "src": "build/sfx/switch_off.wav",
-   "at": 1.34,
+   "at": 1.89,
    "gain": -3
   },
   {
    "src": "build/sfx/impact.wav",
-   "at": 1.4,
+   "at": 1.95,
    "gain": -14
   },
   {
    "src": "build/sfx/whoosh_up.wav",
-   "at": 4.55,
+   "at": 4.75,
    "gain": -16
   }
  ],
@@ -356,7 +357,7 @@
  ],
  "music": {
   "src": "build/music/hearth.wav",
-  "at": 1.4,
+  "at": 1.95,
   "gain": -15,
   "duck": -9,
   "fade_in": 0.12,
@@ -379,7 +380,7 @@
   "offer": "Free US shipping on orders $50+",
   "product": "build/comp/hearth_end_fg.png",
   "bg": "build/comp/hearth_end_bg.png",
-  "disclosure": "AI-generated people & voices · real product photos"
+  "disclosure": "AI-generated people & voices \u00b7 real product photos"
  },
  "thumb": {
   "src": "build/img/hearth_woman_squint.png",

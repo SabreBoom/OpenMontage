@@ -4,10 +4,10 @@
    "src": "build/img/hearth_woman_cozy.png",
    "out": "build/img/hearth_woman_cozy_crop.png",
    "box": [
-    0.115,
-    0.015,
-    0.885,
-    0.785
+    0.14,
+    0.08,
+    0.86,
+    0.8
    ],
    "why": "keeps the glowing prop in her hands out of frame so it cannot be mistaken for a product"
   }

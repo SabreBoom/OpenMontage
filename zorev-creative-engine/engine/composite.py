@@ -40,6 +40,12 @@ def place(cfg):
     gain/tint/emis_lo/emis_white (exposure match, emissive parts keep their own light), shadow, refl, glow, glass, wrap."""
     bg = cover(cfg['bg'], tuple(cfg.get('focus', (0.5, 0.5)))) if isinstance(cfg['bg'], str) else cfg['bg']
     cut = Image.open(cfg['cut']).convert('RGBA')
+    if cfg.get('fill'):  # back a see-through window of the cut-out with dark smoked glass (holes left by background removal)
+        fx0, fy0, fx1, fy1 = cfg['fill']['box']
+        back = Image.new('RGBA', cut.size, (0, 0, 0, 0))
+        col = tuple(int(v * 255) for v in cfg['fill'].get('rgb', (0.09, 0.06, 0.05))) + (255,)
+        back.paste(Image.new('RGBA', (round((fx1 - fx0) * cut.width), round((fy1 - fy0) * cut.height)), col), (round(fx0 * cut.width), round(fy0 * cut.height)))
+        back.alpha_composite(cut); cut = back
     w = cfg['w']; h = round(cut.height * w / cut.width)
     cut = cut.resize((w, h), Image.LANCZOS)
     c = np.asarray(cut).astype(np.float32) / 255

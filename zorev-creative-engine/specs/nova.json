@@ -249,7 +249,7 @@
   {
    "id": "n3",
    "wav": "build/voice/final/n3.wav",
-   "at": 6.05,
+   "at": 6.4,
    "text": "Thirteen different skies. I've only tried four.",
    "who": "HIM",
    "space": "bedroom",
@@ -371,7 +371,7 @@
   "offer": "Free US shipping on orders $50+",
   "product": "build/comp/nova_end_fg.png",
   "bg": "build/comp/nova_end_bg.png",
-  "disclosure": "AI-generated people & voices · real product photos"
+  "disclosure": "AI-generated people & voices \u00b7 real product photos"
  },
  "thumb": {
   "src": "src/store/nova-planetarium-projector-galaxy-room.jpg",
