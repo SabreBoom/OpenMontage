@@ -392,7 +392,7 @@
  },
  "variants": {
   "hookA": {
-   "note": "extreme close-up of the real tentacles first, then the normal lamps",
+   "note": "extreme close-up of the real lamp, then the normal lamps",
    "shots": [
     {
      "id": "s01",
@@ -401,14 +401,14 @@
      "inFx": "punch",
      "inDur": 0.2,
      "kind": "image",
-     "src": "src/store/medusa-jellyfish-lamp-tentacles.jpg",
+     "src": "src/store/medusa-jellyfish-lamp-desk.jpg",
      "kb": {
       "s": [
-       2.1,
-       1.75
+       2.3,
+       1.95
       ]
      },
-     "objectPosition": "50% 40%",
+     "objectPosition": "50% 48%",
      "class": "ANIMATED_STILL (real product photo)",
      "license": "Shopify product media"
     },

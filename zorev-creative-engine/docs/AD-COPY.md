@@ -73,7 +73,7 @@ Meta limits to keep in mind: primary text shows about 125 characters before "mor
 | ZOREV-NIMBUS-HOOK-A | Her falling asleep to the sound |
 | ZOREV-NIMBUS-HOOK-B | The real Nimbus first, then the sound |
 | ZOREV-MEDUSA-ORIGINAL | Real Medusa in frame 1, then "Everyone else has a normal desk lamp." |
-| ZOREV-MEDUSA-HOOK-A | Extreme close-up of the real tentacles, "what is THIS on my desk" |
+| ZOREV-MEDUSA-HOOK-A | Extreme close-up of the real lamp glowing, "what is THIS on my desk" |
 | ZOREV-MEDUSA-HOOK-B | The gaming desk, "my desk has a new resident" |
 
 Test plan that keeps it simple: same audience and budget per product, the three openings as three ads in one ad set,
