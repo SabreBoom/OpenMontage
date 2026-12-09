@@ -5,9 +5,9 @@
    "name": "hearth_room",
    "bg": "/home/user/ce/build/img/hearth_room_warm.png",
    "cut": "/home/user/ce/src/cut/hearth_plume.png",
-   "w": 360,
+   "w": 380,
    "cx": 600,
-   "by": 1375,
+   "by": 1380,
    "gain": 0.85,
    "tint": [
     1.0,
@@ -22,8 +22,8 @@
     "dy": -8
    },
    "glow": {
-    "r": 70,
-    "amt": 0.8
+    "r": 80,
+    "amt": 0.9
    },
    "refl": {
     "op": 0.2,
@@ -46,29 +46,29 @@
   {
    "name": "medusa_desk",
    "bg": "/home/user/ce/build/img/medusa_desk_gaming.png",
-   "cut": "/home/user/ce/src/cut/medusa_pink.png",
-   "w": 185,
-   "cx": 820,
-   "by": 1300,
-   "gain": 0.78,
+   "cut": "/home/user/ce/src/cut/medusa_teal.png",
+   "w": 200,
+   "cx": 815,
+   "by": 1305,
+   "gain": 0.95,
    "tint": [
-    0.95,
-    0.84,
-    1.1
+    1,
+    1,
+    1
    ],
-   "emis_lo": 0.78,
-   "emis_white": 0.15,
+   "emis_lo": 0.45,
+   "emis_white": 0.5,
    "shadow": {
-    "op": 0.55,
-    "op2": 0.22
+    "op": 0.5,
+    "op2": 0.2
    },
    "glow": {
-    "r": 55,
-    "amt": 0.4
+    "r": 60,
+    "amt": 0.7
    },
    "refl": {
-    "op": 0.12,
-    "len": 0.2
+    "op": 0.18,
+    "len": 0.25
    }
   }
  ]
