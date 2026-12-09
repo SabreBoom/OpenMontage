@@ -13,19 +13,8 @@
  },
  "shots": [
   {
-   "id": "s00",
-   "from": 0.0,
-   "to": 0.07,
-   "kind": "image",
-   "src": "build/img/hearth_woman_squint.png",
-   "grade": "brightness(0.16) sepia(0.5)",
-   "class": "GENERATED_STILL",
-   "license": "FLUX.2 klein 4B output (Apache-2.0 model)",
-   "note": "lights-off beat before the switch"
-  },
-  {
    "id": "s01",
-   "from": 0.07,
+   "from": 0.0,
    "to": 1.95,
    "inFx": "blowout",
    "inDur": 0.3,
@@ -286,7 +275,7 @@
  ],
  "hooks": [
   {
-   "from": 0.07,
+   "from": 0.0,
    "to": 1.95,
    "text": "someone turned on the big light",
    "y": 300,
@@ -320,7 +309,7 @@
  ],
  "tags": [
   {
-   "from": 0.07,
+   "from": 0.0,
    "to": 1.95,
    "text": "AI-generated person"
   },
@@ -333,14 +322,14 @@
  "sfx": [
   {
    "src": "build/sfx/switch_on.wav",
-   "at": 0.1,
+   "at": 0.0,
    "gain": -2
   },
   {
    "src": "build/sfx/hum.wav",
-   "at": 0.14,
+   "at": 0.04,
    "gain": -16,
-   "dur": 1.78,
+   "dur": 1.85,
    "fade_out": 0.05
   },
   {
@@ -407,18 +396,8 @@
    "note": "no person in the hook: the empty room under the big light",
    "shots": [
     {
-     "id": "s00",
-     "from": 0.0,
-     "to": 0.07,
-     "kind": "image",
-     "src": "build/img/hearth_room_harsh.png",
-     "grade": "brightness(0.16) sepia(0.5)",
-     "class": "GENERATED_STILL+RELIGHT",
-     "license": "FLUX.2 klein 4B output"
-    },
-    {
      "id": "s01",
-     "from": 0.07,
+     "from": 0.0,
      "to": 1.95,
      "inFx": "blowout",
      "inDur": 0.3,
@@ -450,7 +429,7 @@
    ],
    "hooks": [
     {
-     "from": 0.07,
+     "from": 0.0,
      "to": 1.95,
      "text": "POV: someone turned on the big light",
      "y": 300,
@@ -463,24 +442,17 @@
      "to": 8.2,
      "text": "AI-generated person"
     }
+   ],
+   "drop": [
+    "s00"
    ]
   },
   "hookB": {
    "note": "rating format: the big light 0/10, the Hearth 11/10",
    "shots": [
     {
-     "id": "s00",
-     "from": 0.0,
-     "to": 0.07,
-     "kind": "image",
-     "src": "build/img/hearth_room_harsh.png",
-     "grade": "brightness(0.16) sepia(0.5)",
-     "class": "GENERATED_STILL+RELIGHT",
-     "license": "FLUX.2 klein 4B output"
-    },
-    {
      "id": "s01",
-     "from": 0.07,
+     "from": 0.0,
      "to": 1.0,
      "inFx": "blowout",
      "inDur": 0.25,
@@ -532,7 +504,7 @@
    ],
    "hooks": [
     {
-     "from": 0.07,
+     "from": 0.0,
      "to": 1.0,
      "text": "the big light: 0/10",
      "hi": [
@@ -553,7 +525,8 @@
     }
    ],
    "drop": [
-    "h1"
+    "h1",
+    "s00"
    ],
    "lines": [],
    "tags": [
@@ -566,7 +539,7 @@
    "sfx": [
     {
      "src": "build/sfx/switch_on.wav",
-     "at": 0.1,
+     "at": 0.0,
      "gain": -2
     },
     {
